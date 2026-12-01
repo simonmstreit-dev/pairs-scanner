@@ -1,0 +1,274 @@
+{
+ "trading_date": "2026-12-01",
+ "generated_at_et": "2026-12-01 08:43",
+ "generated_at_utc": "2026-12-01T13:43:47+00:00",
+ "status": "ok",
+ "premarket_coverage": "409/596 tickers",
+ "thresholds": {
+  "z_flag": 2.0,
+  "z_extreme": 4.0,
+  "z_window": 60
+ },
+ "counts": {
+  "pairs": 468,
+  "tier_A": 13,
+  "tier_B": 21,
+  "dormant": 432,
+  "no_data": 2,
+  "flagged": 5
+ },
+ "tickers_without_data": [
+  "TMHC"
+ ],
+ "flags": [
+  {
+   "pair": "LRCX/KLAC",
+   "a": "LRCX",
+   "b": "KLAC",
+   "name_a": "Lam Research",
+   "name_b": "KLA Corporation",
+   "group": "Semi equipment",
+   "tier": "B",
+   "z_pre": -2.65,
+   "z_close": -2.6,
+   "z_change_overnight": -0.04,
+   "kind": "extended",
+   "days_extended": 3,
+   "extreme": false,
+   "trade": "short KLAC / long LRCX",
+   "hedge": "$11,395 of KLAC per $10,000 of LRCX",
+   "beta": 1.14,
+   "half_life_days": 10.5,
+   "coint_p": 0.07,
+   "corr": 0.89,
+   "premarket_move_pct": {
+    "LRCX": 2.58,
+    "KLAC": 2.45
+   },
+   "last_session_move_pct": {
+    "LRCX": 2.8,
+    "KLAC": 3.63
+   },
+   "premarket_volume": {
+    "LRCX": 0,
+    "KLAC": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "LRCX": 203.2,
+    "KLAC": 149.55
+   },
+   "enrichment": {
+    "LRCX": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 16.1
+    },
+    "KLAC": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 20.6
+    }
+   }
+  },
+  {
+   "pair": "LVS/WYNN",
+   "a": "LVS",
+   "b": "WYNN",
+   "name_a": "Las Vegas Sands",
+   "name_b": "Wynn Resorts",
+   "group": "Casinos Macau/LV",
+   "tier": "B",
+   "z_pre": -2.62,
+   "z_close": -3.01,
+   "z_change_overnight": 0.39,
+   "kind": "extended",
+   "days_extended": 3,
+   "extreme": false,
+   "trade": "short WYNN / long LVS",
+   "hedge": "$11,353 of WYNN per $10,000 of LVS",
+   "beta": 1.135,
+   "half_life_days": 8.0,
+   "coint_p": 0.066,
+   "corr": 0.6,
+   "premarket_move_pct": {
+    "LVS": -0.34,
+    "WYNN": -1.33
+   },
+   "last_session_move_pct": {
+    "LVS": -5.78,
+    "WYNN": -2.48
+   },
+   "premarket_volume": {
+    "LVS": 0,
+    "WYNN": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "LVS": 38.64,
+    "WYNN": 86.01
+   },
+   "enrichment": {
+    "LVS": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 12.6
+    },
+    "WYNN": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 20.4
+    }
+   }
+  },
+  {
+   "pair": "AZO/ORLY",
+   "a": "AZO",
+   "b": "ORLY",
+   "name_a": "AutoZone",
+   "name_b": "O'Reilly Automotive",
+   "group": "Auto parts retail",
+   "tier": "B",
+   "z_pre": -2.6,
+   "z_close": -2.6,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 4,
+   "extreme": false,
+   "trade": "short ORLY / long AZO",
+   "hedge": "$18,156 of ORLY per $10,000 of AZO",
+   "beta": 1.816,
+   "half_life_days": 8.1,
+   "coint_p": 0.064,
+   "corr": 0.79,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "AZO": -3.91,
+    "ORLY": -1.74
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "AZO": 3266.23,
+    "ORLY": 94.6
+   },
+   "enrichment": {
+    "AZO": {
+     "earnings_recent": null,
+     "earnings_next": "2026-12-08",
+     "forward_pe": 17.0
+    },
+    "ORLY": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 25.8
+    }
+   }
+  },
+  {
+   "pair": "ASML/AMAT",
+   "a": "ASML",
+   "b": "AMAT",
+   "name_a": "ASML",
+   "name_b": "Applied Materials",
+   "group": "Semi equipment",
+   "tier": "B",
+   "z_pre": -2.44,
+   "z_close": -2.25,
+   "z_change_overnight": -0.19,
+   "kind": "extended",
+   "days_extended": 1,
+   "extreme": false,
+   "trade": "short AMAT / long ASML",
+   "hedge": "$6,165 of AMAT per $10,000 of ASML",
+   "beta": 0.617,
+   "half_life_days": 10.2,
+   "coint_p": 0.098,
+   "corr": 0.84,
+   "premarket_move_pct": {
+    "ASML": 0.94,
+    "AMAT": 2.31
+   },
+   "last_session_move_pct": {
+    "ASML": -0.73,
+    "AMAT": 2.98
+   },
+   "premarket_volume": {
+    "ASML": 0,
+    "AMAT": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "ASML": 1328.47,
+    "AMAT": 339.3
+   },
+   "enrichment": {
+    "ASML": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 20.6
+    },
+    "AMAT": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 13.4
+    }
+   }
+  },
+  {
+   "pair": "ELV/HUM",
+   "a": "ELV",
+   "b": "HUM",
+   "name_a": "Elevance Health",
+   "name_b": "Humana",
+   "group": "Managed care",
+   "tier": "B",
+   "z_pre": -2.12,
+   "z_close": -1.93,
+   "z_change_overnight": -0.19,
+   "kind": "new gap",
+   "days_extended": 0,
+   "extreme": false,
+   "trade": "short HUM / long ELV",
+   "hedge": "$3,469 of HUM per $10,000 of ELV",
+   "beta": 0.347,
+   "half_life_days": 8.0,
+   "coint_p": 0.051,
+   "corr": 0.6,
+   "premarket_move_pct": {
+    "ELV": -0.6,
+    "HUM": -0.04
+   },
+   "last_session_move_pct": {
+    "ELV": -0.73,
+    "HUM": 1.88
+   },
+   "premarket_volume": {
+    "ELV": 0,
+    "HUM": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "ELV": 388.0,
+    "HUM": 412.92
+   },
+   "enrichment": {
+    "ELV": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 12.9
+    },
+    "HUM": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 22.2
+    }
+   }
+  }
+ ]
+}
