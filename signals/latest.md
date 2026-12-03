@@ -1,12 +1,13 @@
-# Premarket pairs scan: 2026-12-02
-Status: **ok**, generated 2026-12-02 08:43 ET
+# Premarket pairs scan: 2026-12-03
+Status: **ok**, generated 2026-12-03 08:43 ET
 
-Pairs: 468 | tier A: 15 | tier B: 18 | dormant: 433 | no data: 2 | flagged: 5
+Pairs: 468 | tier A: 12 | tier B: 22 | dormant: 432 | no data: 2 | flagged: 6
 
 | Pair | Tier | z pre | z close | Kind | Trade | Half-life | Premarket moves | Notes |
 |---|---|---|---|---|---|---|---|---|
-| NTRS/BNY | A | -2.22 | -2.22 | extended | short BNY / long NTRS | 6.2d |  |  |
-| ELV/HUM | B | -2.60 | -2.76 | extended | short HUM / long ELV | 8.2d | ELV +0.8%, HUM +0.6% | thin premarket |
-| LVS/WYNN | B | -2.56 | -2.20 | extended | short WYNN / long LVS | 7.9d | LVS -0.8%, WYNN +0.3% | thin premarket |
-| LRCX/KLAC | B | -2.54 | -2.53 | extended | short KLAC / long LRCX | 10.9d | LRCX -2.3%, KLAC -2.0% | thin premarket |
-| CUZ/HIW | B | +2.02 | +2.02 | extended | short CUZ / long HIW | 9.7d |  |  |
+| CRBG/EQH | A | +3.66 | -0.75 | new gap | short CRBG / long EQH | 7.4d | CRBG -1.4%, EQH -2.3% | thin premarket |
+| XOM/SHEL | B | -3.23 | -2.62 | extended | short SHEL / long XOM | 11.1d | XOM -1.3%, SHEL -0.6% | thin premarket |
+| ELV/HUM | B | -2.56 | -2.53 | extended | short HUM / long ELV | 8.3d | ELV +0.3%, HUM +1.1% | thin premarket |
+| LVS/WYNN | B | -2.51 | -2.61 | extended | short WYNN / long LVS | 8.1d | LVS -0.7%, WYNN -0.9% | thin premarket |
+| AZO/ORLY | B | -2.34 | -2.34 | extended | short ORLY / long AZO | 8.1d |  | AZO reports 2026-12-08 |
+| XOM/CVX | B | -2.15 | -2.04 | extended | short CVX / long XOM | 8.2d | XOM -1.3%, CVX -1.1% | thin premarket |

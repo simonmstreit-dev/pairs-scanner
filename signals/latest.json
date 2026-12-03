@@ -1,9 +1,9 @@
 {
- "trading_date": "2026-12-02",
- "generated_at_et": "2026-12-02 08:43",
- "generated_at_utc": "2026-12-02T13:43:37+00:00",
+ "trading_date": "2026-12-03",
+ "generated_at_et": "2026-12-03 08:43",
+ "generated_at_utc": "2026-12-03T13:43:55+00:00",
  "status": "ok",
- "premarket_coverage": "364/596 tickers",
+ "premarket_coverage": "405/596 tickers",
  "thresholds": {
   "z_flag": 2.0,
   "z_extreme": 4.0,
@@ -11,58 +11,115 @@
  },
  "counts": {
   "pairs": 468,
-  "tier_A": 15,
-  "tier_B": 18,
-  "dormant": 433,
+  "tier_A": 12,
+  "tier_B": 22,
+  "dormant": 432,
   "no_data": 2,
-  "flagged": 5
+  "flagged": 6
  },
  "tickers_without_data": [
   "TMHC"
  ],
  "flags": [
   {
-   "pair": "NTRS/BNY",
-   "a": "NTRS",
-   "b": "BNY",
-   "name_a": "Northern Trust",
-   "name_b": "BNY Mellon",
-   "group": "Custody banks",
+   "pair": "CRBG/EQH",
+   "a": "CRBG",
+   "b": "EQH",
+   "name_a": "Corebridge",
+   "name_b": "Equitable",
+   "group": "Annuity writers",
    "tier": "A",
-   "z_pre": -2.22,
-   "z_close": -2.22,
-   "z_change_overnight": 0.0,
-   "kind": "extended",
-   "days_extended": 1,
+   "z_pre": 3.66,
+   "z_close": -0.75,
+   "z_change_overnight": 4.41,
+   "kind": "new gap",
+   "days_extended": 0,
    "extreme": false,
-   "trade": "short BNY / long NTRS",
-   "hedge": "$8,917 of BNY per $10,000 of NTRS",
-   "beta": 0.892,
-   "half_life_days": 6.2,
-   "coint_p": 0.011,
-   "corr": 0.77,
-   "premarket_move_pct": null,
-   "last_session_move_pct": {
-    "NTRS": 0.84,
-    "BNY": 1.79
+   "trade": "short CRBG / long EQH",
+   "hedge": "$10,235 of EQH per $10,000 of CRBG",
+   "beta": 1.024,
+   "half_life_days": 7.4,
+   "coint_p": 0.0,
+   "corr": 0.93,
+   "premarket_move_pct": {
+    "CRBG": -1.41,
+    "EQH": -2.29
    },
-   "premarket_volume": null,
-   "thin_premarket": false,
-   "used_premarket": false,
+   "last_session_move_pct": {
+    "CRBG": -0.28,
+    "EQH": -0.35
+   },
+   "premarket_volume": {
+    "CRBG": 0,
+    "EQH": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
    "prices": {
-    "NTRS": 170.47,
-    "BNY": 150.94
+    "CRBG": 35.01,
+    "EQH": 53.42
    },
    "enrichment": {
-    "NTRS": {
+    "CRBG": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 6.3
+    },
+    "EQH": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 6.2
+    }
+   }
+  },
+  {
+   "pair": "XOM/SHEL",
+   "a": "XOM",
+   "b": "SHEL",
+   "name_a": "ExxonMobil",
+   "name_b": "Shell",
+   "group": "Integrated oil",
+   "tier": "B",
+   "z_pre": -3.23,
+   "z_close": -2.62,
+   "z_change_overnight": -0.61,
+   "kind": "extended",
+   "days_extended": 2,
+   "extreme": false,
+   "trade": "short SHEL / long XOM",
+   "hedge": "$9,285 of SHEL per $10,000 of XOM",
+   "beta": 0.929,
+   "half_life_days": 11.1,
+   "coint_p": 0.066,
+   "corr": 0.7,
+   "premarket_move_pct": {
+    "XOM": -1.27,
+    "SHEL": -0.61
+   },
+   "last_session_move_pct": {
+    "XOM": 0.59,
+    "SHEL": 1.6
+   },
+   "premarket_volume": {
+    "XOM": 0,
+    "SHEL": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "XOM": 160.99,
+    "SHEL": 98.42
+   },
+   "enrichment": {
+    "XOM": {
      "earnings_recent": null,
      "earnings_next": null,
      "forward_pe": 13.1
     },
-    "BNY": {
+    "SHEL": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 14.5
+     "forward_pe": 8.8
     }
    }
   },
@@ -74,25 +131,25 @@
    "name_b": "Humana",
    "group": "Managed care",
    "tier": "B",
-   "z_pre": -2.6,
-   "z_close": -2.76,
-   "z_change_overnight": 0.17,
+   "z_pre": -2.56,
+   "z_close": -2.53,
+   "z_change_overnight": -0.04,
    "kind": "extended",
-   "days_extended": 1,
+   "days_extended": 2,
    "extreme": false,
    "trade": "short HUM / long ELV",
-   "hedge": "$3,455 of HUM per $10,000 of ELV",
-   "beta": 0.346,
-   "half_life_days": 8.2,
-   "coint_p": 0.067,
+   "hedge": "$3,438 of HUM per $10,000 of ELV",
+   "beta": 0.344,
+   "half_life_days": 8.3,
+   "coint_p": 0.069,
    "corr": 0.6,
    "premarket_move_pct": {
-    "ELV": 0.76,
-    "HUM": 0.58
+    "ELV": 0.26,
+    "HUM": 1.11
    },
    "last_session_move_pct": {
-    "ELV": -3.51,
-    "HUM": -0.59
+    "ELV": 1.98,
+    "HUM": 5.25
    },
    "premarket_volume": {
     "ELV": 0,
@@ -101,19 +158,19 @@
    "thin_premarket": true,
    "used_premarket": true,
    "prices": {
-    "ELV": 379.5,
-    "HUM": 413.01
+    "ELV": 385.1,
+    "HUM": 437.0
    },
    "enrichment": {
     "ELV": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 12.4
+     "forward_pe": 12.7
     },
     "HUM": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 22.1
+     "forward_pe": 23.2
     }
    }
   },
@@ -125,25 +182,25 @@
    "name_b": "Wynn Resorts",
    "group": "Casinos Macau/LV",
    "tier": "B",
-   "z_pre": -2.56,
-   "z_close": -2.2,
-   "z_change_overnight": -0.35,
+   "z_pre": -2.51,
+   "z_close": -2.61,
+   "z_change_overnight": 0.1,
    "kind": "extended",
-   "days_extended": 4,
+   "days_extended": 5,
    "extreme": false,
    "trade": "short WYNN / long LVS",
-   "hedge": "$11,364 of WYNN per $10,000 of LVS",
-   "beta": 1.136,
-   "half_life_days": 7.9,
-   "coint_p": 0.053,
+   "hedge": "$11,393 of WYNN per $10,000 of LVS",
+   "beta": 1.139,
+   "half_life_days": 8.1,
+   "coint_p": 0.067,
    "corr": 0.6,
    "premarket_move_pct": {
-    "LVS": -0.82,
-    "WYNN": 0.26
+    "LVS": -0.71,
+    "WYNN": -0.92
    },
    "last_session_move_pct": {
-    "LVS": -2.35,
-    "WYNN": -3.83
+    "LVS": -3.91,
+    "WYNN": -1.86
    },
    "premarket_volume": {
     "LVS": 0,
@@ -152,115 +209,115 @@
    "thin_premarket": true,
    "used_premarket": true,
    "prices": {
-    "LVS": 37.55,
-    "WYNN": 84.05
+    "LVS": 36.12,
+    "WYNN": 81.51
    },
    "enrichment": {
     "LVS": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 12.3
+     "forward_pe": 11.9
     },
     "WYNN": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 19.6
+     "forward_pe": 19.2
     }
    }
   },
   {
-   "pair": "LRCX/KLAC",
-   "a": "LRCX",
-   "b": "KLAC",
-   "name_a": "Lam Research",
-   "name_b": "KLA Corporation",
-   "group": "Semi equipment",
+   "pair": "AZO/ORLY",
+   "a": "AZO",
+   "b": "ORLY",
+   "name_a": "AutoZone",
+   "name_b": "O'Reilly Automotive",
+   "group": "Auto parts retail",
    "tier": "B",
-   "z_pre": -2.54,
-   "z_close": -2.53,
-   "z_change_overnight": -0.01,
-   "kind": "extended",
-   "days_extended": 4,
-   "extreme": false,
-   "trade": "short KLAC / long LRCX",
-   "hedge": "$11,371 of KLAC per $10,000 of LRCX",
-   "beta": 1.137,
-   "half_life_days": 10.9,
-   "coint_p": 0.067,
-   "corr": 0.89,
-   "premarket_move_pct": {
-    "LRCX": -2.27,
-    "KLAC": -1.97
-   },
-   "last_session_move_pct": {
-    "LRCX": 4.57,
-    "KLAC": 4.58
-   },
-   "premarket_volume": {
-    "LRCX": 0,
-    "KLAC": 0
-   },
-   "thin_premarket": true,
-   "used_premarket": true,
-   "prices": {
-    "LRCX": 202.44,
-    "KLAC": 149.66
-   },
-   "enrichment": {
-    "LRCX": {
-     "earnings_recent": null,
-     "earnings_next": null,
-     "forward_pe": 16.9
-    },
-    "KLAC": {
-     "earnings_recent": null,
-     "earnings_next": null,
-     "forward_pe": 21.5
-    }
-   }
-  },
-  {
-   "pair": "CUZ/HIW",
-   "a": "CUZ",
-   "b": "HIW",
-   "name_a": "Cousins Properties",
-   "name_b": "Highwoods",
-   "group": "Office REITs Sunbelt",
-   "tier": "B",
-   "z_pre": 2.02,
-   "z_close": 2.02,
+   "z_pre": -2.34,
+   "z_close": -2.34,
    "z_change_overnight": 0.0,
    "kind": "extended",
    "days_extended": 1,
    "extreme": false,
-   "trade": "short CUZ / long HIW",
-   "hedge": "$7,473 of HIW per $10,000 of CUZ",
-   "beta": 0.747,
-   "half_life_days": 9.7,
-   "coint_p": 0.069,
-   "corr": 0.88,
+   "trade": "short ORLY / long AZO",
+   "hedge": "$18,153 of ORLY per $10,000 of AZO",
+   "beta": 1.815,
+   "half_life_days": 8.1,
+   "coint_p": 0.064,
+   "corr": 0.79,
    "premarket_move_pct": null,
    "last_session_move_pct": {
-    "CUZ": 0.0,
-    "HIW": -0.99
+    "AZO": -1.42,
+    "ORLY": 0.46
    },
    "premarket_volume": null,
    "thin_premarket": false,
    "used_premarket": false,
    "prices": {
-    "CUZ": 29.84,
-    "HIW": 29.86
+    "AZO": 3175.13,
+    "ORLY": 93.08
    },
    "enrichment": {
-    "CUZ": {
+    "AZO": {
      "earnings_recent": null,
-     "earnings_next": null,
-     "forward_pe": 64.9
+     "earnings_next": "2026-12-08",
+     "forward_pe": 16.5
     },
-    "HIW": {
+    "ORLY": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 52.4
+     "forward_pe": 25.4
+    }
+   }
+  },
+  {
+   "pair": "XOM/CVX",
+   "a": "XOM",
+   "b": "CVX",
+   "name_a": "ExxonMobil",
+   "name_b": "Chevron Corporation",
+   "group": "Integrated oil",
+   "tier": "B",
+   "z_pre": -2.15,
+   "z_close": -2.04,
+   "z_change_overnight": -0.1,
+   "kind": "extended",
+   "days_extended": 1,
+   "extreme": false,
+   "trade": "short CVX / long XOM",
+   "hedge": "$9,576 of CVX per $10,000 of XOM",
+   "beta": 0.958,
+   "half_life_days": 8.2,
+   "coint_p": 0.061,
+   "corr": 0.87,
+   "premarket_move_pct": {
+    "XOM": -1.27,
+    "CVX": -1.15
+   },
+   "last_session_move_pct": {
+    "XOM": 0.59,
+    "CVX": 0.96
+   },
+   "premarket_volume": {
+    "XOM": 0,
+    "CVX": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "XOM": 160.99,
+    "CVX": 213.2
+   },
+   "enrichment": {
+    "XOM": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 13.1
+    },
+    "CVX": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 13.1
     }
    }
   }
