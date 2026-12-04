@@ -1,0 +1,223 @@
+{
+ "trading_date": "2026-12-04",
+ "generated_at_et": "2026-12-04 08:42",
+ "generated_at_utc": "2026-12-04T13:42:59+00:00",
+ "status": "ok",
+ "premarket_coverage": "437/596 tickers",
+ "thresholds": {
+  "z_flag": 2.0,
+  "z_extreme": 4.0,
+  "z_window": 60
+ },
+ "counts": {
+  "pairs": 468,
+  "tier_A": 14,
+  "tier_B": 17,
+  "dormant": 435,
+  "no_data": 2,
+  "flagged": 4
+ },
+ "tickers_without_data": [
+  "TMHC"
+ ],
+ "flags": [
+  {
+   "pair": "LRCX/KLAC",
+   "a": "LRCX",
+   "b": "KLAC",
+   "name_a": "Lam Research",
+   "name_b": "KLA Corporation",
+   "group": "Semi equipment",
+   "tier": "A",
+   "z_pre": -2.01,
+   "z_close": -2.13,
+   "z_change_overnight": 0.12,
+   "kind": "extended",
+   "days_extended": 6,
+   "extreme": false,
+   "trade": "short KLAC / long LRCX",
+   "hedge": "$11,327 of KLAC per $10,000 of LRCX",
+   "beta": 1.133,
+   "half_life_days": 10.5,
+   "coint_p": 0.048,
+   "corr": 0.89,
+   "premarket_move_pct": {
+    "LRCX": -4.52,
+    "KLAC": -4.56
+   },
+   "last_session_move_pct": {
+    "LRCX": 5.94,
+    "KLAC": 4.99
+   },
+   "premarket_volume": {
+    "LRCX": 0,
+    "KLAC": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "LRCX": 201.4,
+    "KLAC": 147.25
+   },
+   "enrichment": {
+    "LRCX": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 17.2
+    },
+    "KLAC": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 21.8
+    }
+   }
+  },
+  {
+   "pair": "LVS/WYNN",
+   "a": "LVS",
+   "b": "WYNN",
+   "name_a": "Las Vegas Sands",
+   "name_b": "Wynn Resorts",
+   "group": "Casinos Macau/LV",
+   "tier": "B",
+   "z_pre": -3.33,
+   "z_close": -2.85,
+   "z_change_overnight": -0.48,
+   "kind": "extended",
+   "days_extended": 5,
+   "extreme": false,
+   "trade": "short WYNN / long LVS",
+   "hedge": "$11,439 of WYNN per $10,000 of LVS",
+   "beta": 1.144,
+   "half_life_days": 8.4,
+   "coint_p": 0.084,
+   "corr": 0.6,
+   "premarket_move_pct": {
+    "LVS": -0.39,
+    "WYNN": 1.2
+   },
+   "last_session_move_pct": {
+    "LVS": -2.17,
+    "WYNN": -0.45
+   },
+   "premarket_volume": {
+    "LVS": 0,
+    "WYNN": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "LVS": 35.45,
+    "WYNN": 82.88
+   },
+   "enrichment": {
+    "LVS": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 11.6
+    },
+    "WYNN": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 19.1
+    }
+   }
+  },
+  {
+   "pair": "XOM/SHEL",
+   "a": "XOM",
+   "b": "SHEL",
+   "name_a": "ExxonMobil",
+   "name_b": "Shell",
+   "group": "Integrated oil",
+   "tier": "B",
+   "z_pre": -2.56,
+   "z_close": -2.3,
+   "z_change_overnight": -0.26,
+   "kind": "extended",
+   "days_extended": 2,
+   "extreme": false,
+   "trade": "short SHEL / long XOM",
+   "hedge": "$9,207 of SHEL per $10,000 of XOM",
+   "beta": 0.921,
+   "half_life_days": 11.0,
+   "coint_p": 0.068,
+   "corr": 0.7,
+   "premarket_move_pct": {
+    "XOM": 0.39,
+    "SHEL": 0.78
+   },
+   "last_session_move_pct": {
+    "XOM": -1.04,
+    "SHEL": -1.3
+   },
+   "premarket_volume": {
+    "XOM": 0,
+    "SHEL": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "XOM": 162.0,
+    "SHEL": 98.49
+   },
+   "enrichment": {
+    "XOM": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 12.9
+    },
+    "SHEL": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 8.7
+    }
+   }
+  },
+  {
+   "pair": "CNC/MOH",
+   "a": "CNC",
+   "b": "MOH",
+   "name_a": "Centene Corporation",
+   "name_b": "Molina",
+   "group": "Medicaid managed care",
+   "tier": "B",
+   "z_pre": -2.3,
+   "z_close": -2.3,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 1,
+   "extreme": false,
+   "trade": "short MOH / long CNC",
+   "hedge": "$14,265 of MOH per $10,000 of CNC",
+   "beta": 1.427,
+   "half_life_days": 11.7,
+   "coint_p": 0.09,
+   "corr": 0.59,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "CNC": 0.4,
+    "MOH": 1.51
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "CNC": 64.91,
+    "MOH": 210.08
+   },
+   "enrichment": {
+    "CNC": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 11.7
+    },
+    "MOH": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 21.7
+    }
+   }
+  }
+ ]
+}
