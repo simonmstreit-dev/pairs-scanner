@@ -1,0 +1,313 @@
+{
+ "trading_date": "2026-12-11",
+ "generated_at_et": "2026-12-11 08:42",
+ "generated_at_utc": "2026-12-11T13:42:32+00:00",
+ "status": "ok",
+ "premarket_coverage": "360/596 tickers",
+ "thresholds": {
+  "z_flag": 2.0,
+  "z_extreme": 4.0,
+  "z_window": 60
+ },
+ "counts": {
+  "pairs": 468,
+  "tier_A": 13,
+  "tier_B": 14,
+  "dormant": 439,
+  "no_data": 2,
+  "flagged": 6
+ },
+ "tickers_without_data": [
+  "TMHC"
+ ],
+ "flags": [
+  {
+   "pair": "NTRS/BNY",
+   "a": "NTRS",
+   "b": "BNY",
+   "name_a": "Northern Trust",
+   "name_b": "BNY Mellon",
+   "group": "Custody banks",
+   "tier": "A",
+   "z_pre": -2.92,
+   "z_close": -2.92,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 2,
+   "extreme": false,
+   "trade": "short BNY / long NTRS",
+   "hedge": "$8,727 of BNY per $10,000 of NTRS",
+   "beta": 0.873,
+   "half_life_days": 5.9,
+   "coint_p": 0.012,
+   "corr": 0.77,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "NTRS": -1.51,
+    "BNY": -1.81
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "NTRS": 155.9,
+    "BNY": 139.85
+   },
+   "enrichment": {
+    "NTRS": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 11.9
+    },
+    "BNY": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 13.4
+    }
+   }
+  },
+  {
+   "pair": "TOL/PHM",
+   "a": "TOL",
+   "b": "PHM",
+   "name_a": "Toll Brothers",
+   "name_b": "PulteGroup",
+   "group": "Homebuilders",
+   "tier": "A",
+   "z_pre": -2.2,
+   "z_close": -1.98,
+   "z_change_overnight": -0.21,
+   "kind": "new gap",
+   "days_extended": 0,
+   "extreme": false,
+   "trade": "short PHM / long TOL",
+   "hedge": "$9,415 of PHM per $10,000 of TOL",
+   "beta": 0.941,
+   "half_life_days": 5.3,
+   "coint_p": 0.009,
+   "corr": 0.9,
+   "premarket_move_pct": {
+    "TOL": 0.64,
+    "PHM": 1.06
+   },
+   "last_session_move_pct": {
+    "TOL": -2.93,
+    "PHM": -3.4
+   },
+   "premarket_volume": {
+    "TOL": 0,
+    "PHM": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "TOL": 139.39,
+    "PHM": 125.0
+   },
+   "enrichment": {
+    "TOL": {
+     "earnings_recent": "2026-12-07",
+     "earnings_next": null,
+     "forward_pe": 10.6
+    },
+    "PHM": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 13.1
+    }
+   }
+  },
+  {
+   "pair": "XEL/WEC",
+   "a": "XEL",
+   "b": "WEC",
+   "name_a": "Xcel Energy",
+   "name_b": "WEC Energy Group",
+   "group": "Utilities Midwest",
+   "tier": "B",
+   "z_pre": -3.05,
+   "z_close": -3.05,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 3,
+   "extreme": false,
+   "trade": "short WEC / long XEL",
+   "hedge": "$8,255 of WEC per $10,000 of XEL",
+   "beta": 0.825,
+   "half_life_days": 7.8,
+   "coint_p": 0.095,
+   "corr": 0.82,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "XEL": -1.75,
+    "WEC": -0.51
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "XEL": 77.9,
+    "WEC": 117.49
+   },
+   "enrichment": {
+    "XEL": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 17.1
+    },
+    "WEC": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 19.4
+    }
+   }
+  },
+  {
+   "pair": "CNC/MOH",
+   "a": "CNC",
+   "b": "MOH",
+   "name_a": "Centene Corporation",
+   "name_b": "Molina",
+   "group": "Medicaid managed care",
+   "tier": "B",
+   "z_pre": -2.62,
+   "z_close": -2.62,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 6,
+   "extreme": false,
+   "trade": "short MOH / long CNC",
+   "hedge": "$14,095 of MOH per $10,000 of CNC",
+   "beta": 1.409,
+   "half_life_days": 11.5,
+   "coint_p": 0.042,
+   "corr": 0.6,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "CNC": -3.9,
+    "MOH": -3.83
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "CNC": 61.85,
+    "MOH": 211.65
+   },
+   "enrichment": {
+    "CNC": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 11.1
+    },
+    "MOH": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 21.9
+    }
+   }
+  },
+  {
+   "pair": "TSM/UMC",
+   "a": "TSM",
+   "b": "UMC",
+   "name_a": "TSMC",
+   "name_b": "UMC",
+   "group": "Foundries",
+   "tier": "B",
+   "z_pre": -2.5,
+   "z_close": -2.58,
+   "z_change_overnight": 0.08,
+   "kind": "extended",
+   "days_extended": 1,
+   "extreme": false,
+   "trade": "short UMC / long TSM",
+   "hedge": "$2,968 of UMC per $10,000 of TSM",
+   "beta": 0.297,
+   "half_life_days": 6.2,
+   "coint_p": 0.022,
+   "corr": 0.59,
+   "premarket_move_pct": {
+    "TSM": -0.11,
+    "UMC": -1.61
+   },
+   "last_session_move_pct": {
+    "TSM": -4.73,
+    "UMC": -4.18
+   },
+   "premarket_volume": {
+    "TSM": 0,
+    "UMC": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "TSM": 323.9,
+    "UMC": 12.85
+   },
+   "enrichment": {
+    "TSM": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 13.8
+    },
+    "UMC": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 14.5
+    }
+   }
+  },
+  {
+   "pair": "ELV/HUM",
+   "a": "ELV",
+   "b": "HUM",
+   "name_a": "Elevance Health",
+   "name_b": "Humana",
+   "group": "Managed care",
+   "tier": "B",
+   "z_pre": -2.18,
+   "z_close": -2.07,
+   "z_change_overnight": -0.11,
+   "kind": "extended",
+   "days_extended": 1,
+   "extreme": false,
+   "trade": "short HUM / long ELV",
+   "hedge": "$3,351 of HUM per $10,000 of ELV",
+   "beta": 0.335,
+   "half_life_days": 8.6,
+   "coint_p": 0.087,
+   "corr": 0.6,
+   "premarket_move_pct": {
+    "ELV": -0.0,
+    "HUM": 1.35
+   },
+   "last_session_move_pct": {
+    "ELV": -2.6,
+    "HUM": 0.29
+   },
+   "premarket_volume": {
+    "ELV": 0,
+    "HUM": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "ELV": 377.63,
+    "HUM": 431.0
+   },
+   "enrichment": {
+    "ELV": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 12.5
+    },
+    "HUM": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 22.8
+    }
+   }
+  }
+ ]
+}
