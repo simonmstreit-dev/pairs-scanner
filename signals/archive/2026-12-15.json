@@ -1,0 +1,212 @@
+{
+ "trading_date": "2026-12-15",
+ "generated_at_et": "2026-12-15 08:42",
+ "generated_at_utc": "2026-12-15T13:42:25+00:00",
+ "status": "ok",
+ "premarket_coverage": "316/596 tickers",
+ "thresholds": {
+  "z_flag": 2.0,
+  "z_extreme": 4.0,
+  "z_window": 60
+ },
+ "counts": {
+  "pairs": 468,
+  "tier_A": 14,
+  "tier_B": 11,
+  "dormant": 439,
+  "no_data": 4,
+  "flagged": 4
+ },
+ "tickers_without_data": [
+  "ADC",
+  "TMHC"
+ ],
+ "flags": [
+  {
+   "pair": "TOL/PHM",
+   "a": "TOL",
+   "b": "PHM",
+   "name_a": "Toll Brothers",
+   "name_b": "PulteGroup",
+   "group": "Homebuilders",
+   "tier": "A",
+   "z_pre": -2.49,
+   "z_close": -2.49,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 2,
+   "extreme": false,
+   "trade": "short PHM / long TOL",
+   "hedge": "$9,464 of PHM per $10,000 of TOL",
+   "beta": 0.946,
+   "half_life_days": 5.6,
+   "coint_p": 0.028,
+   "corr": 0.9,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "TOL": -3.56,
+    "PHM": -3.3
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "TOL": 132.86,
+    "PHM": 119.87
+   },
+   "enrichment": {
+    "TOL": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 10.6
+    },
+    "PHM": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 12.7
+    }
+   }
+  },
+  {
+   "pair": "NTRS/BNY",
+   "a": "NTRS",
+   "b": "BNY",
+   "name_a": "Northern Trust",
+   "name_b": "BNY Mellon",
+   "group": "Custody banks",
+   "tier": "A",
+   "z_pre": -2.47,
+   "z_close": -2.47,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 4,
+   "extreme": false,
+   "trade": "short BNY / long NTRS",
+   "hedge": "$8,698 of BNY per $10,000 of NTRS",
+   "beta": 0.87,
+   "half_life_days": 6.4,
+   "coint_p": 0.024,
+   "corr": 0.78,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "NTRS": -1.22,
+    "BNY": -1.42
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "NTRS": 152.49,
+    "BNY": 136.26
+   },
+   "enrichment": {
+    "NTRS": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 11.7
+    },
+    "BNY": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 13.1
+    }
+   }
+  },
+  {
+   "pair": "CL/CHD",
+   "a": "CL",
+   "b": "CHD",
+   "name_a": "Colgate-Palmolive",
+   "name_b": "Church & Dwight",
+   "group": "Household products",
+   "tier": "A",
+   "z_pre": -2.26,
+   "z_close": -1.69,
+   "z_change_overnight": -0.57,
+   "kind": "new gap",
+   "days_extended": 0,
+   "extreme": false,
+   "trade": "short CHD / long CL",
+   "hedge": "$8,499 of CHD per $10,000 of CL",
+   "beta": 0.85,
+   "half_life_days": 7.8,
+   "coint_p": 0.045,
+   "corr": 0.77,
+   "premarket_move_pct": {
+    "CL": 0.53,
+    "CHD": 1.12
+   },
+   "last_session_move_pct": {
+    "CL": -0.79,
+    "CHD": -1.36
+   },
+   "premarket_volume": {
+    "CL": 0,
+    "CHD": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "CL": 96.4,
+    "CHD": 111.3
+   },
+   "enrichment": {
+    "CL": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 23.4
+    },
+    "CHD": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 27.2
+    }
+   }
+  },
+  {
+   "pair": "XEL/WEC",
+   "a": "XEL",
+   "b": "WEC",
+   "name_a": "Xcel Energy",
+   "name_b": "WEC Energy Group",
+   "group": "Utilities Midwest",
+   "tier": "B",
+   "z_pre": -2.16,
+   "z_close": -2.16,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 5,
+   "extreme": false,
+   "trade": "short WEC / long XEL",
+   "hedge": "$8,192 of WEC per $10,000 of XEL",
+   "beta": 0.819,
+   "half_life_days": 7.7,
+   "coint_p": 0.071,
+   "corr": 0.82,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "XEL": 1.95,
+    "WEC": 0.1
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "XEL": 76.98,
+    "WEC": 115.17
+   },
+   "enrichment": {
+    "XEL": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 16.9
+    },
+    "WEC": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 19.0
+    }
+   }
+  }
+ ]
+}
