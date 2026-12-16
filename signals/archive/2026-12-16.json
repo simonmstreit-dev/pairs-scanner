@@ -1,0 +1,160 @@
+{
+ "trading_date": "2026-12-16",
+ "generated_at_et": "2026-12-16 08:42",
+ "generated_at_utc": "2026-12-16T13:42:21+00:00",
+ "status": "ok",
+ "premarket_coverage": "369/596 tickers",
+ "thresholds": {
+  "z_flag": 2.0,
+  "z_extreme": 4.0,
+  "z_window": 60
+ },
+ "counts": {
+  "pairs": 468,
+  "tier_A": 11,
+  "tier_B": 16,
+  "dormant": 439,
+  "no_data": 2,
+  "flagged": 3
+ },
+ "tickers_without_data": [
+  "TMHC"
+ ],
+ "flags": [
+  {
+   "pair": "TOL/PHM",
+   "a": "TOL",
+   "b": "PHM",
+   "name_a": "Toll Brothers",
+   "name_b": "PulteGroup",
+   "group": "Homebuilders",
+   "tier": "A",
+   "z_pre": -2.38,
+   "z_close": -2.38,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 3,
+   "extreme": false,
+   "trade": "short PHM / long TOL",
+   "hedge": "$9,507 of PHM per $10,000 of TOL",
+   "beta": 0.951,
+   "half_life_days": 5.8,
+   "coint_p": 0.009,
+   "corr": 0.9,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "TOL": -2.83,
+    "PHM": -2.9
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "TOL": 129.1,
+    "PHM": 116.13
+   },
+   "enrichment": {
+    "TOL": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 10.3
+    },
+    "PHM": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 12.3
+    }
+   }
+  },
+  {
+   "pair": "NTRS/BNY",
+   "a": "NTRS",
+   "b": "BNY",
+   "name_a": "Northern Trust",
+   "name_b": "BNY Mellon",
+   "group": "Custody banks",
+   "tier": "A",
+   "z_pre": -2.12,
+   "z_close": -2.12,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 5,
+   "extreme": false,
+   "trade": "short BNY / long NTRS",
+   "hedge": "$8,691 of BNY per $10,000 of NTRS",
+   "beta": 0.869,
+   "half_life_days": 6.5,
+   "coint_p": 0.026,
+   "corr": 0.78,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "NTRS": -1.82,
+    "BNY": -2.5
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "NTRS": 149.71,
+    "BNY": 132.85
+   },
+   "enrichment": {
+    "NTRS": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 11.5
+    },
+    "BNY": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 12.8
+    }
+   }
+  },
+  {
+   "pair": "CL/CHD",
+   "a": "CL",
+   "b": "CHD",
+   "name_a": "Colgate-Palmolive",
+   "name_b": "Church & Dwight",
+   "group": "Household products",
+   "tier": "B",
+   "z_pre": -2.63,
+   "z_close": -2.63,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 1,
+   "extreme": false,
+   "trade": "short CHD / long CL",
+   "hedge": "$8,449 of CHD per $10,000 of CL",
+   "beta": 0.845,
+   "half_life_days": 8.1,
+   "coint_p": 0.062,
+   "corr": 0.77,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "CL": -1.2,
+    "CHD": -0.39
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "CL": 94.74,
+    "CHD": 109.64
+   },
+   "enrichment": {
+    "CL": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 23.1
+    },
+    "CHD": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 27.0
+    }
+   }
+  }
+ ]
+}
