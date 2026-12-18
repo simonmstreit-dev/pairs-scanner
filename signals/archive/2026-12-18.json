@@ -1,0 +1,256 @@
+{
+ "trading_date": "2026-12-18",
+ "generated_at_et": "2026-12-18 08:42",
+ "generated_at_utc": "2026-12-18T13:42:34+00:00",
+ "status": "ok",
+ "premarket_coverage": "314/596 tickers",
+ "thresholds": {
+  "z_flag": 2.0,
+  "z_extreme": 4.0,
+  "z_window": 60
+ },
+ "counts": {
+  "pairs": 468,
+  "tier_A": 15,
+  "tier_B": 11,
+  "dormant": 440,
+  "no_data": 2,
+  "flagged": 5
+ },
+ "tickers_without_data": [
+  "TMHC"
+ ],
+ "flags": [
+  {
+   "pair": "THO/WGO",
+   "a": "THO",
+   "b": "WGO",
+   "name_a": "Thor Industries",
+   "name_b": "Winnebago",
+   "group": "RVs",
+   "tier": "A",
+   "z_pre": 2.34,
+   "z_close": 0.76,
+   "z_change_overnight": 1.58,
+   "kind": "new gap",
+   "days_extended": 0,
+   "extreme": false,
+   "trade": "short THO / long WGO",
+   "hedge": "$9,087 of WGO per $10,000 of THO",
+   "beta": 0.909,
+   "half_life_days": 4.8,
+   "coint_p": 0.002,
+   "corr": 0.75,
+   "premarket_move_pct": {
+    "THO": -0.5,
+    "WGO": -7.7
+   },
+   "last_session_move_pct": {
+    "THO": 1.25,
+    "WGO": -4.01
+   },
+   "premarket_volume": {
+    "THO": 0,
+    "WGO": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "THO": 61.2,
+    "WGO": 21.22
+   },
+   "enrichment": {
+    "THO": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 12.9
+    },
+    "WGO": {
+     "earnings_recent": "2026-12-18",
+     "earnings_next": null,
+     "forward_pe": 9.6
+    }
+   }
+  },
+  {
+   "pair": "CL/CHD",
+   "a": "CL",
+   "b": "CHD",
+   "name_a": "Colgate-Palmolive",
+   "name_b": "Church & Dwight",
+   "group": "Household products",
+   "tier": "B",
+   "z_pre": -2.68,
+   "z_close": -2.68,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 3,
+   "extreme": false,
+   "trade": "short CHD / long CL",
+   "hedge": "$8,358 of CHD per $10,000 of CL",
+   "beta": 0.836,
+   "half_life_days": 8.3,
+   "coint_p": 0.066,
+   "corr": 0.77,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "CL": 0.0,
+    "CHD": -0.3
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "CL": 94.25,
+    "CHD": 109.64
+   },
+   "enrichment": {
+    "CL": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 23.0
+    },
+    "CHD": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 27.0
+    }
+   }
+  },
+  {
+   "pair": "NTRS/BNY",
+   "a": "NTRS",
+   "b": "BNY",
+   "name_a": "Northern Trust",
+   "name_b": "BNY Mellon",
+   "group": "Custody banks",
+   "tier": "B",
+   "z_pre": -2.45,
+   "z_close": -2.45,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 7,
+   "extreme": false,
+   "trade": "short BNY / long NTRS",
+   "hedge": "$8,680 of BNY per $10,000 of NTRS",
+   "beta": 0.868,
+   "half_life_days": 7.3,
+   "coint_p": 0.06,
+   "corr": 0.78,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "NTRS": 2.2,
+    "BNY": 2.91
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "NTRS": 154.21,
+    "BNY": 139.32
+   },
+   "enrichment": {
+    "NTRS": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 11.8
+    },
+    "BNY": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 13.3
+    }
+   }
+  },
+  {
+   "pair": "MLM/CRH",
+   "a": "MLM",
+   "b": "CRH",
+   "name_a": "Martin Marietta Materials",
+   "name_b": "CRH plc",
+   "group": "Aggregates",
+   "tier": "B",
+   "z_pre": 2.15,
+   "z_close": 2.15,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 6,
+   "extreme": false,
+   "trade": "short MLM / long CRH",
+   "hedge": "$7,319 of CRH per $10,000 of MLM",
+   "beta": 0.732,
+   "half_life_days": 8.2,
+   "coint_p": 0.078,
+   "corr": 0.78,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "MLM": -0.69,
+    "CRH": 1.13
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "MLM": 537.23,
+    "CRH": 85.26
+   },
+   "enrichment": {
+    "MLM": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 30.2
+    },
+    "CRH": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 14.7
+    }
+   }
+  },
+  {
+   "pair": "BF-B/DEO",
+   "a": "BF-B",
+   "b": "DEO",
+   "name_a": "Brown-Forman",
+   "name_b": "Diageo",
+   "group": "Spirits",
+   "tier": "B",
+   "z_pre": -2.14,
+   "z_close": -2.14,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 1,
+   "extreme": false,
+   "trade": "short DEO / long BF-B",
+   "hedge": "$5,426 of DEO per $10,000 of BF-B",
+   "beta": 0.543,
+   "half_life_days": 6.8,
+   "coint_p": 0.023,
+   "corr": 0.6,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "BF-B": -1.7,
+    "DEO": -0.93
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "BF-B": 27.14,
+    "DEO": 98.19
+   },
+   "enrichment": {
+    "BF-B": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 16.1
+    },
+    "DEO": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 13.9
+    }
+   }
+  }
+ ]
+}
