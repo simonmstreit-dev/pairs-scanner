@@ -1,9 +1,9 @@
 {
- "trading_date": "2026-12-21",
- "generated_at_et": "2026-12-21 08:42",
- "generated_at_utc": "2026-12-21T13:42:39+00:00",
+ "trading_date": "2026-12-22",
+ "generated_at_et": "2026-12-22 08:42",
+ "generated_at_utc": "2026-12-22T13:42:35+00:00",
  "status": "ok",
- "premarket_coverage": "359/596 tickers",
+ "premarket_coverage": "363/596 tickers",
  "thresholds": {
   "z_flag": 2.0,
   "z_extreme": 4.0,
@@ -11,17 +11,67 @@
  },
  "counts": {
   "pairs": 468,
-  "tier_A": 16,
+  "tier_A": 17,
   "tier_B": 11,
   "dormant": 438,
-  "no_data": 3,
+  "no_data": 2,
   "flagged": 4
  },
  "tickers_without_data": [
-  "ALK",
   "TMHC"
  ],
  "flags": [
+  {
+   "pair": "CRBG/EQH",
+   "a": "CRBG",
+   "b": "EQH",
+   "name_a": "Corebridge",
+   "name_b": "Equitable",
+   "group": "Annuity writers",
+   "tier": "A",
+   "z_pre": -4.77,
+   "z_close": -0.14,
+   "z_change_overnight": -4.63,
+   "kind": "new gap",
+   "days_extended": 0,
+   "extreme": true,
+   "trade": "short EQH / long CRBG",
+   "hedge": "$10,220 of EQH per $10,000 of CRBG",
+   "beta": 1.022,
+   "half_life_days": 8.8,
+   "coint_p": 0.0,
+   "corr": 0.95,
+   "premarket_move_pct": {
+    "CRBG": -0.16,
+    "EQH": 0.85
+   },
+   "last_session_move_pct": {
+    "CRBG": 0.85,
+    "EQH": 0.61
+   },
+   "premarket_volume": {
+    "CRBG": 0,
+    "EQH": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "CRBG": 31.85,
+    "EQH": 50.0
+   },
+   "enrichment": {
+    "CRBG": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 5.6
+    },
+    "EQH": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 5.6
+    }
+   }
+  },
   {
    "pair": "THO/WGO",
    "a": "THO",
@@ -30,40 +80,40 @@
    "name_b": "Winnebago",
    "group": "RVs",
    "tier": "A",
-   "z_pre": 2.38,
-   "z_close": 2.38,
+   "z_pre": 2.16,
+   "z_close": 2.16,
    "z_change_overnight": 0.0,
    "kind": "extended",
-   "days_extended": 1,
+   "days_extended": 2,
    "extreme": false,
    "trade": "short THO / long WGO",
-   "hedge": "$9,023 of WGO per $10,000 of THO",
-   "beta": 0.902,
-   "half_life_days": 4.9,
-   "coint_p": 0.004,
-   "corr": 0.73,
+   "hedge": "$8,964 of WGO per $10,000 of THO",
+   "beta": 0.896,
+   "half_life_days": 5.4,
+   "coint_p": 0.01,
+   "corr": 0.74,
    "premarket_move_pct": null,
    "last_session_move_pct": {
-    "THO": 2.02,
-    "WGO": -6.0
+    "THO": 3.68,
+    "WGO": 4.63
    },
    "premarket_volume": null,
    "thin_premarket": false,
    "used_premarket": false,
    "prices": {
-    "THO": 62.75,
-    "WGO": 21.61
+    "THO": 65.06,
+    "WGO": 22.61
    },
    "enrichment": {
     "THO": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 15.4
+     "forward_pe": 16.0
     },
     "WGO": {
      "earnings_recent": "2026-12-18",
      "earnings_next": null,
-     "forward_pe": 9.3
+     "forward_pe": 9.7
     }
    }
   },
@@ -74,36 +124,36 @@
    "name_a": "Colgate-Palmolive",
    "name_b": "Church & Dwight",
    "group": "Household products",
-   "tier": "A",
-   "z_pre": -2.12,
-   "z_close": -2.12,
+   "tier": "B",
+   "z_pre": -2.61,
+   "z_close": -2.61,
    "z_change_overnight": 0.0,
    "kind": "extended",
-   "days_extended": 4,
+   "days_extended": 5,
    "extreme": false,
    "trade": "short CHD / long CL",
-   "hedge": "$8,306 of CHD per $10,000 of CL",
-   "beta": 0.831,
-   "half_life_days": 8.0,
-   "coint_p": 0.048,
+   "hedge": "$8,232 of CHD per $10,000 of CL",
+   "beta": 0.823,
+   "half_life_days": 8.4,
+   "coint_p": 0.066,
    "corr": 0.77,
    "premarket_move_pct": null,
    "last_session_move_pct": {
-    "CL": 1.01,
-    "CHD": 0.7
+    "CL": -0.7,
+    "CHD": -0.06
    },
    "premarket_volume": null,
    "thin_premarket": false,
    "used_premarket": false,
    "prices": {
-    "CL": 95.2,
-    "CHD": 110.41
+    "CL": 94.53,
+    "CHD": 110.34
    },
    "enrichment": {
     "CL": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 23.3
+     "forward_pe": 23.1
     },
     "CHD": {
      "earnings_recent": null,
@@ -120,91 +170,40 @@
    "name_b": "BNY Mellon",
    "group": "Custody banks",
    "tier": "B",
-   "z_pre": -2.35,
-   "z_close": -2.35,
+   "z_pre": -2.43,
+   "z_close": -2.43,
    "z_change_overnight": 0.0,
    "kind": "extended",
-   "days_extended": 8,
+   "days_extended": 9,
    "extreme": false,
    "trade": "short BNY / long NTRS",
-   "hedge": "$8,674 of BNY per $10,000 of NTRS",
+   "hedge": "$8,668 of BNY per $10,000 of NTRS",
    "beta": 0.867,
-   "half_life_days": 7.6,
-   "coint_p": 0.071,
+   "half_life_days": 8.0,
+   "coint_p": 0.097,
    "corr": 0.78,
    "premarket_move_pct": null,
    "last_session_move_pct": {
-    "NTRS": 0.68,
-    "BNY": 0.93
+    "NTRS": -0.84,
+    "BNY": -0.4
    },
    "premarket_volume": null,
    "thin_premarket": false,
    "used_premarket": false,
    "prices": {
-    "NTRS": 155.26,
-    "BNY": 140.61
+    "NTRS": 153.96,
+    "BNY": 140.05
    },
    "enrichment": {
     "NTRS": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 11.9
+     "forward_pe": 11.8
     },
     "BNY": {
      "earnings_recent": null,
      "earnings_next": null,
      "forward_pe": 13.5
-    }
-   }
-  },
-  {
-   "pair": "MLM/CRH",
-   "a": "MLM",
-   "b": "CRH",
-   "name_a": "Martin Marietta Materials",
-   "name_b": "CRH plc",
-   "group": "Aggregates",
-   "tier": "B",
-   "z_pre": 2.18,
-   "z_close": 2.3,
-   "z_change_overnight": -0.12,
-   "kind": "extended",
-   "days_extended": 7,
-   "extreme": false,
-   "trade": "short MLM / long CRH",
-   "hedge": "$7,300 of CRH per $10,000 of MLM",
-   "beta": 0.73,
-   "half_life_days": 8.4,
-   "coint_p": 0.091,
-   "corr": 0.78,
-   "premarket_move_pct": {
-    "MLM": 0.48,
-    "CRH": 1.22
-   },
-   "last_session_move_pct": {
-    "MLM": 1.49,
-    "CRH": 0.67
-   },
-   "premarket_volume": {
-    "MLM": 0,
-    "CRH": 0
-   },
-   "thin_premarket": true,
-   "used_premarket": true,
-   "prices": {
-    "MLM": 547.87,
-    "CRH": 86.88
-   },
-   "enrichment": {
-    "MLM": {
-     "earnings_recent": null,
-     "earnings_next": null,
-     "forward_pe": 30.6
-    },
-    "CRH": {
-     "earnings_recent": null,
-     "earnings_next": null,
-     "forward_pe": 14.8
     }
    }
   }
