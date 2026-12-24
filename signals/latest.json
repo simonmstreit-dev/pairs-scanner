@@ -1,9 +1,9 @@
 {
- "trading_date": "2026-12-23",
- "generated_at_et": "2026-12-23 08:43",
- "generated_at_utc": "2026-12-23T13:43:04+00:00",
+ "trading_date": "2026-12-24",
+ "generated_at_et": "2026-12-24 08:42",
+ "generated_at_utc": "2026-12-24T13:42:43+00:00",
  "status": "ok",
- "premarket_coverage": "284/596 tickers",
+ "premarket_coverage": "0/596 tickers",
  "thresholds": {
   "z_flag": 2.0,
   "z_extreme": 4.0,
@@ -11,9 +11,9 @@
  },
  "counts": {
   "pairs": 468,
-  "tier_A": 17,
-  "tier_B": 11,
-  "dormant": 438,
+  "tier_A": 16,
+  "tier_B": 18,
+  "dormant": 432,
   "no_data": 2,
   "flagged": 3
  },
@@ -29,132 +29,133 @@
    "name_b": "Winnebago",
    "group": "RVs",
    "tier": "A",
-   "z_pre": 2.16,
-   "z_close": 2.16,
+   "z_pre": 2.37,
+   "z_close": 2.37,
    "z_change_overnight": 0.0,
    "kind": "extended",
-   "days_extended": 2,
+   "days_extended": 4,
    "extreme": false,
    "trade": "short THO / long WGO",
-   "hedge": "$8,964 of WGO per $10,000 of THO",
-   "beta": 0.896,
-   "half_life_days": 5.4,
-   "coint_p": 0.01,
+   "hedge": "$8,846 of WGO per $10,000 of THO",
+   "beta": 0.885,
+   "half_life_days": 6.2,
+   "coint_p": 0.029,
    "corr": 0.74,
    "premarket_move_pct": null,
    "last_session_move_pct": {
-    "THO": 3.68,
-    "WGO": 4.63
+    "THO": 2.74,
+    "WGO": 2.54
    },
    "premarket_volume": null,
    "thin_premarket": false,
    "used_premarket": false,
    "prices": {
-    "THO": 65.06,
-    "WGO": 22.61
+    "THO": 66.65,
+    "WGO": 22.62
    },
    "enrichment": {
     "THO": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 16.0
+     "forward_pe": 16.6
     },
     "WGO": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 9.8
+     "forward_pe": 10.1
     }
    }
   },
   {
-   "pair": "CL/CHD",
-   "a": "CL",
-   "b": "CHD",
-   "name_a": "Colgate-Palmolive",
-   "name_b": "Church & Dwight",
-   "group": "Household products",
+   "pair": "MPC/VLO",
+   "a": "MPC",
+   "b": "VLO",
+   "name_a": "Marathon Petroleum",
+   "name_b": "Valero Energy",
+   "group": "Refiners",
+   "tier": "A",
+   "z_pre": -2.06,
+   "z_close": -2.06,
+   "z_change_overnight": 0.0,
+   "kind": "extended",
+   "days_extended": 1,
+   "extreme": false,
+   "trade": "short VLO / long MPC",
+   "hedge": "$11,074 of VLO per $10,000 of MPC",
+   "beta": 1.107,
+   "half_life_days": 7.4,
+   "coint_p": 0.031,
+   "corr": 0.89,
+   "premarket_move_pct": null,
+   "last_session_move_pct": {
+    "MPC": -0.68,
+    "VLO": 0.44
+   },
+   "premarket_volume": null,
+   "thin_premarket": false,
+   "used_premarket": false,
+   "prices": {
+    "MPC": 364.73,
+    "VLO": 367.29
+   },
+   "enrichment": {
+    "MPC": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 7.1
+    },
+    "VLO": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 7.2
+    }
+   }
+  },
+  {
+   "pair": "CCL/RCL",
+   "a": "CCL",
+   "b": "RCL",
+   "name_a": "Carnival Corporation",
+   "name_b": "Royal Caribbean Group",
+   "group": "Cruise lines",
    "tier": "B",
-   "z_pre": -2.61,
-   "z_close": -2.61,
+   "z_pre": 2.69,
+   "z_close": 2.69,
    "z_change_overnight": 0.0,
    "kind": "extended",
    "days_extended": 5,
    "extreme": false,
-   "trade": "short CHD / long CL",
-   "hedge": "$8,232 of CHD per $10,000 of CL",
-   "beta": 0.823,
-   "half_life_days": 8.4,
-   "coint_p": 0.066,
-   "corr": 0.77,
+   "trade": "short CCL / long RCL",
+   "hedge": "$8,892 of RCL per $10,000 of CCL",
+   "beta": 0.889,
+   "half_life_days": 11.2,
+   "coint_p": 0.087,
+   "corr": 0.81,
    "premarket_move_pct": null,
    "last_session_move_pct": {
-    "CL": -0.7,
-    "CHD": -0.06
+    "CCL": -0.46,
+    "RCL": 0.26
    },
    "premarket_volume": null,
    "thin_premarket": false,
    "used_premarket": false,
    "prices": {
-    "CL": 94.53,
-    "CHD": 110.34
+    "CCL": 30.4,
+    "RCL": 309.61
    },
    "enrichment": {
-    "CL": {
+    "CCL": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 23.3
+     "forward_pe": 9.9
     },
-    "CHD": {
+    "RCL": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 27.0
-    }
-   }
-  },
-  {
-   "pair": "NTRS/BNY",
-   "a": "NTRS",
-   "b": "BNY",
-   "name_a": "Northern Trust",
-   "name_b": "BNY Mellon",
-   "group": "Custody banks",
-   "tier": "B",
-   "z_pre": -2.43,
-   "z_close": -2.43,
-   "z_change_overnight": 0.0,
-   "kind": "extended",
-   "days_extended": 9,
-   "extreme": false,
-   "trade": "short BNY / long NTRS",
-   "hedge": "$8,668 of BNY per $10,000 of NTRS",
-   "beta": 0.867,
-   "half_life_days": 8.0,
-   "coint_p": 0.097,
-   "corr": 0.78,
-   "premarket_move_pct": null,
-   "last_session_move_pct": {
-    "NTRS": -0.84,
-    "BNY": -0.4
-   },
-   "premarket_volume": null,
-   "thin_premarket": false,
-   "used_premarket": false,
-   "prices": {
-    "NTRS": 153.96,
-    "BNY": 140.05
-   },
-   "enrichment": {
-    "NTRS": {
-     "earnings_recent": null,
-     "earnings_next": null,
-     "forward_pe": 11.9
-    },
-    "BNY": {
-     "earnings_recent": null,
-     "earnings_next": null,
-     "forward_pe": 13.5
+     "forward_pe": 15.1
     }
    }
   }
- ]
+ ],
+ "warning": "Low premarket coverage; many z-scores fall back to yesterday's close."
 }
