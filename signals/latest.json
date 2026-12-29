@@ -1,9 +1,9 @@
 {
- "trading_date": "2026-12-28",
- "generated_at_et": "2026-12-28 08:42",
- "generated_at_utc": "2026-12-28T13:42:47+00:00",
+ "trading_date": "2026-12-29",
+ "generated_at_et": "2026-12-29 08:42",
+ "generated_at_utc": "2026-12-29T13:42:45+00:00",
  "status": "ok",
- "premarket_coverage": "324/596 tickers",
+ "premarket_coverage": "321/596 tickers",
  "thresholds": {
   "z_flag": 2.0,
   "z_extreme": 4.0,
@@ -11,109 +11,64 @@
  },
  "counts": {
   "pairs": 468,
-  "tier_A": 17,
-  "tier_B": 21,
+  "tier_A": 20,
+  "tier_B": 18,
   "dormant": 428,
   "no_data": 2,
-  "flagged": 2
+  "flagged": 1
  },
  "tickers_without_data": [
   "TMHC"
  ],
  "flags": [
   {
-   "pair": "THO/WGO",
-   "a": "THO",
-   "b": "WGO",
-   "name_a": "Thor Industries",
-   "name_b": "Winnebago",
-   "group": "RVs",
-   "tier": "A",
-   "z_pre": 2.04,
-   "z_close": 2.04,
-   "z_change_overnight": 0.0,
-   "kind": "extended",
-   "days_extended": 5,
-   "extreme": false,
-   "trade": "short THO / long WGO",
-   "hedge": "$8,796 of WGO per $10,000 of THO",
-   "beta": 0.88,
-   "half_life_days": 6.2,
-   "coint_p": 0.023,
-   "corr": 0.74,
-   "premarket_move_pct": null,
-   "last_session_move_pct": {
-    "THO": 1.5,
-    "WGO": 2.96
-   },
-   "premarket_volume": null,
-   "thin_premarket": false,
-   "used_premarket": false,
-   "prices": {
-    "THO": 67.65,
-    "WGO": 23.29
-   },
-   "enrichment": {
-    "THO": {
-     "earnings_recent": null,
-     "earnings_next": null,
-     "forward_pe": 16.8
-    },
-    "WGO": {
-     "earnings_recent": null,
-     "earnings_next": null,
-     "forward_pe": 10.4
-    }
-   }
-  },
-  {
-   "pair": "BF-B/DEO",
-   "a": "BF-B",
-   "b": "DEO",
-   "name_a": "Brown-Forman",
-   "name_b": "Diageo",
-   "group": "Spirits",
+   "pair": "CCL/RCL",
+   "a": "CCL",
+   "b": "RCL",
+   "name_a": "Carnival Corporation",
+   "name_b": "Royal Caribbean Group",
+   "group": "Cruise lines",
    "tier": "B",
-   "z_pre": -2.53,
-   "z_close": -1.25,
-   "z_change_overnight": -1.28,
-   "kind": "new gap",
-   "days_extended": 0,
+   "z_pre": 2.31,
+   "z_close": 2.36,
+   "z_change_overnight": -0.05,
+   "kind": "extended",
+   "days_extended": 7,
    "extreme": false,
-   "trade": "short DEO / long BF-B",
-   "hedge": "$5,306 of DEO per $10,000 of BF-B",
-   "beta": 0.531,
-   "half_life_days": 6.9,
-   "coint_p": 0.024,
-   "corr": 0.6,
+   "trade": "short CCL / long RCL",
+   "hedge": "$8,930 of RCL per $10,000 of CCL",
+   "beta": 0.893,
+   "half_life_days": 11.2,
+   "coint_p": 0.1,
+   "corr": 0.81,
    "premarket_move_pct": {
-    "BF-B": -3.89,
-    "DEO": -0.14
+    "CCL": -0.23,
+    "RCL": -0.11
    },
    "last_session_move_pct": {
-    "BF-B": 1.46,
-    "DEO": 0.76
+    "CCL": -1.93,
+    "RCL": -2.3
    },
    "premarket_volume": {
-    "BF-B": 0,
-    "DEO": 0
+    "CCL": 0,
+    "RCL": 0
    },
    "thin_premarket": true,
    "used_premarket": true,
    "prices": {
-    "BF-B": 26.67,
-    "DEO": 98.36
+    "CCL": 29.85,
+    "RCL": 302.0
    },
    "enrichment": {
-    "BF-B": {
+    "CCL": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 16.5
+     "forward_pe": 9.7
     },
-    "DEO": {
+    "RCL": {
      "earnings_recent": null,
      "earnings_next": null,
-     "forward_pe": 13.9
+     "forward_pe": 14.7
     }
    }
   }
