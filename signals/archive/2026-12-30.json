@@ -1,0 +1,24 @@
+{
+ "trading_date": "2026-12-30",
+ "generated_at_et": "2026-12-30 08:42",
+ "generated_at_utc": "2026-12-30T13:42:48+00:00",
+ "status": "ok",
+ "premarket_coverage": "283/596 tickers",
+ "thresholds": {
+  "z_flag": 2.0,
+  "z_extreme": 4.0,
+  "z_window": 60
+ },
+ "counts": {
+  "pairs": 468,
+  "tier_A": 20,
+  "tier_B": 16,
+  "dormant": 430,
+  "no_data": 2,
+  "flagged": 0
+ },
+ "tickers_without_data": [
+  "TMHC"
+ ],
+ "flags": []
+}
