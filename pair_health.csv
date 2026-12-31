@@ -1,469 +1,469 @@
 pair,ticker_a,ticker_b,name_a,name_b,group,tier,reasons,beta,coint_p,corr,half_life,beta_drift,z_close,z_pre,last_close_date
-AZO/ORLY,AZO,ORLY,AutoZone,O'Reilly Automotive,Auto parts retail,A,,1.825,0.049,0.78,7.9,0.28,-1.34,-1.34,2026-12-29
-BALL/CCK,BALL,CCK,Ball Corporation,Crown Holdings,Beverage cans,A,,0.677,0.014,0.73,11.6,0.21,0.45,0.45,2026-12-29
-BF-B/DEO,BF-B,DEO,Brown-Forman,Diageo,Spirits,A,,0.526,0.021,0.6,6.9,0.31,-1.3,-1.4,2026-12-29
-BNY/STT,BNY,STT,BNY Mellon,State Street Corporation,Custody banks,A,,0.745,0.015,0.83,7.6,0.04,0.56,0.56,2026-12-29
-CRBG/EQH,CRBG,EQH,Corebridge,Equitable,Annuity writers,A,,1.022,0.0,0.95,8.1,0.14,-1.96,-1.96,2026-12-29
-CVX/COP,CVX,COP,Chevron Corporation,ConocoPhillips,Integrated oil,A,,0.812,0.01,0.86,6.5,0.09,-0.28,-0.18,2026-12-29
-DHI/NVR,DHI,NVR,D. R. Horton,"NVR, Inc.",Homebuilders,A,,0.314,0.034,0.78,8.1,0.11,-0.75,-0.75,2026-12-29
-FE/EXC,FE,EXC,FirstEnergy,Exelon,Utilities Mid-Atlantic,A,,0.823,0.045,0.8,8.4,0.35,0.13,0.13,2026-12-29
-GEHC/PHG,GEHC,PHG,GE HealthCare,Philips,Imaging,A,,1.353,0.05,0.62,10.9,0.27,-0.18,-0.18,2026-12-29
-MAR/HLT,MAR,HLT,Marriott International,Hilton Worldwide,Hotels,A,,1.247,0.001,0.83,4.5,0.14,0.59,0.59,2026-12-29
-MPC/VLO,MPC,VLO,Marathon Petroleum,Valero Energy,Refiners,A,,1.11,0.046,0.9,7.7,0.03,-1.9,-1.73,2026-12-29
-O/ADC,O,ADC,Realty Income,Agree Realty,Net lease REITs,A,,0.841,0.002,0.8,6.8,0.08,-1.08,-1.08,2026-12-29
-OKE/TRGP,OKE,TRGP,Oneok,Targa Resources,Midstream,A,,0.491,0.016,0.75,6.7,0.22,0.77,0.77,2026-12-29
-SU/CNQ,SU,CNQ,Suncor,Canadian Natural,Canadian oil,A,,0.975,0.012,0.84,15.1,0.05,1.55,1.88,2026-12-29
-THO/WGO,THO,WGO,Thor Industries,Winnebago,RVs,A,,0.871,0.013,0.74,6.1,0.35,1.58,1.58,2026-12-29
-TOL/PHM,TOL,PHM,Toll Brothers,PulteGroup,Homebuilders,A,,0.967,0.008,0.9,5.9,0.0,-0.29,-0.21,2026-12-29
-TSM/UMC,TSM,UMC,TSMC,UMC,Foundries,A,,0.28,0.003,0.61,5.1,0.42,-0.79,-0.48,2026-12-29
-VST/NRG,VST,NRG,Vistra Corp.,NRG Energy,Power generators,A,,0.368,0.005,0.81,5.4,0.02,0.45,0.35,2026-12-29
-XEL/WEC,XEL,WEC,Xcel Energy,WEC Energy Group,Utilities Midwest,A,,0.783,0.037,0.82,7.5,0.32,-0.34,-0.34,2026-12-29
-XOM/SHEL,XOM,SHEL,ExxonMobil,Shell,Integrated oil,A,,0.791,0.03,0.72,8.7,0.02,-0.88,-1.11,2026-12-29
-ABBV/AMGN,ABBV,AMGN,AbbVie,Amgen,Large biopharma,B,,0.916,0.096,0.53,13.4,0.14,-0.55,-0.61,2026-12-29
-AIG/HIG,AIG,HIG,American International Group,Hartford (The),P&C insurers,B,,0.6,0.025,0.59,8.3,0.43,-0.01,-0.01,2026-12-29
-ASML/AMAT,ASML,AMAT,ASML,Applied Materials,Semi equipment,B,,0.55,0.061,0.84,7.3,0.08,1.15,1.23,2026-12-29
-CCL/RCL,CCL,RCL,Carnival Corporation,Royal Caribbean Group,Cruise lines,B,,0.896,0.073,0.81,10.7,0.07,2.04,1.99,2026-12-29
-CL/CHD,CL,CHD,Colgate-Palmolive,Church & Dwight,Household products,B,,0.807,0.052,0.77,8.2,0.43,-0.23,-0.23,2026-12-29
-CMCSA/CHTR,CMCSA,CHTR,Comcast,Charter Communications,Cable,B,,0.382,0.06,0.75,8.9,0.03,0.29,0.29,2026-12-29
-CNP/NI,CNP,NI,CenterPoint Energy,NiSource,Utilities gas-heavy,B,,0.768,0.089,0.77,9.7,0.26,0.31,0.31,2026-12-29
-LVS/WYNN,LVS,WYNN,Las Vegas Sands,Wynn Resorts,Casinos Macau/LV,B,,1.172,0.077,0.62,8.9,0.08,-0.79,-0.79,2026-12-29
-MTB/CFG,MTB,CFG,M&T Bank,Citizens Financial Group,Regional banks,B,,0.903,0.065,0.87,6.7,0.15,-0.9,-0.9,2026-12-29
-OMC/WPP,OMC,WPP,Omnicom Group,WPP,Ad agencies,B,,0.262,0.088,0.59,13.8,0.44,1.15,1.15,2026-12-29
-PNC/FITB,PNC,FITB,PNC Financial Services,Fifth Third Bancorp,Super-regional banks,B,,0.921,0.074,0.88,8.7,0.34,0.71,0.71,2026-12-29
-PRU/LNC,PRU,LNC,Prudential Financial,Lincoln National,Life insurers,B,,0.864,0.075,0.61,10.2,0.06,-0.68,-0.68,2026-12-29
-SLB/HAL,SLB,HAL,Schlumberger,Halliburton,Oilfield services,B,,0.654,0.051,0.76,11.1,0.02,-0.52,-0.47,2026-12-29
-UNP/CSX,UNP,CSX,Union Pacific Corporation,CSX Corporation,Railroads,B,,0.781,0.06,0.82,8.6,0.36,0.29,0.29,2026-12-29
-WFC/USB,WFC,USB,Wells Fargo,U.S. Bancorp,Banks,B,,0.462,0.058,0.74,13.0,0.06,0.5,0.5,2026-12-29
-WMB/OKE,WMB,OKE,Williams Companies,Oneok,Midstream,B,,0.628,0.075,0.64,9.7,0.34,0.85,0.85,2026-12-29
-A/MTD,A,MTD,Agilent Technologies,Mettler Toledo,Lab instruments,dormant,not cointegrated (p=0.68),1.093,0.676,0.67,30.0,0.46,0.97,0.97,2026-12-29
-AA/CENX,AA,CENX,Alcoa,Century Aluminum,Aluminum,dormant,not cointegrated (p=0.18),0.869,0.178,0.76,11.6,0.09,1.4,1.4,2026-12-29
-ABBV/BMY,ABBV,BMY,AbbVie,Bristol Myers Squibb,Big pharma,dormant,not cointegrated (p=0.92); slow/no mean reversion,1.144,0.921,0.53,150.2,0.21,1.88,1.84,2026-12-29
-ABG/AN,ABG,AN,Asbury Automotive,AutoNation,Auto dealers,dormant,not cointegrated (p=0.33); unstable hedge ratio (drift 0.89),0.898,0.334,0.76,15.7,0.89,1.09,1.09,2026-12-29
-ABT/MDT,ABT,MDT,Abbott Laboratories,Medtronic,Med devices,dormant,unstable hedge ratio (drift 0.66),0.912,0.039,0.56,12.8,0.66,1.15,1.96,2026-12-29
-ACGL/AXS,ACGL,AXS,Arch Capital Group,AXIS Capital,Specialty insurers,dormant,not cointegrated (p=0.49),0.696,0.495,0.71,21.1,0.25,0.2,0.2,2026-12-29
-ACN/CTSH,ACN,CTSH,Accenture,Cognizant,IT services,dormant,not cointegrated (p=0.78),1.057,0.783,0.85,36.1,0.27,0.05,0.05,2026-12-29
-ADI/MCHP,ADI,MCHP,Analog Devices,Microchip Technology,Analog/MCU semis,dormant,not cointegrated (p=0.33); unstable hedge ratio (drift 1.01),0.489,0.332,0.81,20.9,1.01,-1.12,-1.12,2026-12-29
-ADI/NXPI,ADI,NXPI,Analog Devices,NXP Semiconductors,Analog semis,dormant,not cointegrated (p=0.19); unstable hedge ratio (drift 1.07),0.555,0.19,0.72,15.9,1.07,-0.94,-0.94,2026-12-29
-ADI/ON,ADI,ON,Analog Devices,ON Semiconductor,Analog/power semis,dormant,not cointegrated (p=0.29),0.405,0.294,0.78,14.2,0.45,-0.61,-0.61,2026-12-29
-ADM/BG,ADM,BG,Archer Daniels Midland,Bunge Global,Ag processing,dormant,not cointegrated (p=0.74),0.464,0.742,0.76,54.4,0.36,-1.14,-1.23,2026-12-29
-ADP/PAYX,ADP,PAYX,Automatic Data Processing,Paychex,Payroll,dormant,not cointegrated (p=0.93); slow/no mean reversion; unstable hedge ratio (drift 0.59),1.231,0.933,0.87,75.0,0.59,1.21,1.21,2026-12-29
-ADSK/PTC,ADSK,PTC,Autodesk,PTC Inc.,Design software,dormant,not cointegrated (p=0.17); unstable hedge ratio (drift 1.78),0.314,0.172,0.57,13.2,1.78,-1.49,-1.49,2026-12-29
-AEE/CMS,AEE,CMS,Ameren,CMS Energy,Utilities Midwest,dormant,not cointegrated (p=0.41),0.549,0.408,0.84,19.4,0.28,-0.3,-0.3,2026-12-29
-AEE/WEC,AEE,WEC,Ameren,WEC Energy Group,Utilities Midwest,dormant,not cointegrated (p=0.51); unstable hedge ratio (drift 0.56),0.818,0.511,0.87,14.2,0.56,-1.4,-1.4,2026-12-29
-AEM/B,AEM,B,Agnico Eagle,Barrick Mining,Gold miners,dormant,not cointegrated (p=0.60),0.973,0.604,0.91,34.5,0.18,0.27,0.29,2026-12-29
-AEO/URBN,AEO,URBN,American Eagle,Urban Outfitters,Teen apparel,dormant,not cointegrated (p=0.37); unstable hedge ratio (drift 3.26),0.178,0.368,0.58,24.7,3.26,0.18,0.18,2026-12-29
-AEP/DUK,AEP,DUK,American Electric Power,Duke Energy,Utilities,dormant,not cointegrated (p=0.34); unstable hedge ratio (drift 0.79),0.875,0.344,0.74,16.5,0.79,-0.71,-0.71,2026-12-29
-AEP/SO,AEP,SO,American Electric Power,Southern Company,Utilities,dormant,not cointegrated (p=0.12); unstable hedge ratio (drift 0.63),0.975,0.123,0.76,11.0,0.63,-0.87,-0.87,2026-12-29
-AFG/CINF,AFG,CINF,American Financial,Cincinnati Financial,P&C insurers,dormant,not cointegrated (p=0.23),1.134,0.235,0.62,13.1,0.2,-1.28,-1.28,2026-12-29
-AFL/UNM,AFL,UNM,Aflac,Unum,Supplemental insurers,dormant,not cointegrated (p=0.47); low return correlation (0.28); unstable hedge ratio (drift 1.48),0.277,0.47,0.28,20.9,1.48,-0.25,-0.25,2026-12-29
-AGCO/CNH,AGCO,CNH,AGCO,CNH Industrial,Ag equipment,dormant,not cointegrated (p=0.81); unstable hedge ratio (drift 1.38),0.308,0.811,0.81,34.5,1.38,-1.12,-1.12,2026-12-29
-AIT/MSM,AIT,MSM,Applied Industrial Tech,MSC Industrial,Industrial distribution,dormant,not cointegrated (p=0.54); unstable hedge ratio (drift 0.79),0.547,0.54,0.63,17.9,0.79,-1.28,-1.28,2026-12-29
-AJG/BRO,AJG,BRO,Arthur J. Gallagher & Co.,Brown & Brown,Insurance brokers,dormant,not cointegrated (p=0.88); slow/no mean reversion,0.929,0.878,0.84,71.4,0.45,0.91,0.91,2026-12-29
-ALB/SQM,ALB,SQM,Albemarle Corporation,SQM,Lithium,dormant,not cointegrated (p=0.74),1.501,0.739,0.8,24.1,0.09,1.01,1.07,2026-12-29
-ALL/PGR,ALL,PGR,Allstate,Progressive Corporation,Personal auto insurers,dormant,not cointegrated (p=0.26),1.548,0.26,0.72,16.5,0.25,0.08,0.08,2026-12-29
-AMAT/KLAC,AMAT,KLAC,Applied Materials,KLA Corporation,Semi equipment,dormant,not cointegrated (p=0.12),1.18,0.116,0.9,11.6,0.18,-1.61,-1.7,2026-12-29
-AMAT/LRCX,AMAT,LRCX,Applied Materials,Lam Research,Semi equipment,dormant,not cointegrated (p=0.45),1.001,0.449,0.93,19.0,0.09,0.13,0.04,2026-12-29
-AME/FTV,AME,FTV,Ametek,Fortive,Instruments,dormant,not cointegrated (p=0.17); low return correlation (0.41); unstable hedge ratio (drift 2.28),0.353,0.167,0.41,10.7,2.28,0.04,0.04,2026-12-29
-AMGN/GILD,AMGN,GILD,Amgen,Gilead Sciences,Large biotech,dormant,not cointegrated (p=0.48),1.086,0.477,0.58,19.4,0.29,0.7,0.7,2026-12-29
-AMT/CCI,AMT,CCI,American Tower,Crown Castle,Tower REITs,dormant,not cointegrated (p=0.76),0.475,0.762,0.89,19.4,0.13,2.34,2.34,2026-12-29
-AMT/SBAC,AMT,SBAC,American Tower,SBA Communications,Tower REITs,dormant,not cointegrated (p=0.92); unstable hedge ratio (drift 2.27),0.249,0.918,0.75,22.6,2.27,1.86,1.86,2026-12-29
-AN/LAD,AN,LAD,AutoNation,Lithia Motors,Auto dealers,dormant,not cointegrated (p=0.75); unstable hedge ratio (drift 1.16),0.346,0.749,0.74,31.8,1.16,0.7,0.7,2026-12-29
-ANET/CSCO,ANET,CSCO,Arista Networks,Cisco,Networking,dormant,not cointegrated (p=0.17),0.735,0.17,0.57,16.5,0.22,0.53,0.46,2026-12-29
-ANF/AEO,ANF,AEO,Abercrombie & Fitch,American Eagle,Teen apparel,dormant,not cointegrated (p=0.98); slow/no mean reversion; unstable hedge ratio (drift 1.42),0.44,0.984,0.54,1150.1,1.42,1.53,1.53,2026-12-29
-AON/MRSH,AON,MRSH,Aon plc,Marsh McLennan,Insurance brokers,dormant,not cointegrated (p=0.51); unstable hedge ratio (drift 0.58),0.269,0.512,0.81,23.2,0.58,0.4,0.4,2026-12-29
-APA/DVN,APA,DVN,APA Corporation,Devon Energy,E&P,dormant,not cointegrated (p=0.89); slow/no mean reversion,1.732,0.889,0.86,62.7,0.31,-0.24,-0.22,2026-12-29
-APH/TEL,APH,TEL,Amphenol,TE Connectivity,Connectors,dormant,not cointegrated (p=0.19),0.261,0.194,0.68,12.8,0.01,-0.16,-0.16,2026-12-29
-APO/ARES,APO,ARES,Apollo Global Management,Ares Management,Alt managers,dormant,not cointegrated (p=0.58),0.573,0.58,0.8,17.1,0.08,-0.6,-0.6,2026-12-29
-APTV/LEA,APTV,LEA,Aptiv,Lear,Auto parts,dormant,not cointegrated (p=0.55); unstable hedge ratio (drift 1.21),1.431,0.549,0.55,43.6,1.21,0.88,0.88,2026-12-29
-ARES/OWL,ARES,OWL,Ares Management,Blue Owl,Alt managers,dormant,not cointegrated (p=0.65),0.678,0.65,0.79,17.2,0.24,0.51,0.51,2026-12-29
-ARW/AVT,ARW,AVT,Arrow Electronics,Avnet,Electronics distribution,dormant,not cointegrated (p=0.32),1.015,0.318,0.88,11.0,0.18,-1.16,-1.16,2026-12-29
-ASB/ONB,ASB,ONB,Associated Banc-Corp,Old National,Regional banks Midwest,dormant,not cointegrated (p=0.81),1.035,0.808,0.91,28.3,0.26,0.17,0.17,2026-12-29
-ATO/OGS,ATO,OGS,Atmos Energy,ONE Gas,Gas utilities,dormant,not cointegrated (p=0.94); slow/no mean reversion; unstable hedge ratio (drift 0.64),0.662,0.937,0.81,64.3,0.64,-1.49,-1.49,2026-12-29
-AWK/CWT,AWK,CWT,American Water Works,California Water,Water utilities,dormant,not cointegrated (p=0.92); unstable hedge ratio (drift 0.55),0.816,0.923,0.72,59.9,0.55,1.44,1.44,2026-12-29
-AXP/COF,AXP,COF,American Express,Capital One,Card issuers,dormant,not cointegrated (p=0.24),0.612,0.237,0.76,12.6,0.39,1.48,1.49,2026-12-29
-AYI/HUBB,AYI,HUBB,Acuity,Hubbell Incorporated,Electrical equipment,dormant,negative hedge ratio; unstable hedge ratio (drift 2.91),-0.208,0.083,0.51,10.3,2.91,-0.0,-0.0,2026-12-29
-AZN/GSK,AZN,GSK,AstraZeneca,GSK,European pharma,dormant,not cointegrated (p=0.25),0.901,0.247,0.62,17.9,0.23,0.11,0.1,2026-12-29
-AZN/NVS,AZN,NVS,AstraZeneca,Novartis,European pharma,dormant,not cointegrated (p=0.65),0.433,0.65,0.59,30.4,0.12,0.16,0.12,2026-12-29
-BAC/C,BAC,C,Bank of America,Citigroup,Money-center banks,dormant,not cointegrated (p=0.55); unstable hedge ratio (drift 1.00),0.899,0.552,0.73,26.2,1.0,0.78,0.57,2026-12-29
-BAC/WFC,BAC,WFC,Bank of America,Wells Fargo,Money-center banks,dormant,not cointegrated (p=0.84); slow/no mean reversion; unstable hedge ratio (drift 1.63),1.001,0.842,0.78,60.4,1.63,-0.39,-0.43,2026-12-29
-BDX/BAX,BDX,BAX,Becton Dickinson,Baxter International,Hospital supplies,dormant,not cointegrated (p=0.78); low return correlation (0.49); unstable hedge ratio (drift 1.25),0.668,0.777,0.49,34.4,1.25,0.94,0.94,2026-12-29
-BEN/IVZ,BEN,IVZ,Franklin Resources,Invesco,Traditional asset managers,dormant,not cointegrated (p=0.16); unstable hedge ratio (drift 0.64),1.141,0.164,0.73,21.7,0.64,-0.49,-0.49,2026-12-29
-BHP/VALE,BHP,VALE,BHP,Vale,Diversified miners,dormant,not cointegrated (p=0.22); unstable hedge ratio (drift 4.86),0.108,0.221,0.75,21.7,4.86,-0.24,-0.23,2026-12-29
-BJ/COST,BJ,COST,BJ's Wholesale,Costco,Warehouse clubs,dormant,not cointegrated (p=0.55),0.605,0.554,0.53,12.6,0.35,-1.97,-1.93,2026-12-29
-BKNG/EXPE,BKNG,EXPE,Booking Holdings,Expedia Group,Online travel,dormant,not cointegrated (p=0.56),0.542,0.564,0.76,30.1,0.29,0.72,0.72,2026-12-29
-BMY/MRK,BMY,MRK,Bristol Myers Squibb,Merck & Co.,Big pharma,dormant,not cointegrated (p=0.13); low return correlation (0.49),0.428,0.126,0.49,9.6,0.39,-1.27,-1.28,2026-12-29
-BP/TTE,BP,TTE,BP,TotalEnergies,Integrated oil,dormant,not cointegrated (p=0.16),0.939,0.162,0.8,11.1,0.33,-0.13,-0.2,2026-12-29
-BRX/REG,BRX,REG,Brixmor,Regency Centers,Shopping center REITs,dormant,not cointegrated (p=0.65),1.311,0.654,0.81,13.8,0.1,0.54,0.54,2026-12-29
-BWA/LEA,BWA,LEA,BorgWarner,Lear,Auto parts,dormant,not cointegrated (p=0.16); unstable hedge ratio (drift 0.80),0.999,0.156,0.53,16.8,0.8,0.27,0.27,2026-12-29
-BX/APO,BX,APO,Blackstone Inc.,Apollo Global Management,Alt managers,dormant,not cointegrated (p=0.32),0.971,0.316,0.78,15.4,0.36,-0.33,-0.33,2026-12-29
-BX/KKR,BX,KKR,Blackstone Inc.,KKR & Co.,Alt managers,dormant,not cointegrated (p=0.24),0.931,0.245,0.85,7.1,0.27,-0.57,-0.38,2026-12-29
-BXP/VNO,BXP,VNO,"BXP, Inc.",Vornado,Office REITs,dormant,not cointegrated (p=0.12),0.629,0.118,0.84,11.6,0.08,-1.24,-1.24,2026-12-29
-C/WFC,C,WFC,Citigroup,Wells Fargo,Money-center banks,dormant,not cointegrated (p=0.70); unstable hedge ratio (drift 3.46),0.437,0.698,0.69,35.4,3.46,-1.07,-1.02,2026-12-29
-CACI/SAIC,CACI,SAIC,CACI,SAIC,Gov IT services,dormant,not cointegrated (p=0.73); unstable hedge ratio (drift 2.84),0.386,0.728,0.56,32.3,2.84,1.44,1.44,2026-12-29
-CAG/CPB,CAG,CPB,Conagra,Campbell's,Packaged food,dormant,not cointegrated (p=0.45),0.834,0.452,0.74,19.6,0.36,-0.43,-0.5,2026-12-29
-CAH/MCK,CAH,MCK,Cardinal Health,McKesson,Drug distributors,dormant,not cointegrated (p=0.72),0.771,0.721,0.72,34.5,0.42,0.91,0.91,2026-12-29
-CARR/LII,CARR,LII,Carrier Global,Lennox International,HVAC,dormant,not cointegrated (p=0.27); unstable hedge ratio (drift 0.78),0.415,0.266,0.67,15.8,0.78,-1.43,-1.43,2026-12-29
-CASY/MUSA,CASY,MUSA,Casey's,Murphy USA,Convenience stores,dormant,not cointegrated (p=0.48); low return correlation (0.43),0.715,0.48,0.43,20.2,0.42,1.7,1.7,2026-12-29
-CAT/DE,CAT,DE,Caterpillar Inc.,Deere & Company,Heavy machinery,dormant,not cointegrated (p=0.89); low return correlation (0.44); unstable hedge ratio (drift 30.88),0.067,0.888,0.44,56.2,30.88,-0.44,-0.44,2026-12-29
-CB/TRV,CB,TRV,Chubb Limited,Travelers Companies (The),P&C insurers,dormant,not cointegrated (p=0.15),0.415,0.152,0.76,10.4,0.48,0.53,0.53,2026-12-29
-CBRE/JLL,CBRE,JLL,CBRE Group,Jones Lang LaSalle,Real estate services,dormant,not cointegrated (p=0.46); unstable hedge ratio (drift 1.78),0.457,0.46,0.86,25.4,1.78,0.79,0.79,2026-12-29
-CCI/SBAC,CCI,SBAC,Crown Castle,SBA Communications,Tower REITs,dormant,not cointegrated (p=0.74); unstable hedge ratio (drift 1.31),0.716,0.745,0.76,29.4,1.31,1.04,1.04,2026-12-29
-CCL/NCLH,CCL,NCLH,Carnival Corporation,Norwegian Cruise Line Holdings,Cruise lines,dormant,not cointegrated (p=0.67),0.491,0.67,0.81,18.1,0.0,1.61,1.69,2026-12-29
-CDNS/SNPS,CDNS,SNPS,Cadence Design Systems,Synopsys,EDA software,dormant,not cointegrated (p=0.76); unstable hedge ratio (drift 0.84),0.553,0.757,0.81,34.1,0.84,-2.24,-2.24,2026-12-29
-CEG/VST,CEG,VST,Constellation Energy,Vistra Corp.,Power generators,dormant,unstable hedge ratio (drift 0.86),0.684,0.012,0.8,12.7,0.86,0.37,0.41,2026-12-29
-CF/NTR,CF,NTR,CF Industries,Nutrien,Fertilizers,dormant,not cointegrated (p=0.28); unstable hedge ratio (drift 0.50),1.288,0.283,0.68,20.2,0.5,-0.4,-0.4,2026-12-29
-CFG/RF,CFG,RF,Citizens Financial Group,Regions Financial Corporation,Regional banks,dormant,not cointegrated (p=0.14),1.11,0.137,0.9,12.6,0.12,0.35,0.35,2026-12-29
-CFR/BOKF,CFR,BOKF,Cullen/Frost,BOK Financial,Regional banks Texas/OK,dormant,not cointegrated (p=0.80),1.02,0.799,0.79,52.4,0.09,-1.82,-1.82,2026-12-29
-CG/KKR,CG,KKR,Carlyle,KKR & Co.,Alt managers,dormant,not cointegrated (p=0.89),1.109,0.89,0.77,44.9,0.36,-1.69,-1.69,2026-12-29
-CHD/CLX,CHD,CLX,Church & Dwight,Clorox,Household products,dormant,not cointegrated (p=0.55); unstable hedge ratio (drift 0.83),0.239,0.546,0.59,31.3,0.83,-0.2,-0.2,2026-12-29
-CHRW/EXPD,CHRW,EXPD,C.H. Robinson,Expeditors International,Freight brokerage,dormant,negative hedge ratio; unstable hedge ratio (drift 2.79),-0.678,0.038,0.61,7.8,2.79,1.33,1.33,2026-12-29
-CINF/WRB,CINF,WRB,Cincinnati Financial,W. R. Berkley Corporation,P&C insurers,dormant,not cointegrated (p=0.10),0.955,0.1,0.63,10.2,0.38,-0.15,-0.15,2026-12-29
-CL/CLX,CL,CLX,Colgate-Palmolive,Clorox,Household products,dormant,not cointegrated (p=0.23),0.22,0.225,0.53,20.4,0.32,-0.32,-0.34,2026-12-29
-CL/KMB,CL,KMB,Colgate-Palmolive,Kimberly-Clark,Household products,dormant,not cointegrated (p=0.11),0.836,0.111,0.66,12.0,0.35,1.3,1.21,2026-12-29
-CME/CBOE,CME,CBOE,CME Group,Cboe Global Markets,Exchanges,dormant,not cointegrated (p=0.66); unstable hedge ratio (drift 0.59),0.51,0.658,0.6,29.7,0.59,0.99,0.99,2026-12-29
-CMS/DTE,CMS,DTE,CMS Energy,DTE Energy,Utilities Michigan,dormant,not cointegrated (p=0.28),0.869,0.279,0.87,16.3,0.12,-0.19,-0.19,2026-12-29
-CMS/WEC,CMS,WEC,CMS Energy,WEC Energy Group,Utilities Midwest,dormant,not cointegrated (p=0.95); slow/no mean reversion; unstable hedge ratio (drift 0.56),0.773,0.951,0.85,73.6,0.56,-0.34,-0.34,2026-12-29
-CNC/MOH,CNC,MOH,Centene Corporation,Molina,Medicaid managed care,dormant,unstable hedge ratio (drift 0.64),1.339,0.082,0.58,12.0,0.64,-2.04,-2.04,2026-12-29
-CNQ/CVE,CNQ,CVE,Canadian Natural,Cenovus,Canadian oil,dormant,not cointegrated (p=0.69),0.634,0.693,0.88,35.1,0.13,0.6,0.53,2026-12-29
-CNX/RRC,CNX,RRC,CNX Resources,Range Resources,Natural gas E&P,dormant,not cointegrated (p=0.50); unstable hedge ratio (drift 1.34),0.118,0.503,0.71,24.9,1.34,-0.63,-0.63,2026-12-29
-COF/SYF,COF,SYF,Capital One,Synchrony Financial,Card issuers,dormant,not cointegrated (p=0.39),1.104,0.391,0.83,14.2,0.04,0.74,0.74,2026-12-29
-COP/EOG,COP,EOG,ConocoPhillips,EOG Resources,E&P,dormant,not cointegrated (p=0.72); unstable hedge ratio (drift 0.70),0.978,0.719,0.88,31.1,0.7,1.33,1.33,2026-12-29
-COP/FANG,COP,FANG,ConocoPhillips,Diamondback Energy,E&P,dormant,not cointegrated (p=0.98); slow/no mean reversion; unstable hedge ratio (drift 0.54),0.886,0.976,0.81,281.3,0.54,1.75,1.75,2026-12-29
-COR/CAH,COR,CAH,Cencora,Cardinal Health,Drug distributors,dormant,not cointegrated (p=0.71); unstable hedge ratio (drift 0.60),0.475,0.708,0.61,27.0,0.6,1.4,1.4,2026-12-29
-CP/CNI,CP,CNI,Canadian Pacific Kansas City,Canadian National,Canadian railroads,dormant,not cointegrated (p=0.26),0.789,0.255,0.84,13.7,0.15,1.19,1.19,2026-12-29
-CPAY/WEX,CPAY,WEX,Corpay,WEX,Fleet payments,dormant,not cointegrated (p=0.78); unstable hedge ratio (drift 0.82),0.87,0.78,0.54,33.7,0.82,1.19,1.18,2026-12-29
-CPB/SJM,CPB,SJM,Campbell's,J.M. Smucker Company (The),Packaged food,dormant,not cointegrated (p=0.39); unstable hedge ratio (drift 18.69),0.013,0.389,0.57,21.9,18.69,-0.17,-0.17,2026-12-29
-CPRT/RBA,CPRT,RBA,Copart,RB Global,Vehicle auctions,dormant,not cointegrated (p=0.58); low return correlation (0.38); unstable hedge ratio (drift 1.53),0.455,0.581,0.38,29.4,1.53,1.67,1.67,2026-12-29
-CPT/MAA,CPT,MAA,Camden Property Trust,Mid-America Apartment Communities,Apartment REITs Sunbelt,dormant,not cointegrated (p=0.43),0.894,0.428,0.93,19.8,0.16,-0.67,-0.67,2026-12-29
-CRWD/ZS,CRWD,ZS,CrowdStrike,Zscaler,Cybersecurity,dormant,not cointegrated (p=0.66); slow/no mean reversion; unstable hedge ratio (drift 0.88),0.792,0.664,0.66,63.0,0.88,-0.88,-0.81,2026-12-29
-CTSH/INFY,CTSH,INFY,Cognizant,Infosys,IT services,dormant,not cointegrated (p=0.86),0.962,0.86,0.76,53.1,0.13,0.21,0.21,2026-12-29
-CUZ/HIW,CUZ,HIW,Cousins Properties,Highwoods,Office REITs Sunbelt,dormant,not cointegrated (p=0.37),0.751,0.366,0.88,13.7,0.08,1.73,1.73,2026-12-29
-CVS/CI,CVS,CI,CVS Health,Cigna,PBM / insurers,dormant,not cointegrated (p=0.45); low return correlation (0.47); unstable hedge ratio (drift 0.78),1.591,0.446,0.47,19.3,0.78,0.39,0.42,2026-12-29
-CWT/AWR,CWT,AWR,California Water,American States Water,Water utilities,dormant,not cointegrated (p=0.35),0.668,0.353,0.88,11.3,0.45,-0.79,-0.79,2026-12-29
-CZR/BYD,CZR,BYD,Caesars,Boyd Gaming,Regional casinos,dormant,negative hedge ratio; not cointegrated (p=0.61); low return correlation (0.32); unstable hedge ratio (drift 1.15),-0.427,0.606,0.32,21.8,1.15,1.83,1.83,2026-12-29
-CZR/MGM,CZR,MGM,Caesars,MGM Resorts,Casinos,dormant,not cointegrated (p=0.66); low return correlation (0.45); unstable hedge ratio (drift 3.70),0.191,0.661,0.45,32.6,3.7,1.01,1.01,2026-12-29
-D/DUK,D,DUK,Dominion Energy,Duke Energy,Utilities Southeast,dormant,not cointegrated (p=0.70),0.753,0.7,0.72,35.7,0.24,0.37,0.37,2026-12-29
-D/SO,D,SO,Dominion Energy,Southern Company,Utilities Southeast,dormant,not cointegrated (p=0.68),0.808,0.678,0.7,33.2,0.13,0.35,0.35,2026-12-29
-DAL/AAL,DAL,AAL,Delta Air Lines,American Airlines,Airlines,dormant,not cointegrated (p=0.78),0.519,0.781,0.87,53.5,0.28,0.94,1.17,2026-12-29
-DAL/UAL,DAL,UAL,Delta Air Lines,United Airlines Holdings,Airlines,dormant,not cointegrated (p=0.74),0.86,0.74,0.91,47.5,0.11,-0.15,-0.66,2026-12-29
-DDOG/DT,DDOG,DT,Datadog,Dynatrace,Observability,dormant,not cointegrated (p=0.73); unstable hedge ratio (drift 1.29),1.397,0.727,0.55,32.5,1.29,-1.46,-1.75,2026-12-29
-DE/AGCO,DE,AGCO,Deere & Company,AGCO,Ag equipment,dormant,not cointegrated (p=0.17); unstable hedge ratio (drift 6.17),0.08,0.166,0.74,18.1,6.17,-0.48,-0.48,2026-12-29
-DE/CNH,DE,CNH,Deere & Company,CNH Industrial,Ag equipment,dormant,not cointegrated (p=0.24),0.789,0.238,0.77,15.9,0.23,-1.25,-1.25,2026-12-29
-DG/DLTR,DG,DLTR,Dollar General,Dollar Tree,Dollar stores,dormant,not cointegrated (p=0.60); unstable hedge ratio (drift 0.63),0.559,0.605,0.68,26.6,0.63,0.57,0.57,2026-12-29
-DHI/LEN,DHI,LEN,D. R. Horton,Lennar,Homebuilders,dormant,unstable hedge ratio (drift 0.68),0.286,0.061,0.88,8.3,0.68,-0.76,-0.84,2026-12-29
-DINO/PBF,DINO,PBF,HF Sinclair,PBF Energy,Refiners,dormant,not cointegrated (p=0.40),0.867,0.399,0.79,18.0,0.27,-1.74,-1.95,2026-12-29
-DIS/CMCSA,DIS,CMCSA,Walt Disney Company (The),Comcast,Media conglomerates,dormant,not cointegrated (p=0.99); low return correlation (0.36); slow/no mean reversion; unstable hedge ratio (drift 6.97),0.09,0.991,0.36,235.5,6.97,1.56,1.52,2026-12-29
-DKNG/FLUT,DKNG,FLUT,DraftKings,Flutter,Online betting,dormant,not cointegrated (p=0.28); unstable hedge ratio (drift 0.79),0.58,0.282,0.66,10.8,0.79,-0.53,-0.53,2026-12-29
-DKS/ASO,DKS,ASO,Dick's Sporting Goods,Academy Sports,Sporting goods,dormant,negative hedge ratio; not cointegrated (p=0.84); low return correlation (0.47),-0.391,0.839,0.47,41.6,0.35,-1.53,-1.53,2026-12-29
-DOW/LYB,DOW,LYB,Dow Inc.,LyondellBasell,Commodity chemicals,dormant,not cointegrated (p=0.69),0.839,0.694,0.91,30.1,0.34,1.29,1.42,2026-12-29
-DPZ/PZZA,DPZ,PZZA,Domino's,Papa John's,Pizza chains,dormant,not cointegrated (p=0.75); low return correlation (0.31); unstable hedge ratio (drift 4.68),0.094,0.75,0.31,37.1,4.68,1.69,1.69,2026-12-29
-DRI/EAT,DRI,EAT,Darden Restaurants,Brinker,Casual dining,dormant,not cointegrated (p=0.50),0.272,0.502,0.52,18.3,0.31,1.16,1.16,2026-12-29
-DRI/TXRH,DRI,TXRH,Darden Restaurants,Texas Roadhouse,Casual dining,dormant,not cointegrated (p=0.84),0.452,0.837,0.6,37.4,0.4,1.67,1.67,2026-12-29
-DTE/AEE,DTE,AEE,DTE Energy,Ameren,Utilities Midwest,dormant,not cointegrated (p=0.85),1.013,0.854,0.85,36.5,0.1,1.61,1.61,2026-12-29
-DTE/WEC,DTE,WEC,DTE Energy,WEC Energy Group,Utilities Midwest,dormant,not cointegrated (p=0.88); unstable hedge ratio (drift 0.87),0.826,0.883,0.83,58.6,0.87,0.02,0.02,2026-12-29
-DUK/SO,DUK,SO,Duke Energy,Southern Company,Utilities Southeast,dormant,not cointegrated (p=0.49),0.957,0.489,0.87,9.1,0.04,0.29,0.29,2026-12-29
-DVN/FANG,DVN,FANG,Devon Energy,Diamondback Energy,E&P,dormant,not cointegrated (p=0.35),0.844,0.348,0.84,16.1,0.01,0.46,0.46,2026-12-29
-EBAY/ETSY,EBAY,ETSY,eBay Inc.,Etsy,Online marketplaces,dormant,not cointegrated (p=0.28),0.482,0.278,0.53,14.1,0.15,-1.92,-1.92,2026-12-29
-ED/ES,ED,ES,Consolidated Edison,Eversource Energy,Utilities Northeast,dormant,not cointegrated (p=0.70),0.774,0.704,0.7,34.3,0.19,0.14,0.14,2026-12-29
-ED/PEG,ED,PEG,Consolidated Edison,Public Service Enterprise Group,Utilities Northeast,dormant,not cointegrated (p=0.60); unstable hedge ratio (drift 18.93),0.023,0.604,0.6,26.3,18.93,0.49,0.49,2026-12-29
-EFX/TRU,EFX,TRU,Equifax,TransUnion,Credit bureaus,dormant,not cointegrated (p=0.68),0.937,0.68,0.87,28.5,0.19,1.12,1.12,2026-12-29
-EGP/FR,EGP,FR,EastGroup,First Industrial,Industrial REITs,dormant,not cointegrated (p=0.67); unstable hedge ratio (drift 1.73),0.527,0.675,0.8,35.3,1.73,0.74,0.74,2026-12-29
-EIX/PCG,EIX,PCG,Edison International,PG&E Corporation,Utilities California,dormant,not cointegrated (p=0.15),0.764,0.15,0.89,17.9,0.07,0.2,0.2,2026-12-29
-ELV/CI,ELV,CI,Elevance Health,Cigna,Managed care,dormant,not cointegrated (p=0.60); unstable hedge ratio (drift 0.84),1.613,0.603,0.53,23.1,0.84,1.37,1.37,2026-12-29
-ELV/HUM,ELV,HUM,Elevance Health,Humana,Managed care,dormant,not cointegrated (p=0.12),0.319,0.121,0.6,10.0,0.22,-0.67,-0.67,2026-12-29
-EME/FIX,EME,FIX,Emcor,Comfort Systems USA,Specialty contractors,dormant,not cointegrated (p=0.31),0.443,0.307,0.87,11.8,0.02,1.82,2.03,2026-12-29
-EMN/CE,EMN,CE,Eastman Chemical,Celanese,Specialty chemicals,dormant,not cointegrated (p=0.70),0.325,0.697,0.57,25.4,0.36,-1.18,-1.18,2026-12-29
-ENB/TRP,ENB,TRP,Enbridge,TC Energy,Canadian pipelines,dormant,not cointegrated (p=0.96); slow/no mean reversion,0.723,0.961,0.85,137.0,0.07,-0.51,-0.51,2026-12-29
-ENPH/SEDG,ENPH,SEDG,Enphase,SolarEdge,Residential solar,dormant,not cointegrated (p=0.38),0.749,0.379,0.69,16.9,0.21,-0.1,0.09,2026-12-29
-EOG/DVN,EOG,DVN,EOG Resources,Devon Energy,E&P,dormant,not cointegrated (p=0.89); slow/no mean reversion; unstable hedge ratio (drift 0.55),0.962,0.892,0.87,87.1,0.55,0.35,0.35,2026-12-29
-EPAM/GLOB,EPAM,GLOB,EPAM,Globant,IT services,dormant,not cointegrated (p=0.68),1.172,0.675,0.73,21.1,0.12,1.68,1.68,2026-12-29
-EPD/ET,EPD,ET,Enterprise Products,Energy Transfer,Midstream MLPs,dormant,not cointegrated (p=0.63); unstable hedge ratio (drift 0.92),0.733,0.634,0.66,13.5,0.92,1.64,1.64,2026-12-29
-EPD/MPLX,EPD,MPLX,Enterprise Products,MPLX,Midstream MLPs,dormant,not cointegrated (p=0.36); unstable hedge ratio (drift 0.72),0.999,0.36,0.53,14.0,0.72,0.32,0.32,2026-12-29
-EQIX/DLR,EQIX,DLR,Equinix,Digital Realty,Data center REITs,dormant,not cointegrated (p=0.77); unstable hedge ratio (drift 0.89),1.254,0.768,0.81,23.2,0.89,1.63,1.63,2026-12-29
-EQT/AR,EQT,AR,EQT Corporation,Antero Resources,Natural gas E&P,dormant,not cointegrated (p=0.83),0.745,0.826,0.79,31.1,0.17,-0.26,-0.26,2026-12-29
-EQT/EXE,EQT,EXE,EQT Corporation,Expand Energy,Natural gas E&P,dormant,not cointegrated (p=0.22),0.736,0.217,0.79,16.8,0.28,-1.82,-1.82,2026-12-29
-EQT/RRC,EQT,RRC,EQT Corporation,Range Resources,Natural gas E&P,dormant,not cointegrated (p=0.77); unstable hedge ratio (drift 11.09),0.059,0.766,0.74,30.9,11.09,-1.36,-1.36,2026-12-29
-ESS/UDR,ESS,UDR,Essex Property Trust,"UDR, Inc.",Apartment REITs coastal,dormant,not cointegrated (p=0.85); slow/no mean reversion; unstable hedge ratio (drift 0.59),0.81,0.855,0.84,62.6,0.59,-1.06,-1.06,2026-12-29
-ETN/HUBB,ETN,HUBB,Eaton Corporation,Hubbell Incorporated,Electrical equipment,dormant,not cointegrated (p=0.44); unstable hedge ratio (drift 0.89),0.761,0.436,0.68,20.3,0.89,-1.04,-1.04,2026-12-29
-ETR/AEP,ETR,AEP,Entergy,American Electric Power,Utilities,dormant,not cointegrated (p=0.26),1.215,0.256,0.79,10.8,0.21,0.1,0.1,2026-12-29
-ETR/SO,ETR,SO,Entergy,Southern Company,Utilities South,dormant,not cointegrated (p=0.34); unstable hedge ratio (drift 0.79),1.095,0.337,0.64,18.1,0.79,-0.69,-0.69,2026-12-29
-EVR/LAZ,EVR,LAZ,Evercore,Lazard,Advisory boutiques,dormant,not cointegrated (p=0.56),0.744,0.558,0.76,23.0,0.22,0.92,0.92,2026-12-29
-EVR/PJT,EVR,PJT,Evercore,PJT Partners,Advisory boutiques,dormant,not cointegrated (p=0.70); unstable hedge ratio (drift 0.53),0.704,0.705,0.72,33.0,0.53,1.16,1.16,2026-12-29
-EVRG/AEE,EVRG,AEE,Evergy,Ameren,Utilities Midwest,dormant,not cointegrated (p=0.68),1.066,0.68,0.84,18.9,0.26,-0.5,-0.5,2026-12-29
-EVRG/LNT,EVRG,LNT,Evergy,Alliant Energy,Utilities Midwest,dormant,not cointegrated (p=0.57),0.848,0.565,0.85,29.1,0.45,-0.51,-0.51,2026-12-29
-EWBC/CATY,EWBC,CATY,East West Bancorp,Cathay General,Regional banks,dormant,not cointegrated (p=0.13),0.69,0.125,0.79,10.7,0.13,-0.1,-0.1,2026-12-29
-EXC/PPL,EXC,PPL,Exelon,PPL Corporation,Utilities Mid-Atlantic,dormant,not cointegrated (p=0.57),0.881,0.572,0.8,16.3,0.2,1.0,1.0,2026-12-29
-EXE/AR,EXE,AR,Expand Energy,Antero Resources,Natural gas E&P,dormant,not cointegrated (p=0.51); unstable hedge ratio (drift 0.75),0.384,0.509,0.76,29.8,0.75,0.2,0.2,2026-12-29
-EXP/MLM,EXP,MLM,Eagle Materials,Martin Marietta Materials,Cement & aggregates,dormant,not cointegrated (p=0.86),0.774,0.855,0.73,37.1,0.33,-2.21,-2.21,2026-12-29
-EXR/CUBE,EXR,CUBE,Extra Space Storage,CubeSmart,Self-storage REITs,dormant,not cointegrated (p=0.25),0.854,0.254,0.91,12.8,0.19,1.73,1.73,2026-12-29
-F/STLA,F,STLA,Ford Motor Company,Stellantis,Automakers,dormant,not cointegrated (p=0.37); low return correlation (0.48); unstable hedge ratio (drift 3.10),0.073,0.366,0.48,18.1,3.1,1.9,1.92,2026-12-29
-FANG/EOG,FANG,EOG,Diamondback Energy,EOG Resources,E&P,dormant,not cointegrated (p=0.79); unstable hedge ratio (drift 0.69),0.67,0.791,0.84,32.6,0.69,-0.98,-0.98,2026-12-29
-FAST/GWW,FAST,GWW,Fastenal,W. W. Grainger,Industrial distribution,dormant,not cointegrated (p=0.47),0.589,0.474,0.59,19.1,0.31,-1.02,-1.02,2026-12-29
-FAST/MSM,FAST,MSM,Fastenal,MSC Industrial,Industrial distribution,dormant,not cointegrated (p=0.49); low return correlation (0.46); unstable hedge ratio (drift 1.41),0.39,0.492,0.46,21.1,1.41,-0.24,-0.24,2026-12-29
-FCX/SCCO,FCX,SCCO,Freeport-McMoRan,Southern Copper,Copper,dormant,not cointegrated (p=0.12),0.955,0.123,0.9,8.9,0.3,0.75,0.75,2026-12-29
-FCX/TECK,FCX,TECK,Freeport-McMoRan,Teck Resources,Copper,dormant,not cointegrated (p=0.33); unstable hedge ratio (drift 0.78),0.889,0.327,0.81,15.2,0.78,0.25,0.27,2026-12-29
-FHN/RF,FHN,RF,First Horizon,Regions Financial Corporation,Regional banks South,dormant,not cointegrated (p=0.69),0.774,0.694,0.83,19.1,0.17,-0.76,-0.63,2026-12-29
-FITB/HBAN,FITB,HBAN,Fifth Third Bancorp,Huntington Bancshares,Regional banks,dormant,not cointegrated (p=0.46),0.575,0.458,0.87,34.2,0.19,-1.15,-1.15,2026-12-29
-FIVE/OLLI,FIVE,OLLI,Five Below,Ollie's,Discount retail,dormant,negative hedge ratio; not cointegrated (p=0.66); low return correlation (0.44),-0.081,0.663,0.44,22.0,0.18,-2.3,-2.3,2026-12-29
-FLEX/JBL,FLEX,JBL,Flex Ltd.,Jabil,EMS,dormant,not cointegrated (p=0.21),1.857,0.214,0.81,17.3,0.16,-1.37,-1.31,2026-12-29
-FRT/KIM,FRT,KIM,Federal Realty Investment Trust,Kimco Realty,Shopping center REITs,dormant,not cointegrated (p=0.92); slow/no mean reversion; unstable hedge ratio (drift 0.55),0.758,0.916,0.76,64.8,0.55,-1.11,-1.11,2026-12-29
-FTNT/CHKP,FTNT,CHKP,Fortinet,Check Point,Firewalls,dormant,negative hedge ratio; not cointegrated (p=0.98); low return correlation (0.44); slow/no mean reversion; unstable hedge ratio (drift 1.35),-0.861,0.981,0.44,428.8,1.35,2.01,2.21,2026-12-29
-GD/HII,GD,HII,General Dynamics,Huntington Ingalls Industries,Shipbuilders,dormant,negative hedge ratio; not cointegrated (p=0.21); unstable hedge ratio (drift 11.39),-0.047,0.212,0.6,14.6,11.39,1.35,1.35,2026-12-29
-GIS/CAG,GIS,CAG,General Mills,Conagra,Packaged food,dormant,not cointegrated (p=0.22),0.996,0.223,0.83,14.1,0.1,-2.39,-2.47,2026-12-29
-GIS/CPB,GIS,CPB,General Mills,Campbell's,Packaged food,dormant,not cointegrated (p=0.66),0.947,0.658,0.75,22.7,0.32,-1.03,-1.1,2026-12-29
-GIS/POST,GIS,POST,General Mills,Post Holdings,Packaged food,dormant,not cointegrated (p=0.55); low return correlation (0.43); unstable hedge ratio (drift 1.20),0.464,0.547,0.43,28.4,1.2,-0.98,-0.98,2026-12-29
-GM/F,GM,F,General Motors,Ford Motor Company,Detroit automakers,dormant,not cointegrated (p=0.65); unstable hedge ratio (drift 0.76),0.257,0.651,0.63,11.9,0.76,1.53,1.5,2026-12-29
-GOOGL/META,GOOGL,META,Alphabet Inc. (Class A),Meta Platforms,Digital advertising,dormant,negative hedge ratio; not cointegrated (p=0.61); low return correlation (0.32); unstable hedge ratio (drift 1.11),-0.1,0.608,0.32,28.1,1.11,-0.38,-0.37,2026-12-29
-GPC/LKQ,GPC,LKQ,Genuine Parts Company,LKQ,Auto parts distribution,dormant,negative hedge ratio; not cointegrated (p=0.70); unstable hedge ratio (drift 9.96),-0.084,0.7,0.54,32.4,9.96,-0.93,-0.93,2026-12-29
-GS/MS,GS,MS,Goldman Sachs,Morgan Stanley,Investment banks,dormant,not cointegrated (p=0.14),0.837,0.14,0.88,10.5,0.23,0.24,0.16,2026-12-29
-GSK/SNY,GSK,SNY,GSK,Sanofi,European pharma,dormant,not cointegrated (p=0.14); unstable hedge ratio (drift 5.22),0.069,0.138,0.52,15.1,5.22,-0.42,-0.48,2026-12-29
-GWW/MSM,GWW,MSM,W. W. Grainger,MSC Industrial,Industrial distribution,dormant,not cointegrated (p=0.28); low return correlation (0.39); unstable hedge ratio (drift 1.77),0.649,0.281,0.39,14.1,1.77,0.11,0.11,2026-12-29
-HAL/BKR,HAL,BKR,Halliburton,Baker Hughes,Oilfield services,dormant,not cointegrated (p=0.22); unstable hedge ratio (drift 0.69),0.689,0.224,0.63,13.2,0.69,0.08,0.08,2026-12-29
-HAS/MAT,HAS,MAT,Hasbro,Mattel,Toys,dormant,negative hedge ratio; not cointegrated (p=0.75); low return correlation (0.27); unstable hedge ratio (drift 11.78),-0.062,0.751,0.27,38.9,11.78,-0.55,-0.55,2026-12-29
-HBAN/KEY,HBAN,KEY,Huntington Bancshares,KeyCorp,Regional banks,dormant,not cointegrated (p=0.28),1.059,0.278,0.85,19.9,0.42,0.37,0.37,2026-12-29
-HBAN/RF,HBAN,RF,Huntington Bancshares,Regions Financial Corporation,Regional banks,dormant,not cointegrated (p=0.65),0.918,0.646,0.83,26.5,0.21,-0.2,-0.2,2026-12-29
-HCA/THC,HCA,THC,HCA Healthcare,Tenet,Hospitals,dormant,not cointegrated (p=0.86); unstable hedge ratio (drift 2.03),0.2,0.858,0.67,42.9,2.03,1.43,1.43,2026-12-29
-HCA/UHS,HCA,UHS,HCA Healthcare,Universal Health Services,Hospitals,dormant,not cointegrated (p=0.10); unstable hedge ratio (drift 0.52),0.798,0.104,0.7,12.4,0.52,0.56,0.56,2026-12-29
-HD/LOW,HD,LOW,Home Depot (The),Lowe's,Home improvement,dormant,not cointegrated (p=0.63),0.566,0.634,0.92,27.6,0.19,-0.53,-0.63,2026-12-29
-HIG/CINF,HIG,CINF,Hartford (The),Cincinnati Financial,P&C insurers,dormant,not cointegrated (p=0.23); unstable hedge ratio (drift 1.16),0.18,0.232,0.7,12.5,1.16,-0.81,-0.81,2026-12-29
-HLT/H,HLT,H,Hilton Worldwide,Hyatt,Hotels,dormant,not cointegrated (p=0.55),0.603,0.554,0.75,26.0,0.39,0.2,0.2,2026-12-29
-HP/PTEN,HP,PTEN,Helmerich & Payne,Patterson-UTI,Land drillers,dormant,not cointegrated (p=0.15); unstable hedge ratio (drift 1.10),0.487,0.148,0.77,10.7,1.1,-0.83,-0.83,2026-12-29
-HPQ/DELL,HPQ,DELL,HP Inc.,Dell Technologies,PCs,dormant,not cointegrated (p=0.69); low return correlation (0.40),0.352,0.686,0.4,21.8,0.11,1.6,1.69,2026-12-29
-HRL/TSN,HRL,TSN,Hormel Foods,Tyson Foods,Protein,dormant,negative hedge ratio; not cointegrated (p=0.75); low return correlation (0.26); unstable hedge ratio (drift 17.98),-0.045,0.751,0.26,30.3,17.98,-1.08,-1.08,2026-12-29
-HST/PK,HST,PK,Host Hotels & Resorts,Park Hotels,Hotel REITs,dormant,not cointegrated (p=0.54),0.626,0.544,0.8,35.5,0.35,-1.01,-1.01,2026-12-29
-HSY/MDLZ,HSY,MDLZ,Hershey Company (The),Mondelez International,Confectionery,dormant,negative hedge ratio; not cointegrated (p=0.25); unstable hedge ratio (drift 0.97),-0.584,0.25,0.57,14.7,0.97,0.74,0.74,2026-12-29
-HUM/UNH,HUM,UNH,Humana,UnitedHealth Group,Medicare Advantage,dormant,not cointegrated (p=0.95); unstable hedge ratio (drift 0.92),2.002,0.946,0.7,58.0,0.92,1.18,1.1,2026-12-29
-IBM/ACN,IBM,ACN,IBM,Accenture,IT services,dormant,not cointegrated (p=0.17); low return correlation (0.49); unstable hedge ratio (drift 0.70),0.197,0.167,0.49,13.3,0.7,1.77,1.83,2026-12-29
-ICE/CME,ICE,CME,Intercontinental Exchange,CME Group,Exchanges,dormant,not cointegrated (p=0.10),0.773,0.104,0.54,15.0,0.4,0.87,0.87,2026-12-29
-IEX/NDSN,IEX,NDSN,IDEX Corporation,Nordson Corporation,Precision/flow,dormant,not cointegrated (p=0.12); unstable hedge ratio (drift 0.91),0.902,0.122,0.68,10.3,0.91,-0.27,-0.27,2026-12-29
-INFY/WIT,INFY,WIT,Infosys,Wipro,Indian IT services,dormant,not cointegrated (p=0.12); low return correlation (0.49); unstable hedge ratio (drift 0.50),0.92,0.119,0.49,9.8,0.5,-0.85,-0.43,2026-12-29
-INVH/AMH,INVH,AMH,Invitation Homes,American Homes 4 Rent,Single-family rental REITs,dormant,not cointegrated (p=0.96),0.919,0.962,0.88,38.4,0.12,-0.91,-0.91,2026-12-29
-IP/PKG,IP,PKG,International Paper,Packaging Corporation of America,Containerboard,dormant,not cointegrated (p=0.74); unstable hedge ratio (drift 1.22),0.296,0.743,0.75,33.1,1.22,-0.81,-0.81,2026-12-29
-IP/SW,IP,SW,International Paper,Smurfit Westrock,Containerboard,dormant,not cointegrated (p=0.39),0.982,0.388,0.78,23.1,0.14,-0.3,-0.3,2026-12-29
-IQV/ICLR,IQV,ICLR,IQVIA,ICON,CROs,dormant,not cointegrated (p=0.38),0.701,0.38,0.55,14.4,0.16,-0.39,-0.39,2026-12-29
-IR/DOV,IR,DOV,Ingersoll Rand,Dover Corporation,Diversified industrials,dormant,not cointegrated (p=0.67),0.58,0.675,0.68,28.1,0.4,1.14,1.14,2026-12-29
-ITW/DOV,ITW,DOV,Illinois Tool Works,Dover Corporation,Diversified industrials,dormant,not cointegrated (p=0.43); unstable hedge ratio (drift 3.50),0.094,0.431,0.63,20.4,3.5,0.56,0.56,2026-12-29
-J/ACM,J,ACM,Jacobs Solutions,AECOM,Engineering services,dormant,negative hedge ratio; not cointegrated (p=0.56); unstable hedge ratio (drift 7.69),-0.037,0.559,0.52,22.3,7.69,-0.34,-0.34,2026-12-29
-JBHT/HUBG,JBHT,HUBG,J.B. Hunt,Hub Group,Intermodal,dormant,not cointegrated (p=0.41); low return correlation (0.45),0.147,0.414,0.45,26.0,0.08,1.45,1.45,2026-12-29
-JNJ/MRK,JNJ,MRK,Johnson & Johnson,Merck & Co.,Big pharma,dormant,unstable hedge ratio (drift 0.95),0.663,0.029,0.53,7.9,0.95,-0.04,-0.13,2026-12-29
-JNJ/PFE,JNJ,PFE,Johnson & Johnson,Pfizer,Big pharma,dormant,not cointegrated (p=0.45); low return correlation (0.39); unstable hedge ratio (drift 0.63),0.859,0.446,0.39,21.7,0.63,0.94,0.94,2026-12-29
-JPM/BAC,JPM,BAC,JPMorgan Chase,Bank of America,Money-center banks,dormant,not cointegrated (p=0.81); unstable hedge ratio (drift 0.59),0.586,0.812,0.79,32.6,0.59,-0.73,-0.71,2026-12-29
-JPM/C,JPM,C,JPMorgan Chase,Citigroup,Money-center banks,dormant,not cointegrated (p=0.80),0.604,0.802,0.71,31.2,0.36,-0.41,-0.47,2026-12-29
-JPM/WFC,JPM,WFC,JPMorgan Chase,Wells Fargo,Money-center banks,dormant,not cointegrated (p=0.72); unstable hedge ratio (drift 1.02),0.699,0.72,0.76,38.5,1.02,-1.1,-1.11,2026-12-29
-KBH/MTH,KBH,MTH,KB Home,Meritage Homes,Homebuilders,dormant,not cointegrated (p=0.51),1.137,0.508,0.91,25.2,0.35,-1.11,-1.11,2026-12-29
-KEY/CFG,KEY,CFG,KeyCorp,Citizens Financial Group,Regional banks,dormant,not cointegrated (p=0.63),0.727,0.627,0.92,27.6,0.06,-1.08,-1.08,2026-12-29
-KEY/FITB,KEY,FITB,KeyCorp,Fifth Third Bancorp,Regional banks,dormant,not cointegrated (p=0.91); unstable hedge ratio (drift 0.52),0.694,0.907,0.88,54.1,0.52,-1.54,-1.54,2026-12-29
-KIM/BRX,KIM,BRX,Kimco Realty,Brixmor,Shopping center REITs,dormant,not cointegrated (p=0.94),1.129,0.94,0.88,46.9,0.02,1.21,1.21,2026-12-29
-KIM/REG,KIM,REG,Kimco Realty,Regency Centers,Shopping center REITs,dormant,not cointegrated (p=0.97); slow/no mean reversion,1.326,0.974,0.81,108.8,0.25,0.88,0.88,2026-12-29
-KKR/APO,KKR,APO,KKR & Co.,Apollo Global Management,Alt managers,dormant,not cointegrated (p=0.27),0.981,0.268,0.82,18.3,0.12,0.08,0.08,2026-12-29
-KMI/OKE,KMI,OKE,Kinder Morgan,Oneok,Midstream,dormant,not cointegrated (p=0.26); unstable hedge ratio (drift 0.54),0.588,0.258,0.76,14.9,0.54,1.12,1.12,2026-12-29
-KMI/WMB,KMI,WMB,Kinder Morgan,Williams Companies,Midstream,dormant,not cointegrated (p=0.35); unstable hedge ratio (drift 0.52),0.808,0.351,0.83,15.0,0.52,0.23,0.27,2026-12-29
-KNSL/RLI,KNSL,RLI,Kinsale,RLI,E&S insurers,dormant,not cointegrated (p=0.73),0.708,0.729,0.7,22.0,0.37,2.02,2.02,2026-12-29
-KNX/WERN,KNX,WERN,Knight-Swift,Werner,Truckload,dormant,not cointegrated (p=0.41); unstable hedge ratio (drift 0.91),0.53,0.408,0.76,20.0,0.91,-0.1,-0.1,2026-12-29
-KO/PEP,KO,PEP,Coca-Cola Company (The),PepsiCo,Soft drinks,dormant,negative hedge ratio; not cointegrated (p=0.51); unstable hedge ratio (drift 0.50),-0.682,0.509,0.62,25.2,0.5,0.63,0.63,2026-12-29
-KR/ACI,KR,ACI,Kroger,Albertsons,Grocers,dormant,not cointegrated (p=0.80); unstable hedge ratio (drift 3.12),0.221,0.799,0.61,35.4,3.12,1.11,1.08,2026-12-29
-LAD/GPI,LAD,GPI,Lithia Motors,Group 1 Automotive,Auto dealers,dormant,negative hedge ratio; not cointegrated (p=0.56); unstable hedge ratio (drift 5.04),-0.028,0.557,0.66,24.5,5.04,-0.46,-0.46,2026-12-29
-LAMR/OUT,LAMR,OUT,Lamar,Outfront Media,Billboard REITs,dormant,not cointegrated (p=0.55),0.742,0.554,0.69,25.0,0.22,-1.77,-1.77,2026-12-29
-LDOS/BAH,LDOS,BAH,Leidos,Booz Allen,Gov IT services,dormant,not cointegrated (p=0.91); slow/no mean reversion; unstable hedge ratio (drift 1.54),0.734,0.905,0.66,88.7,1.54,-1.47,-1.39,2026-12-29
-LDOS/CACI,LDOS,CACI,Leidos,CACI,Gov IT services,dormant,not cointegrated (p=0.61); unstable hedge ratio (drift 1.76),0.597,0.608,0.64,50.4,1.76,0.17,0.29,2026-12-29
-LEN/PHM,LEN,PHM,Lennar,PulteGroup,Homebuilders,dormant,not cointegrated (p=0.94); slow/no mean reversion,1.305,0.936,0.86,91.6,0.18,-1.86,-1.84,2026-12-29
-LH/DGX,LH,DGX,Labcorp,Quest Diagnostics,Lab testing,dormant,not cointegrated (p=0.29); unstable hedge ratio (drift 0.78),1.006,0.29,0.73,11.4,0.78,0.09,0.09,2026-12-29
-LHX/LMT,LHX,LMT,L3Harris,Lockheed Martin,Defense primes,dormant,not cointegrated (p=0.97); slow/no mean reversion; unstable hedge ratio (drift 0.60),0.573,0.968,0.68,129.2,0.6,0.75,0.75,2026-12-29
-LHX/NOC,LHX,NOC,L3Harris,Northrop Grumman,Defense primes,dormant,not cointegrated (p=0.80),0.943,0.801,0.7,34.6,0.22,-0.45,-0.45,2026-12-29
-LIN/APD,LIN,APD,Linde plc,Air Products,Industrial gases,dormant,not cointegrated (p=0.42),0.651,0.419,0.61,18.6,0.15,1.96,1.75,2026-12-29
-LMT/GD,LMT,GD,Lockheed Martin,General Dynamics,Defense primes,dormant,not cointegrated (p=0.50); unstable hedge ratio (drift 0.50),0.635,0.503,0.64,31.9,0.5,0.71,0.71,2026-12-29
-LMT/NOC,LMT,NOC,Lockheed Martin,Northrop Grumman,Defense primes,dormant,not cointegrated (p=0.36); unstable hedge ratio (drift 0.81),0.532,0.365,0.73,20.1,0.81,0.75,0.69,2026-12-29
-LNT/XEL,LNT,XEL,Alliant Energy,Xcel Energy,Utilities Midwest,dormant,not cointegrated (p=0.16),1.119,0.161,0.83,11.2,0.01,-1.56,-1.56,2026-12-29
-LPLA/RJF,LPLA,RJF,LPL Financial,Raymond James Financial,Wealth/brokerage,dormant,not cointegrated (p=0.89),1.159,0.894,0.7,34.1,0.25,-0.96,-0.96,2026-12-29
-LRCX/KLAC,LRCX,KLAC,Lam Research,KLA Corporation,Semi equipment,dormant,not cointegrated (p=0.23),1.126,0.234,0.9,14.5,0.24,-1.32,-1.34,2026-12-29
-LUV/ALK,LUV,ALK,Southwest Airlines,Alaska Air,Airlines,dormant,not cointegrated (p=0.28); unstable hedge ratio (drift 0.86),0.424,0.276,0.76,15.9,0.86,0.01,0.06,2026-12-29
-LYB/WLK,LYB,WLK,LyondellBasell,Westlake,Commodity chemicals,dormant,not cointegrated (p=0.21); unstable hedge ratio (drift 1.13),0.343,0.209,0.55,21.8,1.13,-1.37,-1.37,2026-12-29
-M/KSS,M,KSS,Macy's,Kohl's,Department stores,dormant,not cointegrated (p=0.96); unstable hedge ratio (drift 1.55),0.324,0.962,0.64,41.1,1.55,-1.76,-1.7,2026-12-29
-MAA/UDR,MAA,UDR,Mid-America Apartment Communities,"UDR, Inc.",Apartment REITs,dormant,not cointegrated (p=0.73),0.722,0.727,0.86,41.2,0.11,-0.45,-0.45,2026-12-29
-MAR/H,MAR,H,Marriott International,Hyatt,Hotels,dormant,not cointegrated (p=0.70),0.793,0.705,0.74,25.5,0.23,0.84,0.84,2026-12-29
-MAS/FBIN,MAS,FBIN,Masco,Fortune Brands,Building products,dormant,not cointegrated (p=0.56); unstable hedge ratio (drift 1.58),0.283,0.564,0.72,28.7,1.58,-0.55,-0.55,2026-12-29
-MCD/QSR,MCD,QSR,McDonald's,Restaurant Brands,Quick service,dormant,negative hedge ratio; not cointegrated (p=0.74); low return correlation (0.41); unstable hedge ratio (drift 3.12),-0.502,0.742,0.41,33.0,3.12,1.33,1.33,2026-12-29
-MCD/YUM,MCD,YUM,McDonald's,Yum! Brands,Quick service,dormant,not cointegrated (p=0.62); unstable hedge ratio (drift 0.61),1.041,0.623,0.61,32.6,0.61,1.88,1.88,2026-12-29
-MCHP/NXPI,MCHP,NXPI,Microchip Technology,NXP Semiconductors,MCU semis,dormant,not cointegrated (p=0.82); unstable hedge ratio (drift 1.26),0.674,0.818,0.79,40.5,1.26,-0.25,-0.29,2026-12-29
-MCK/COR,MCK,COR,McKesson,Cencora,Drug distributors,dormant,not cointegrated (p=0.70); unstable hedge ratio (drift 1.11),0.939,0.703,0.7,26.4,1.11,0.29,0.29,2026-12-29
-MCO/SPGI,MCO,SPGI,Moody's Corporation,S&P Global,Ratings agencies,dormant,not cointegrated (p=0.26),0.649,0.264,0.88,12.9,0.41,-1.33,-1.32,2026-12-29
-MDT/BSX,MDT,BSX,Medtronic,Boston Scientific,Med devices,dormant,not cointegrated (p=0.83); low return correlation (0.47); unstable hedge ratio (drift 5.76),0.074,0.826,0.47,46.4,5.76,-0.38,-0.32,2026-12-29
-MET/PRU,MET,PRU,MetLife,Prudential Financial,Life insurers,dormant,not cointegrated (p=0.29),1.242,0.295,0.75,18.5,0.03,-0.56,-0.56,2026-12-29
-MGM/LVS,MGM,LVS,MGM Resorts,Las Vegas Sands,Casinos,dormant,not cointegrated (p=0.79); low return correlation (0.39); unstable hedge ratio (drift 8.58),0.3,0.793,0.39,46.5,8.58,0.74,0.74,2026-12-29
-MKSI/ENTG,MKSI,ENTG,MKS,Entegris,Semi materials/subsystems,dormant,not cointegrated (p=0.98); slow/no mean reversion; unstable hedge ratio (drift 1.58),0.78,0.98,0.84,462.9,1.58,-1.31,-1.31,2026-12-29
-MLM/CRH,MLM,CRH,Martin Marietta Materials,CRH plc,Aggregates,dormant,not cointegrated (p=0.59),0.721,0.587,0.78,11.7,0.17,2.04,2.04,2026-12-29
-MLM/VMC,MLM,VMC,Martin Marietta Materials,Vulcan Materials Company,Aggregates,dormant,not cointegrated (p=0.61),1.19,0.611,0.89,28.9,0.1,0.61,0.61,2026-12-29
-MO/BTI,MO,BTI,Altria,British American Tobacco,Tobacco,dormant,not cointegrated (p=0.57),1.154,0.571,0.6,24.7,0.28,1.57,1.56,2026-12-29
-MOS/NTR,MOS,NTR,Mosaic Company (The),Nutrien,Fertilizers,dormant,not cointegrated (p=0.54); unstable hedge ratio (drift 0.90),0.56,0.543,0.53,23.6,0.9,1.2,1.2,2026-12-29
-MPC/PSX,MPC,PSX,Marathon Petroleum,Phillips 66,Refiners,dormant,not cointegrated (p=0.62),1.275,0.618,0.89,15.8,0.23,-2.32,-2.13,2026-12-29
-MRK/PFE,MRK,PFE,Merck & Co.,Pfizer,Big pharma,dormant,not cointegrated (p=0.54); low return correlation (0.49),1.338,0.543,0.49,21.9,0.2,1.4,1.54,2026-12-29
-MRSH/AJG,MRSH,AJG,Marsh McLennan,Arthur J. Gallagher & Co.,Insurance brokers,dormant,unstable hedge ratio (drift 0.81),0.68,0.093,0.82,18.2,0.81,1.23,1.23,2026-12-29
-MRVL/AVGO,MRVL,AVGO,Marvell Technology,Broadcom,Custom silicon/networking,dormant,not cointegrated (p=0.65); unstable hedge ratio (drift 0.94),2.377,0.651,0.6,39.3,0.94,-1.84,-1.93,2026-12-29
-MS/SCHW,MS,SCHW,Morgan Stanley,Charles Schwab Corporation,Wealth/brokerage,dormant,not cointegrated (p=0.80); low return correlation (0.44); unstable hedge ratio (drift 2.89),0.616,0.803,0.44,43.1,2.89,-1.38,-1.35,2026-12-29
-MTDR/PR,MTDR,PR,Matador,Permian Resources,E&P Permian,dormant,not cointegrated (p=0.83),0.566,0.83,0.87,38.2,0.16,-1.06,-1.11,2026-12-29
-NDAQ/ICE,NDAQ,ICE,"Nasdaq, Inc.",Intercontinental Exchange,Exchanges,dormant,not cointegrated (p=0.78); unstable hedge ratio (drift 0.55),0.839,0.778,0.64,35.0,0.55,1.0,1.0,2026-12-29
-NEE/DUK,NEE,DUK,NextEra Energy,Duke Energy,Utilities large-cap,dormant,not cointegrated (p=0.65),0.844,0.648,0.65,25.7,0.34,-0.07,-0.07,2026-12-29
-NEM/AEM,NEM,AEM,Newmont,Agnico Eagle,Gold miners,dormant,not cointegrated (p=0.20),0.636,0.196,0.9,12.8,0.46,-0.24,-0.28,2026-12-29
-NEM/B,NEM,B,Newmont,Barrick Mining,Gold miners,dormant,not cointegrated (p=0.28),0.657,0.276,0.9,18.3,0.36,0.09,0.07,2026-12-29
-NKE/LULU,NKE,LULU,"Nike, Inc.",Lululemon Athletica,Athletic apparel,dormant,not cointegrated (p=0.10); low return correlation (0.45),0.767,0.103,0.45,10.0,0.05,-1.16,-1.25,2026-12-29
-NNN/ADC,NNN,ADC,NNN REIT,Agree Realty,Net lease REITs,dormant,not cointegrated (p=0.38),0.739,0.378,0.8,29.2,0.09,-1.14,-1.14,2026-12-29
-NNN/EPRT,NNN,EPRT,NNN REIT,Essential Properties,Net lease REITs,dormant,not cointegrated (p=0.29); unstable hedge ratio (drift 0.55),0.477,0.286,0.77,27.7,0.55,-0.56,-0.56,2026-12-29
-NOC/GD,NOC,GD,Northrop Grumman,General Dynamics,Defense primes,dormant,negative hedge ratio; not cointegrated (p=0.82); unstable hedge ratio (drift 3.72),-0.127,0.824,0.64,50.1,3.72,1.25,1.25,2026-12-29
-NOV/FTI,NOV,FTI,NOV,TechnipFMC,Oilfield equipment,dormant,not cointegrated (p=0.12); unstable hedge ratio (drift 0.78),0.48,0.121,0.67,7.4,0.78,0.33,0.33,2026-12-29
-NTAP/P,NTAP,P,NetApp,Everpure,Enterprise storage,dormant,not cointegrated (p=0.64); unstable hedge ratio (drift 0.71),0.962,0.635,0.67,32.3,0.71,-1.29,-1.16,2026-12-29
-NTRS/BNY,NTRS,BNY,Northern Trust,BNY Mellon,Custody banks,dormant,not cointegrated (p=0.12),0.861,0.122,0.78,8.9,0.06,-1.74,-1.74,2026-12-29
-NUE/CMC,NUE,CMC,Nucor,Commercial Metals,Steel,dormant,negative hedge ratio; not cointegrated (p=0.63); unstable hedge ratio (drift 1.11),-0.393,0.627,0.75,39.7,1.11,1.69,1.69,2026-12-29
-NUE/STLD,NUE,STLD,Nucor,Steel Dynamics,Steel,dormant,not cointegrated (p=0.97); slow/no mean reversion,1.152,0.973,0.89,164.8,0.48,1.48,1.48,2026-12-29
-NVR/PHM,NVR,PHM,"NVR, Inc.",PulteGroup,Homebuilders,dormant,not cointegrated (p=0.91); slow/no mean reversion,0.977,0.909,0.78,75.1,0.36,-1.43,-1.43,2026-12-29
-NVT/HUBB,NVT,HUBB,nVent,Hubbell Incorporated,Electrical equipment,dormant,not cointegrated (p=0.69); unstable hedge ratio (drift 2.16),0.82,0.694,0.67,42.2,2.16,-0.33,-0.33,2026-12-29
-NXPI/ON,NXPI,ON,NXP Semiconductors,ON Semiconductor,Auto semis,dormant,not cointegrated (p=0.68); unstable hedge ratio (drift 0.75),0.477,0.682,0.76,24.6,0.75,1.12,1.27,2026-12-29
-NXPI/STM,NXPI,STM,NXP Semiconductors,STMicroelectronics,Auto/industrial semis,dormant,not cointegrated (p=0.48); unstable hedge ratio (drift 0.83),0.326,0.477,0.71,19.2,0.83,1.02,1.25,2026-12-29
-O/NNN,O,NNN,Realty Income,NNN REIT,Net lease REITs,dormant,not cointegrated (p=0.67),0.642,0.674,0.81,30.0,0.18,0.91,0.91,2026-12-29
-ODFL/SAIA,ODFL,SAIA,Old Dominion,Saia,LTL trucking,dormant,not cointegrated (p=0.13),0.726,0.125,0.82,20.5,0.42,0.11,0.11,2026-12-29
-ODFL/XPO,ODFL,XPO,Old Dominion,XPO,LTL trucking,dormant,not cointegrated (p=0.68); unstable hedge ratio (drift 1.07),0.775,0.678,0.77,32.7,1.07,-1.02,-1.02,2026-12-29
-OGE/EVRG,OGE,EVRG,OGE Energy,Evergy,Utilities Plains,dormant,not cointegrated (p=0.50),1.019,0.504,0.83,13.1,0.24,0.87,0.87,2026-12-29
-OGS/SR,OGS,SR,ONE Gas,Spire,Gas utilities,dormant,not cointegrated (p=0.96); slow/no mean reversion,0.872,0.962,0.82,96.2,0.25,1.67,1.67,2026-12-29
-OHI/SBRA,OHI,SBRA,Omega Healthcare,Sabra,Skilled nursing REITs,dormant,not cointegrated (p=0.45),0.675,0.45,0.81,14.0,0.38,-1.28,-1.28,2026-12-29
-OLN/WLK,OLN,WLK,Olin,Westlake,Chlor-alkali,dormant,not cointegrated (p=0.25),0.906,0.253,0.65,14.0,0.42,0.21,0.21,2026-12-29
-ON/STM,ON,STM,ON Semiconductor,STMicroelectronics,Power semis,dormant,not cointegrated (p=0.37),0.656,0.369,0.75,18.6,0.03,-0.91,-0.61,2026-12-29
-ONTO/NVMI,ONTO,NVMI,Onto Innovation,Nova,Semi metrology,dormant,not cointegrated (p=0.63),0.625,0.629,0.84,30.7,0.32,-0.92,-0.84,2026-12-29
-OSK/TEX,OSK,TEX,Oshkosh,Terex,Specialty vehicles,dormant,not cointegrated (p=0.54),0.65,0.543,0.7,14.8,0.29,-0.35,-0.35,2026-12-29
-OVV/DVN,OVV,DVN,Ovintiv,Devon Energy,E&P,dormant,not cointegrated (p=0.60),1.39,0.604,0.86,32.0,0.37,-0.66,-0.66,2026-12-29
-OXY/APA,OXY,APA,Occidental Petroleum,APA Corporation,E&P,dormant,not cointegrated (p=0.55); unstable hedge ratio (drift 0.68),0.485,0.554,0.84,23.8,0.68,-0.61,-0.69,2026-12-29
-OXY/COP,OXY,COP,Occidental Petroleum,ConocoPhillips,E&P,dormant,not cointegrated (p=0.85); unstable hedge ratio (drift 1.12),0.777,0.848,0.84,45.2,1.12,-1.26,-1.32,2026-12-29
-PAG/GPI,PAG,GPI,Penske Automotive,Group 1 Automotive,Auto dealers,dormant,negative hedge ratio; not cointegrated (p=0.38),-0.758,0.38,0.53,11.9,0.02,0.82,0.82,2026-12-29
-PANW/CRWD,PANW,CRWD,Palo Alto Networks,CrowdStrike,Cybersecurity,dormant,not cointegrated (p=0.68),1.027,0.679,0.86,22.9,0.33,1.55,1.51,2026-12-29
-PANW/FTNT,PANW,FTNT,Palo Alto Networks,Fortinet,Cybersecurity,dormant,not cointegrated (p=0.29),1.095,0.289,0.73,21.1,0.21,-0.24,-0.25,2026-12-29
-PAYC/PCTY,PAYC,PCTY,Paycom,Paylocity,HR software,dormant,not cointegrated (p=0.31); unstable hedge ratio (drift 0.57),1.365,0.312,0.73,19.4,0.57,-0.88,-0.88,2026-12-29
-PB/CFR,PB,CFR,Prosperity Bancshares,Cullen/Frost,Regional banks Texas,dormant,not cointegrated (p=0.22),0.392,0.22,0.69,12.4,0.15,-0.96,-0.96,2026-12-29
-PCAR/CMI,PCAR,CMI,Paccar,Cummins,Heavy trucks,dormant,not cointegrated (p=0.46); unstable hedge ratio (drift 1.64),0.307,0.463,0.51,19.7,1.64,1.0,1.0,2026-12-29
-PEG/EXC,PEG,EXC,Public Service Enterprise Group,Exelon,Utilities Mid-Atlantic,dormant,not cointegrated (p=0.32); unstable hedge ratio (drift 0.54),0.838,0.32,0.64,15.3,0.54,1.74,1.74,2026-12-29
-PEP/MDLZ,PEP,MDLZ,PepsiCo,Mondelez International,Snacks,dormant,negative hedge ratio; not cointegrated (p=0.38); unstable hedge ratio (drift 1.30),-0.278,0.38,0.59,17.5,1.3,0.8,0.8,2026-12-29
-PFE/BMY,PFE,BMY,Pfizer,Bristol Myers Squibb,Big pharma,dormant,not cointegrated (p=0.60),0.699,0.602,0.57,24.2,0.24,-0.6,-0.75,2026-12-29
-PG/CHD,PG,CHD,Procter & Gamble,Church & Dwight,Household products,dormant,not cointegrated (p=0.73),0.891,0.73,0.7,13.5,0.5,2.26,2.26,2026-12-29
-PG/CL,PG,CL,Procter & Gamble,Colgate-Palmolive,Household products,dormant,not cointegrated (p=0.76); unstable hedge ratio (drift 0.78),0.951,0.764,0.78,32.0,0.78,1.73,1.67,2026-12-29
-PG/KMB,PG,KMB,Procter & Gamble,Kimberly-Clark,Household products,dormant,not cointegrated (p=0.98); slow/no mean reversion; unstable hedge ratio (drift 0.58),0.701,0.976,0.65,218.5,0.58,1.73,1.64,2026-12-29
-PH/ITW,PH,ITW,Parker Hannifin,Illinois Tool Works,Diversified industrials,dormant,unstable hedge ratio (drift 0.67),0.69,0.025,0.54,7.1,0.67,0.47,0.47,2026-12-29
-PHM/DHI,PHM,DHI,PulteGroup,D. R. Horton,Homebuilders,dormant,not cointegrated (p=0.44),0.909,0.44,0.93,17.1,0.11,0.49,0.52,2026-12-29
-PII/HOG,PII,HOG,Polaris,Harley-Davidson,Powersports,dormant,not cointegrated (p=0.36); low return correlation (0.46); unstable hedge ratio (drift 2.54),0.125,0.357,0.46,16.3,2.54,0.17,0.17,2026-12-29
-PINS/SNAP,PINS,SNAP,Pinterest,Snap,Social media,dormant,not cointegrated (p=0.32); unstable hedge ratio (drift 1.64),0.43,0.322,0.52,15.5,1.64,-0.32,-0.6,2026-12-29
-PKG/SW,PKG,SW,Packaging Corporation of America,Smurfit Westrock,Containerboard,dormant,not cointegrated (p=0.71),0.584,0.714,0.78,29.4,0.49,0.07,0.07,2026-12-29
-PLD/EGP,PLD,EGP,Prologis,EastGroup,Industrial REITs,dormant,not cointegrated (p=0.64); unstable hedge ratio (drift 0.59),0.604,0.637,0.78,26.0,0.59,1.21,1.21,2026-12-29
-PLD/FR,PLD,FR,Prologis,First Industrial,Industrial REITs,dormant,not cointegrated (p=0.10); unstable hedge ratio (drift 0.63),0.789,0.1,0.77,9.7,0.63,0.97,0.97,2026-12-29
-PNC/TFC,PNC,TFC,PNC Financial Services,Truist Financial,Super-regional banks,dormant,not cointegrated (p=0.37),1.066,0.373,0.87,22.3,0.29,1.29,1.29,2026-12-29
-PNW/IDA,PNW,IDA,Pinnacle West Capital,IDACORP,Utilities West,dormant,not cointegrated (p=0.37),1.084,0.372,0.78,9.4,0.14,-0.23,-0.23,2026-12-29
-PNW/POR,PNW,POR,Pinnacle West Capital,Portland General,Utilities West,dormant,not cointegrated (p=0.24); unstable hedge ratio (drift 5.99),0.123,0.238,0.64,21.4,5.99,-0.67,-0.67,2026-12-29
-POR/IDA,POR,IDA,Portland General,IDACORP,Utilities West,dormant,not cointegrated (p=0.89),0.45,0.89,0.68,44.5,0.37,0.09,0.09,2026-12-29
-PPG/AXTA,PPG,AXTA,PPG Industries,Axalta,Paints & coatings,dormant,not cointegrated (p=0.17),0.461,0.168,0.75,13.4,0.15,-0.39,-0.39,2026-12-29
-PPL/AEP,PPL,AEP,PPL Corporation,American Electric Power,Utilities,dormant,not cointegrated (p=0.71),0.562,0.709,0.69,24.1,0.45,-1.64,-1.64,2026-12-29
-PPL/FE,PPL,FE,PPL Corporation,FirstEnergy,Utilities Mid-Atlantic,dormant,not cointegrated (p=0.67),0.837,0.671,0.85,26.1,0.19,-1.86,-1.86,2026-12-29
-PR/FANG,PR,FANG,Permian Resources,Diamondback Energy,E&P Permian,dormant,not cointegrated (p=0.76),1.371,0.764,0.85,35.0,0.26,-0.21,-0.21,2026-12-29
-PSA/CUBE,PSA,CUBE,Public Storage,CubeSmart,Self-storage REITs,dormant,not cointegrated (p=0.12); unstable hedge ratio (drift 0.51),0.994,0.119,0.87,13.5,0.51,-0.96,-0.96,2026-12-29
-PSA/EXR,PSA,EXR,Public Storage,Extra Space Storage,Self-storage REITs,dormant,not cointegrated (p=0.48),1.079,0.483,0.88,21.2,0.48,-1.94,-1.94,2026-12-29
-PSX/DINO,PSX,DINO,Phillips 66,HF Sinclair,Refiners,dormant,not cointegrated (p=0.91),0.783,0.914,0.81,52.9,0.18,1.76,1.73,2026-12-29
-PVH/RL,PVH,RL,PVH,Ralph Lauren Corporation,Apparel brands,dormant,not cointegrated (p=0.30),1.326,0.297,0.51,19.7,0.4,0.73,0.73,2026-12-29
-PWR/MTZ,PWR,MTZ,Quanta Services,MasTec,Infrastructure contractors,dormant,not cointegrated (p=0.36); unstable hedge ratio (drift 4.08),0.176,0.36,0.76,21.5,4.08,1.1,1.21,2026-12-29
-PYPL/XYZ,PYPL,XYZ,PayPal,"Block, Inc.",Digital payments,dormant,not cointegrated (p=0.23); low return correlation (0.46),0.668,0.226,0.46,17.4,0.46,1.83,1.9,2026-12-29
-RCL/NCLH,RCL,NCLH,Royal Caribbean Group,Norwegian Cruise Line Holdings,Cruise lines,dormant,not cointegrated (p=0.28),0.307,0.28,0.76,14.6,0.43,-0.41,-0.28,2026-12-29
-REG/FRT,REG,FRT,Regency Centers,Federal Realty Investment Trust,Shopping center REITs,dormant,not cointegrated (p=0.36),0.505,0.357,0.82,18.7,0.33,0.33,0.33,2026-12-29
-REXR/TRNO,REXR,TRNO,Rexford Industrial,Terreno,Industrial REITs,dormant,not cointegrated (p=0.45); unstable hedge ratio (drift 3.16),0.149,0.448,0.65,15.6,3.16,0.49,0.49,2026-12-29
-RF/FITB,RF,FITB,Regions Financial Corporation,Fifth Third Bancorp,Regional banks,dormant,not cointegrated (p=0.60),0.828,0.599,0.89,20.9,0.45,-1.67,-1.84,2026-12-29
-RHI/MAN,RHI,MAN,Robert Half,ManpowerGroup,Staffing,dormant,not cointegrated (p=0.14); unstable hedge ratio (drift 1.02),0.709,0.144,0.7,10.5,1.02,-0.53,-0.53,2026-12-29
-RIG/NE,RIG,NE,Transocean,Noble Corp,Offshore drillers,dormant,not cointegrated (p=0.90),0.896,0.903,0.79,16.7,0.36,-1.63,-1.63,2026-12-29
-RIO/BHP,RIO,BHP,Rio Tinto,BHP,Diversified miners,dormant,not cointegrated (p=0.99); slow/no mean reversion; unstable hedge ratio (drift 0.89),0.616,0.988,0.91,557.5,0.89,-1.12,-1.19,2026-12-29
-RJF/SF,RJF,SF,Raymond James Financial,Stifel,Wealth/brokerage,dormant,not cointegrated (p=0.63),0.461,0.633,0.79,27.9,0.2,-0.8,-0.8,2026-12-29
-RL/TPR,RL,TPR,Ralph Lauren Corporation,"Tapestry, Inc.",Luxury/accessible luxury,dormant,not cointegrated (p=0.11); low return correlation (0.50); unstable hedge ratio (drift 1.29),0.096,0.107,0.5,9.9,1.29,-1.13,-1.13,2026-12-29
-RNR/EG,RNR,EG,RenaissanceRe,Everest Group,Reinsurers,dormant,not cointegrated (p=0.28),0.707,0.281,0.74,13.2,0.39,-0.64,-0.64,2026-12-29
-ROK/EMR,ROK,EMR,Rockwell Automation,Emerson Electric,Automation,dormant,not cointegrated (p=0.49); unstable hedge ratio (drift 6.83),0.182,0.487,0.73,20.2,6.83,-0.22,-0.22,2026-12-29
-ROST/BURL,ROST,BURL,Ross Stores,Burlington,Off-price retail,dormant,not cointegrated (p=0.33); unstable hedge ratio (drift 6.45),0.135,0.335,0.61,23.6,6.45,-1.22,-1.22,2026-12-29
-RRC/AR,RRC,AR,Range Resources,Antero Resources,Natural gas E&P,dormant,not cointegrated (p=0.98); slow/no mean reversion,0.961,0.978,0.83,321.3,0.08,0.82,0.82,2026-12-29
-RSG/WCN,RSG,WCN,Republic Services,Waste Connections,Waste,dormant,not cointegrated (p=0.30),0.881,0.302,0.75,16.2,0.29,1.51,1.51,2026-12-29
-RTX/GE,RTX,GE,RTX Corporation,GE Aerospace,Aero engines,dormant,not cointegrated (p=0.43); unstable hedge ratio (drift 0.83),0.467,0.426,0.55,18.8,0.83,0.64,0.52,2026-12-29
-SAIA/XPO,SAIA,XPO,Saia,XPO,LTL trucking,dormant,not cointegrated (p=0.80); unstable hedge ratio (drift 0.82),0.713,0.796,0.76,38.6,0.82,-1.26,-1.26,2026-12-29
-SCHW/IBKR,SCHW,IBKR,Charles Schwab Corporation,Interactive Brokers,Brokers,dormant,not cointegrated (p=0.59); low return correlation (0.37); unstable hedge ratio (drift 4.70),0.201,0.586,0.37,20.9,4.7,0.98,1.0,2026-12-29
-SHEL/BP,SHEL,BP,Shell,BP,Integrated oil,dormant,not cointegrated (p=0.79),0.996,0.788,0.83,22.5,0.31,1.31,1.57,2026-12-29
-SHEL/TTE,SHEL,TTE,Shell,TotalEnergies,Integrated oil,dormant,not cointegrated (p=0.92); slow/no mean reversion; unstable hedge ratio (drift 0.64),0.894,0.924,0.78,73.4,0.64,0.94,1.07,2026-12-29
-SHW/PPG,SHW,PPG,Sherwin-Williams,PPG Industries,Paints & coatings,dormant,not cointegrated (p=0.30),0.551,0.296,0.78,14.8,0.06,0.03,0.03,2026-12-29
-SHW/RPM,SHW,RPM,Sherwin-Williams,RPM International,Paints & coatings,dormant,not cointegrated (p=0.31),0.788,0.312,0.82,16.9,0.17,0.83,0.83,2026-12-29
-SIGI/THG,SIGI,THG,Selective Insurance,Hanover Insurance,Regional P&C insurers,dormant,not cointegrated (p=0.49),0.608,0.488,0.56,27.2,0.03,1.23,1.23,2026-12-29
-SJM/CAG,SJM,CAG,J.M. Smucker Company (The),Conagra,Packaged food,dormant,negative hedge ratio; not cointegrated (p=0.86); unstable hedge ratio (drift 3.49),-0.065,0.86,0.55,58.7,3.49,0.36,0.36,2026-12-29
-SLB/BKR,SLB,BKR,Schlumberger,Baker Hughes,Oilfield services,dormant,unstable hedge ratio (drift 0.77),0.534,0.034,0.68,10.0,0.77,-0.15,-0.15,2026-12-29
-SLG/VNO,SLG,VNO,SL Green,Vornado,Office REITs NYC,dormant,not cointegrated (p=0.40),0.973,0.402,0.85,17.9,0.26,-0.44,-0.44,2026-12-29
-SM/MTDR,SM,MTDR,SM Energy,Matador,E&P Permian,dormant,not cointegrated (p=0.93); slow/no mean reversion,1.355,0.926,0.84,90.2,0.2,1.01,1.19,2026-12-29
-SNA/SWK,SNA,SWK,Snap-on,Stanley Black & Decker,Tools,dormant,not cointegrated (p=0.56); unstable hedge ratio (drift 7.62),0.056,0.565,0.62,20.5,7.62,-0.43,-0.4,2026-12-29
-SNOW/MDB,SNOW,MDB,Snowflake,MongoDB,Data platforms,dormant,not cointegrated (p=0.91); slow/no mean reversion,0.988,0.911,0.63,74.7,0.39,1.45,1.52,2026-12-29
-SPG/MAC,SPG,MAC,Simon Property Group,Macerich,Mall REITs,dormant,not cointegrated (p=0.56),0.656,0.556,0.71,18.1,0.42,1.09,1.09,2026-12-29
-SRE/EIX,SRE,EIX,Sempra,Edison International,Utilities California,dormant,not cointegrated (p=0.47),0.42,0.473,0.56,25.3,0.18,-0.94,-0.94,2026-12-29
-STLD/CMC,STLD,CMC,Steel Dynamics,Commercial Metals,Steel,dormant,not cointegrated (p=0.53); unstable hedge ratio (drift 1.20),0.093,0.53,0.72,36.0,1.2,0.07,0.07,2026-12-29
-STT/NTRS,STT,NTRS,State Street Corporation,Northern Trust,Custody banks,dormant,not cointegrated (p=0.16),1.446,0.161,0.79,8.4,0.16,0.96,0.96,2026-12-29
-STX/WDC,STX,WDC,Seagate Technology,Western Digital,Hard drives,dormant,not cointegrated (p=0.57),1.105,0.569,0.92,23.5,0.12,-0.77,-0.79,2026-12-29
-STZ/TAP,STZ,TAP,Constellation Brands,Molson Coors,Brewers,dormant,not cointegrated (p=0.29); unstable hedge ratio (drift 0.51),0.761,0.292,0.59,16.6,0.51,0.09,0.09,2026-12-29
-SU/IMO,SU,IMO,Suncor,Imperial Oil,Canadian oil,dormant,not cointegrated (p=0.85),1.121,0.85,0.85,54.8,0.11,0.66,0.66,2026-12-29
-SUI/ELS,SUI,ELS,Sun Communities,Equity LifeStyle,Manufactured housing REITs,dormant,not cointegrated (p=0.31),0.812,0.312,0.78,16.1,0.08,1.39,1.39,2026-12-29
-SYF/BFH,SYF,BFH,Synchrony Financial,Bread Financial,Private-label cards,dormant,not cointegrated (p=0.11); unstable hedge ratio (drift 3.83),0.177,0.105,0.74,17.0,3.83,-1.49,-1.49,2026-12-29
-SYK/ZBH,SYK,ZBH,Stryker Corporation,Zimmer Biomet,Orthopedics,dormant,not cointegrated (p=0.60); unstable hedge ratio (drift 11.06),0.07,0.602,0.66,25.3,11.06,-0.65,-0.65,2026-12-29
-SYY/PFGC,SYY,PFGC,Sysco,Performance Food Group,Foodservice distribution,dormant,not cointegrated (p=0.16); low return correlation (0.44); unstable hedge ratio (drift 0.62),0.235,0.16,0.44,11.9,0.62,-0.37,-0.37,2026-12-29
-SYY/USFD,SYY,USFD,Sysco,US Foods,Foodservice distribution,dormant,not cointegrated (p=0.17); low return correlation (0.48); unstable hedge ratio (drift 1.68),0.284,0.17,0.48,11.4,1.68,-0.3,-0.3,2026-12-29
-T/TMUS,T,TMUS,AT&T,T-Mobile US,Telecom,dormant,not cointegrated (p=0.47); unstable hedge ratio (drift 1.37),0.599,0.47,0.7,27.1,1.37,1.16,1.11,2026-12-29
-T/VZ,T,VZ,AT&T,Verizon,Telecom,dormant,not cointegrated (p=0.75),0.529,0.748,0.78,40.4,0.49,0.6,0.55,2026-12-29
-TAP/BUD,TAP,BUD,Molson Coors,AB InBev,Brewers,dormant,negative hedge ratio; not cointegrated (p=0.38); unstable hedge ratio (drift 2.87),-0.432,0.381,0.52,15.3,2.87,-1.35,-1.47,2026-12-29
-TDG/HEI,TDG,HEI,TransDigm Group,HEICO,Aero parts,dormant,not cointegrated (p=0.45),0.408,0.446,0.58,19.9,0.26,2.33,2.33,2026-12-29
-TFC/RF,TFC,RF,Truist Financial,Regions Financial Corporation,Regional banks,dormant,not cointegrated (p=0.11),0.779,0.114,0.89,10.7,0.13,-0.57,-0.63,2026-12-29
-TJX/BURL,TJX,BURL,TJX Companies,Burlington,Off-price retail,dormant,not cointegrated (p=0.33),0.393,0.328,0.58,14.8,0.41,1.57,1.57,2026-12-29
-TJX/ROST,TJX,ROST,TJX Companies,Ross Stores,Off-price retail,dormant,negative hedge ratio; not cointegrated (p=0.62); unstable hedge ratio (drift 1.69),-0.054,0.617,0.63,25.7,1.69,0.3,0.3,2026-12-29
-TM/HMC,TM,HMC,Toyota,Honda,Japanese automakers,dormant,not cointegrated (p=0.81); unstable hedge ratio (drift 0.57),0.193,0.809,0.75,48.5,0.57,1.24,1.24,2026-12-29
-TMO/A,TMO,A,Thermo Fisher Scientific,Agilent Technologies,Life science tools,dormant,not cointegrated (p=0.39),0.864,0.394,0.74,18.2,0.03,0.93,0.71,2026-12-29
-TMO/DHR,TMO,DHR,Thermo Fisher Scientific,Danaher Corporation,Life science tools,dormant,not cointegrated (p=0.30),1.321,0.303,0.75,17.3,0.35,-0.55,-0.55,2026-12-29
-TRN/GBX,TRN,GBX,Trinity Industries,Greenbrier,Railcars,dormant,not cointegrated (p=0.28),0.417,0.284,0.66,21.9,0.27,0.68,0.68,2026-12-29
-TROW/BEN,TROW,BEN,T. Rowe Price,Franklin Resources,Traditional asset managers,dormant,not cointegrated (p=0.36); unstable hedge ratio (drift 0.75),0.482,0.364,0.59,20.0,0.75,-1.57,-1.57,2026-12-29
-TROW/IVZ,TROW,IVZ,T. Rowe Price,Invesco,Traditional asset managers,dormant,not cointegrated (p=0.47); unstable hedge ratio (drift 0.86),0.704,0.47,0.61,20.5,0.86,-1.47,-1.47,2026-12-29
-TRV/ALL,TRV,ALL,Travelers Companies (The),Allstate,P&C insurers,dormant,not cointegrated (p=0.30),1.134,0.304,0.71,14.9,0.16,-1.33,-1.33,2026-12-29
-TRV/HIG,TRV,HIG,Travelers Companies (The),Hartford (The),P&C insurers,dormant,not cointegrated (p=0.96); slow/no mean reversion,0.606,0.963,0.76,377.9,0.34,0.39,0.39,2026-12-29
-TSN/PPC,TSN,PPC,Tyson Foods,Pilgrim's Pride,Chicken,dormant,not cointegrated (p=0.67); low return correlation (0.46); unstable hedge ratio (drift 1.30),0.151,0.67,0.46,27.3,1.3,1.09,1.09,2026-12-29
-TT/CARR,TT,CARR,Trane Technologies,Carrier Global,HVAC,dormant,not cointegrated (p=0.36),0.57,0.357,0.67,12.7,0.27,-0.84,-0.85,2026-12-29
-TT/LII,TT,LII,Trane Technologies,Lennox International,HVAC,dormant,not cointegrated (p=0.31); unstable hedge ratio (drift 1.44),0.141,0.311,0.53,17.1,1.44,-1.13,-1.13,2026-12-29
-TXN/ADI,TXN,ADI,Texas Instruments,Analog Devices,Analog semis,dormant,not cointegrated (p=0.64); unstable hedge ratio (drift 0.64),1.403,0.636,0.87,22.8,0.64,0.94,0.94,2026-12-29
-TXN/MCHP,TXN,MCHP,Texas Instruments,Microchip Technology,Analog/MCU semis,dormant,not cointegrated (p=0.76); slow/no mean reversion; unstable hedge ratio (drift 2.18),0.539,0.759,0.83,62.9,2.18,0.13,0.23,2026-12-29
-TXRH/EAT,TXRH,EAT,Texas Roadhouse,Brinker,Casual dining,dormant,not cointegrated (p=0.39); low return correlation (0.45),0.243,0.394,0.45,17.4,0.21,0.22,0.22,2026-12-29
-UAL/AAL,UAL,AAL,United Airlines Holdings,American Airlines,Airlines,dormant,not cointegrated (p=0.45),0.732,0.449,0.86,9.5,0.03,1.4,1.92,2026-12-29
-UDR/CPT,UDR,CPT,"UDR, Inc.",Camden Property Trust,Apartment REITs,dormant,not cointegrated (p=0.79),0.777,0.794,0.86,34.5,0.24,1.24,1.24,2026-12-29
-UMBF/CBSH,UMBF,CBSH,UMB Financial,Commerce Bancshares,Regional banks Midwest,dormant,not cointegrated (p=0.34),1.037,0.34,0.74,16.0,0.38,1.56,1.56,2026-12-29
-UNH/ELV,UNH,ELV,UnitedHealth Group,Elevance Health,Managed care,dormant,not cointegrated (p=0.18),1.092,0.184,0.69,18.2,0.49,-1.04,-1.04,2026-12-29
-UNM/GL,UNM,GL,Unum,Globe Life,Supplemental insurers,dormant,low return correlation (0.33),0.884,0.036,0.33,7.6,0.2,0.4,0.4,2026-12-29
-UPS/FDX,UPS,FDX,United Parcel Service,FedEx,Parcel delivery,dormant,not cointegrated (p=0.72); unstable hedge ratio (drift 1.99),0.348,0.724,0.71,27.6,1.99,1.14,1.12,2026-12-29
-URI/HRI,URI,HRI,United Rentals,Herc Holdings,Equipment rental,dormant,not cointegrated (p=0.42),0.606,0.423,0.72,25.9,0.12,0.32,0.32,2026-12-29
-USB/PNC,USB,PNC,U.S. Bancorp,PNC Financial Services,Super-regional banks,dormant,not cointegrated (p=0.82),0.944,0.822,0.91,22.5,0.12,-1.29,-1.29,2026-12-29
-USB/TFC,USB,TFC,U.S. Bancorp,Truist Financial,Super-regional banks,dormant,not cointegrated (p=0.73),0.929,0.732,0.89,49.2,0.11,0.18,0.18,2026-12-29
-USFD/PFGC,USFD,PFGC,US Foods,Performance Food Group,Foodservice distribution,dormant,not cointegrated (p=0.30),0.752,0.295,0.68,27.0,0.36,-0.53,-0.53,2026-12-29
-V/MA,V,MA,Visa Inc.,Mastercard,Card networks,dormant,not cointegrated (p=0.54),1.074,0.538,0.88,25.2,0.39,0.32,0.14,2026-12-29
-VAC/HGV,VAC,HGV,Marriott Vacations,Hilton Grand Vacations,Timeshare,dormant,negative hedge ratio; not cointegrated (p=0.84); unstable hedge ratio (drift 2.07),-0.676,0.838,0.55,40.4,2.07,1.02,1.02,2026-12-29
-VFC/PVH,VFC,PVH,VF Corp,PVH,Apparel brands,dormant,not cointegrated (p=0.68); low return correlation (0.43); unstable hedge ratio (drift 7.87),0.176,0.675,0.43,30.9,7.87,-0.31,-0.31,2026-12-29
-VICI/GLPI,VICI,GLPI,Vici Properties,Gaming and Leisure Properties,Gaming REITs,dormant,not cointegrated (p=0.46),0.804,0.459,0.8,13.5,0.22,0.65,0.65,2026-12-29
-VLO/PSX,VLO,PSX,Valero Energy,Phillips 66,Refiners,dormant,not cointegrated (p=0.36),1.139,0.363,0.88,16.5,0.26,-0.07,-0.08,2026-12-29
-VMC/CRH,VMC,CRH,Vulcan Materials Company,CRH plc,Aggregates,dormant,not cointegrated (p=0.51),0.426,0.512,0.81,14.9,0.09,1.45,1.45,2026-12-29
-VMRK/ESS,VMRK,ESS,Vivmark Residential,Essex Property Trust,Apartment REITs coastal,dormant,not cointegrated (p=0.33),0.712,0.331,0.82,13.9,0.28,1.41,1.41,2026-12-29
-VTR/DOC,VTR,DOC,Ventas,Healthpeak Properties,Health care REITs,dormant,low return correlation (0.41); unstable hedge ratio (drift 1.34),0.43,0.058,0.41,12.6,1.34,1.4,1.74,2026-12-29
-VTRS/TEVA,VTRS,TEVA,Viatris,Teva,Generics,dormant,not cointegrated (p=0.14); low return correlation (0.37),1.115,0.138,0.37,12.4,0.43,0.41,0.41,2026-12-29
-VZ/TMUS,VZ,TMUS,Verizon,T-Mobile US,Telecom,dormant,not cointegrated (p=0.39); unstable hedge ratio (drift 41.09),0.012,0.393,0.66,21.3,41.09,2.1,2.04,2026-12-29
-WEC/LNT,WEC,LNT,WEC Energy Group,Alliant Energy,Utilities Midwest,dormant,not cointegrated (p=0.94),0.787,0.944,0.89,46.7,0.38,1.4,1.4,2026-12-29
-WELL/VTR,WELL,VTR,Welltower,Ventas,Senior housing REITs,dormant,not cointegrated (p=0.87),1.361,0.871,0.84,35.1,0.48,0.34,0.34,2026-12-29
-WH/CHH,WH,CHH,Wyndham Hotels,Choice Hotels,Economy hotels,dormant,not cointegrated (p=0.36),0.47,0.359,0.7,15.9,0.09,-0.77,-0.77,2026-12-29
-WM/RSG,WM,RSG,Waste Management,Republic Services,Waste,dormant,not cointegrated (p=0.42),0.559,0.423,0.83,18.3,0.35,0.64,0.64,2026-12-29
-WM/WCN,WM,WCN,Waste Management,Waste Connections,Waste,dormant,not cointegrated (p=0.12),0.619,0.119,0.72,11.7,0.47,1.52,1.52,2026-12-29
-WMT/COST,WMT,COST,Walmart,Costco,Mass retail,dormant,not cointegrated (p=0.25),0.865,0.253,0.68,16.7,0.05,-0.54,-0.6,2026-12-29
-WPC/O,WPC,O,W. P. Carey,Realty Income,Net lease REITs,dormant,not cointegrated (p=0.62),0.853,0.618,0.76,23.2,0.02,-1.18,-1.18,2026-12-29
-WPM/FNV,WPM,FNV,Wheaton Precious Metals,Franco-Nevada,Precious metals streamers,dormant,not cointegrated (p=0.17),1.173,0.174,0.9,11.6,0.09,-0.15,-0.2,2026-12-29
-WRB/MKL,WRB,MKL,W. R. Berkley Corporation,Markel,Specialty insurers,dormant,not cointegrated (p=0.88); unstable hedge ratio (drift 2.99),0.134,0.876,0.52,31.4,2.99,0.58,0.58,2026-12-29
-WSM/RH,WSM,RH,"Williams-Sonoma, Inc.",RH,Home furnishings,dormant,not cointegrated (p=0.64),0.12,0.64,0.56,32.9,0.17,-1.39,-1.39,2026-12-29
-WTW/AON,WTW,AON,Willis Towers Watson,Aon plc,Insurance brokers,dormant,not cointegrated (p=0.94); slow/no mean reversion; unstable hedge ratio (drift 3.57),0.472,0.939,0.7,90.9,3.57,1.59,1.59,2026-12-29
-WYNN/MGM,WYNN,MGM,Wynn Resorts,MGM Resorts,Casinos,dormant,not cointegrated (p=0.53); unstable hedge ratio (drift 1.64),0.45,0.535,0.55,36.2,1.64,0.05,0.05,2026-12-29
-XOM/COP,XOM,COP,ExxonMobil,ConocoPhillips,Integrated oil,dormant,not cointegrated (p=0.18),0.726,0.178,0.85,12.1,0.15,-0.98,-1.01,2026-12-29
-XOM/CVX,XOM,CVX,ExxonMobil,Chevron Corporation,Integrated oil,dormant,not cointegrated (p=0.13),0.896,0.13,0.88,9.8,0.26,-1.16,-1.23,2026-12-29
-XYL/PNR,XYL,PNR,Xylem Inc.,Pentair,Water equipment,dormant,not cointegrated (p=0.31); low return correlation (0.25); unstable hedge ratio (drift 1.39),0.414,0.313,0.25,20.9,1.39,-0.16,-0.16,2026-12-29
-YUM/QSR,YUM,QSR,Yum! Brands,Restaurant Brands,Quick service,dormant,not cointegrated (p=0.44); low return correlation (0.41); unstable hedge ratio (drift 4.41),0.228,0.439,0.41,17.4,4.41,0.65,0.65,2026-12-29
-ZBH/SNN,ZBH,SNN,Zimmer Biomet,Smith & Nephew,Orthopedics,dormant,not cointegrated (p=0.64),0.148,0.645,0.65,24.5,0.12,0.56,0.56,2026-12-29
-ZION/KEY,ZION,KEY,Zions,KeyCorp,Regional banks,dormant,not cointegrated (p=0.94),1.065,0.939,0.91,52.3,0.21,0.03,0.03,2026-12-29
-ZION/WAL,ZION,WAL,Zions,Western Alliance,Regional banks West,dormant,not cointegrated (p=0.66); unstable hedge ratio (drift 1.48),0.334,0.664,0.82,44.7,1.48,-1.39,-1.39,2026-12-29
-ZTS/ELAN,ZTS,ELAN,Zoetis,Elanco,Animal health,dormant,not cointegrated (p=0.75); low return correlation (0.45); slow/no mean reversion; unstable hedge ratio (drift 9.35),0.089,0.749,0.45,67.1,9.35,0.69,0.6,2026-12-29
+AZO/ORLY,AZO,ORLY,AutoZone,O'Reilly Automotive,Auto parts retail,A,,1.825,0.044,0.79,7.8,0.29,-0.85,-0.85,2026-12-30
+BALL/CCK,BALL,CCK,Ball Corporation,Crown Holdings,Beverage cans,A,,0.673,0.027,0.73,11.3,0.19,0.06,0.06,2026-12-30
+BF-B/DEO,BF-B,DEO,Brown-Forman,Diageo,Spirits,A,,0.523,0.024,0.6,7.0,0.31,-1.65,-1.65,2026-12-30
+CRBG/EQH,CRBG,EQH,Corebridge,Equitable,Annuity writers,A,,1.022,0.0,0.95,8.0,0.14,-1.18,-1.18,2026-12-30
+CVX/COP,CVX,COP,Chevron Corporation,ConocoPhillips,Integrated oil,A,,0.809,0.008,0.86,6.3,0.09,-0.51,-0.79,2026-12-30
+DHI/NVR,DHI,NVR,D. R. Horton,"NVR, Inc.",Homebuilders,A,,0.321,0.041,0.78,8.2,0.11,-1.27,-1.27,2026-12-30
+FE/EXC,FE,EXC,FirstEnergy,Exelon,Utilities Mid-Atlantic,A,,0.82,0.037,0.8,8.2,0.34,-0.1,-0.1,2026-12-30
+GEHC/PHG,GEHC,PHG,GE HealthCare,Philips,Imaging,A,,1.361,0.047,0.62,10.6,0.28,0.01,0.09,2026-12-30
+MAR/HLT,MAR,HLT,Marriott International,Hilton Worldwide,Hotels,A,,1.247,0.001,0.83,4.5,0.14,0.82,0.82,2026-12-30
+MPC/VLO,MPC,VLO,Marathon Petroleum,Valero Energy,Refiners,A,,1.11,0.036,0.9,7.5,0.02,-1.69,-1.7,2026-12-30
+O/ADC,O,ADC,Realty Income,Agree Realty,Net lease REITs,A,,0.837,0.001,0.8,6.4,0.06,-1.08,-1.08,2026-12-30
+OKE/TRGP,OKE,TRGP,Oneok,Targa Resources,Midstream,A,,0.489,0.015,0.76,6.6,0.23,0.62,0.62,2026-12-30
+SLB/HAL,SLB,HAL,Schlumberger,Halliburton,Oilfield services,A,,0.638,0.049,0.76,10.8,0.0,-0.86,-0.75,2026-12-30
+SU/CNQ,SU,CNQ,Suncor,Canadian Natural,Canadian oil,A,,0.97,0.012,0.84,14.7,0.05,1.36,0.87,2026-12-30
+THO/WGO,THO,WGO,Thor Industries,Winnebago,RVs,A,,0.866,0.015,0.74,6.2,0.36,1.44,1.44,2026-12-30
+TOL/PHM,TOL,PHM,Toll Brothers,PulteGroup,Homebuilders,A,,0.968,0.008,0.9,5.9,0.01,-0.24,-0.24,2026-12-30
+TSM/UMC,TSM,UMC,TSMC,UMC,Foundries,A,,0.279,0.002,0.61,5.1,0.44,-0.78,-0.72,2026-12-30
+VST/NRG,VST,NRG,Vistra Corp.,NRG Energy,Power generators,A,,0.367,0.004,0.8,5.3,0.03,0.11,0.06,2026-12-30
+WFC/USB,WFC,USB,Wells Fargo,U.S. Bancorp,Banks,A,,0.473,0.048,0.74,12.6,0.05,0.28,0.48,2026-12-30
+XEL/WEC,XEL,WEC,Xcel Energy,WEC Energy Group,Utilities Midwest,A,,0.78,0.04,0.82,7.6,0.32,-0.63,-0.63,2026-12-30
+XOM/SHEL,XOM,SHEL,ExxonMobil,Shell,Integrated oil,A,,0.783,0.021,0.72,8.3,0.0,-0.95,-0.53,2026-12-30
+ABBV/AMGN,ABBV,AMGN,AbbVie,Amgen,Large biopharma,B,,0.919,0.086,0.54,13.2,0.1,-0.63,-0.68,2026-12-30
+AIG/HIG,AIG,HIG,American International Group,Hartford (The),P&C insurers,B,,0.589,0.025,0.59,8.3,0.42,-0.01,-0.01,2026-12-30
+BNY/STT,BNY,STT,BNY Mellon,State Street Corporation,Custody banks,B,,0.744,0.058,0.83,7.5,0.04,0.38,0.38,2026-12-30
+CCL/RCL,CCL,RCL,Carnival Corporation,Royal Caribbean Group,Cruise lines,B,,0.9,0.058,0.81,10.3,0.08,2.01,1.75,2026-12-30
+CINF/WRB,CINF,WRB,Cincinnati Financial,W. R. Berkley Corporation,P&C insurers,B,,0.954,0.098,0.63,10.2,0.33,-0.19,-0.19,2026-12-30
+CL/CHD,CL,CHD,Colgate-Palmolive,Church & Dwight,Household products,B,,0.804,0.057,0.77,8.3,0.44,-0.67,-0.67,2026-12-30
+CL/KMB,CL,KMB,Colgate-Palmolive,Kimberly-Clark,Household products,B,,0.83,0.074,0.67,11.3,0.32,1.14,1.14,2026-12-30
+CMCSA/CHTR,CMCSA,CHTR,Comcast,Charter Communications,Cable,B,,0.383,0.062,0.75,8.9,0.03,0.34,0.34,2026-12-30
+CNP/NI,CNP,NI,CenterPoint Energy,NiSource,Utilities gas-heavy,B,,0.766,0.091,0.77,9.7,0.27,0.09,0.09,2026-12-30
+ICE/CME,ICE,CME,Intercontinental Exchange,CME Group,Exchanges,B,,0.776,0.038,0.54,14.6,0.35,0.51,0.51,2026-12-30
+LVS/WYNN,LVS,WYNN,Las Vegas Sands,Wynn Resorts,Casinos Macau/LV,B,,1.172,0.071,0.62,8.8,0.08,-0.75,-0.7,2026-12-30
+MTB/CFG,MTB,CFG,M&T Bank,Citizens Financial Group,Regional banks,B,,0.904,0.065,0.87,6.7,0.15,-0.89,-0.89,2026-12-30
+OMC/WPP,OMC,WPP,Omnicom Group,WPP,Ad agencies,B,,0.265,0.09,0.59,14.1,0.45,1.22,1.22,2026-12-30
+PNC/FITB,PNC,FITB,PNC Financial Services,Fifth Third Bancorp,Super-regional banks,B,,0.923,0.075,0.88,8.7,0.33,0.56,-2.62,2026-12-30
+PRU/LNC,PRU,LNC,Prudential Financial,Lincoln National,Life insurers,B,,0.869,0.089,0.61,10.3,0.05,-0.4,-0.4,2026-12-30
+UNP/CSX,UNP,CSX,Union Pacific Corporation,CSX Corporation,Railroads,B,,0.783,0.059,0.82,8.6,0.35,0.28,0.28,2026-12-30
+WM/WCN,WM,WCN,Waste Management,Waste Connections,Waste,B,,0.626,0.1,0.72,11.3,0.43,1.34,1.34,2026-12-30
+WMB/OKE,WMB,OKE,Williams Companies,Oneok,Midstream,B,,0.619,0.076,0.64,9.7,0.28,0.77,0.79,2026-12-30
+A/MTD,A,MTD,Agilent Technologies,Mettler Toledo,Lab instruments,dormant,not cointegrated (p=0.68),1.096,0.677,0.67,30.0,0.46,1.04,1.04,2026-12-30
+AA/CENX,AA,CENX,Alcoa,Century Aluminum,Aluminum,dormant,not cointegrated (p=0.18),0.869,0.185,0.76,11.4,0.07,1.13,1.21,2026-12-30
+ABBV/BMY,ABBV,BMY,AbbVie,Bristol Myers Squibb,Big pharma,dormant,not cointegrated (p=0.92); slow/no mean reversion,1.142,0.918,0.54,150.8,0.26,1.75,2.01,2026-12-30
+ABG/AN,ABG,AN,Asbury Automotive,AutoNation,Auto dealers,dormant,not cointegrated (p=0.36); unstable hedge ratio (drift 0.87),0.89,0.356,0.77,16.0,0.87,1.06,1.06,2026-12-30
+ABT/MDT,ABT,MDT,Abbott Laboratories,Medtronic,Med devices,dormant,not cointegrated (p=0.11); unstable hedge ratio (drift 0.67),0.91,0.108,0.55,12.3,0.67,2.6,2.49,2026-12-30
+ACGL/AXS,ACGL,AXS,Arch Capital Group,AXIS Capital,Specialty insurers,dormant,not cointegrated (p=0.53),0.702,0.526,0.71,21.7,0.26,0.31,0.31,2026-12-30
+ACN/CTSH,ACN,CTSH,Accenture,Cognizant,IT services,dormant,not cointegrated (p=0.80),1.061,0.804,0.85,37.8,0.28,0.2,0.2,2026-12-30
+ADI/MCHP,ADI,MCHP,Analog Devices,Microchip Technology,Analog/MCU semis,dormant,not cointegrated (p=0.28); unstable hedge ratio (drift 1.00),0.481,0.28,0.81,20.0,1.0,-1.09,-1.16,2026-12-30
+ADI/NXPI,ADI,NXPI,Analog Devices,NXP Semiconductors,Analog semis,dormant,not cointegrated (p=0.16); unstable hedge ratio (drift 1.09),0.548,0.161,0.72,15.4,1.09,-0.96,-1.02,2026-12-30
+ADI/ON,ADI,ON,Analog Devices,ON Semiconductor,Analog/power semis,dormant,not cointegrated (p=0.23),0.4,0.226,0.78,13.6,0.43,-0.69,-0.73,2026-12-30
+ADM/BG,ADM,BG,Archer Daniels Midland,Bunge Global,Ag processing,dormant,not cointegrated (p=0.73),0.457,0.734,0.76,53.3,0.42,-1.19,-1.2,2026-12-30
+ADP/PAYX,ADP,PAYX,Automatic Data Processing,Paychex,Payroll,dormant,not cointegrated (p=0.93); slow/no mean reversion; unstable hedge ratio (drift 0.62),1.237,0.933,0.87,74.5,0.62,1.17,1.17,2026-12-30
+ADSK/PTC,ADSK,PTC,Autodesk,PTC Inc.,Design software,dormant,not cointegrated (p=0.20); unstable hedge ratio (drift 1.85),0.304,0.2,0.57,13.4,1.85,-1.74,-1.74,2026-12-30
+AEE/CMS,AEE,CMS,Ameren,CMS Energy,Utilities Midwest,dormant,not cointegrated (p=0.33),0.544,0.325,0.84,18.9,0.26,-0.56,-0.56,2026-12-30
+AEE/WEC,AEE,WEC,Ameren,WEC Energy Group,Utilities Midwest,dormant,not cointegrated (p=0.50); unstable hedge ratio (drift 0.57),0.809,0.497,0.87,14.7,0.57,-1.61,-1.61,2026-12-30
+AEM/B,AEM,B,Agnico Eagle,Barrick Mining,Gold miners,dormant,not cointegrated (p=0.55),0.973,0.553,0.91,33.5,0.15,0.13,0.35,2026-12-30
+AEO/URBN,AEO,URBN,American Eagle,Urban Outfitters,Teen apparel,dormant,not cointegrated (p=0.36); unstable hedge ratio (drift 3.28),0.17,0.357,0.58,24.1,3.28,-0.18,-0.18,2026-12-30
+AEP/DUK,AEP,DUK,American Electric Power,Duke Energy,Utilities,dormant,not cointegrated (p=0.37); unstable hedge ratio (drift 0.81),0.863,0.37,0.74,16.8,0.81,-0.89,-0.89,2026-12-30
+AEP/SO,AEP,SO,American Electric Power,Southern Company,Utilities,dormant,not cointegrated (p=0.13); unstable hedge ratio (drift 0.65),0.966,0.134,0.76,11.2,0.65,-1.01,-1.01,2026-12-30
+AFG/CINF,AFG,CINF,American Financial,Cincinnati Financial,P&C insurers,dormant,not cointegrated (p=0.24),1.136,0.238,0.62,13.1,0.22,-0.86,-0.86,2026-12-30
+AFL/UNM,AFL,UNM,Aflac,Unum,Supplemental insurers,dormant,not cointegrated (p=0.49); low return correlation (0.28); unstable hedge ratio (drift 1.47),0.275,0.495,0.28,21.3,1.47,-0.3,-0.3,2026-12-30
+AGCO/CNH,AGCO,CNH,AGCO,CNH Industrial,Ag equipment,dormant,not cointegrated (p=0.86); unstable hedge ratio (drift 1.39),0.301,0.855,0.81,38.7,1.39,-1.49,-1.49,2026-12-30
+AIT/MSM,AIT,MSM,Applied Industrial Tech,MSC Industrial,Industrial distribution,dormant,not cointegrated (p=0.54); unstable hedge ratio (drift 0.80),0.545,0.544,0.64,18.1,0.8,-1.26,-1.26,2026-12-30
+AJG/BRO,AJG,BRO,Arthur J. Gallagher & Co.,Brown & Brown,Insurance brokers,dormant,not cointegrated (p=0.86); slow/no mean reversion,0.938,0.864,0.84,70.6,0.45,0.9,0.9,2026-12-30
+ALB/SQM,ALB,SQM,Albemarle Corporation,SQM,Lithium,dormant,not cointegrated (p=0.74),1.498,0.74,0.8,24.1,0.09,1.01,1.01,2026-12-30
+ALL/PGR,ALL,PGR,Allstate,Progressive Corporation,Personal auto insurers,dormant,not cointegrated (p=0.23),1.55,0.228,0.72,15.9,0.19,0.0,0.0,2026-12-30
+AMAT/KLAC,AMAT,KLAC,Applied Materials,KLA Corporation,Semi equipment,dormant,not cointegrated (p=0.14),1.18,0.135,0.9,11.8,0.2,-1.63,-1.59,2026-12-30
+AMAT/LRCX,AMAT,LRCX,Applied Materials,Lam Research,Semi equipment,dormant,not cointegrated (p=0.46),0.998,0.459,0.93,19.3,0.1,0.32,0.44,2026-12-30
+AME/FTV,AME,FTV,Ametek,Fortive,Instruments,dormant,not cointegrated (p=0.20); low return correlation (0.42); unstable hedge ratio (drift 2.30),0.347,0.204,0.42,10.3,2.3,-0.1,-0.1,2026-12-30
+AMGN/GILD,AMGN,GILD,Amgen,Gilead Sciences,Large biotech,dormant,not cointegrated (p=0.48),1.089,0.48,0.58,19.5,0.3,0.7,0.72,2026-12-30
+AMT/CCI,AMT,CCI,American Tower,Crown Castle,Tower REITs,dormant,not cointegrated (p=0.66),0.481,0.664,0.89,18.4,0.12,1.68,1.68,2026-12-30
+AMT/SBAC,AMT,SBAC,American Tower,SBA Communications,Tower REITs,dormant,not cointegrated (p=0.88); unstable hedge ratio (drift 2.28),0.248,0.878,0.75,20.9,2.28,1.49,1.49,2026-12-30
+AN/LAD,AN,LAD,AutoNation,Lithia Motors,Auto dealers,dormant,not cointegrated (p=0.76); unstable hedge ratio (drift 1.16),0.346,0.763,0.75,32.7,1.16,0.42,0.42,2026-12-30
+ANET/CSCO,ANET,CSCO,Arista Networks,Cisco,Networking,dormant,not cointegrated (p=0.17),0.738,0.167,0.57,16.4,0.26,0.35,0.28,2026-12-30
+ANF/AEO,ANF,AEO,Abercrombie & Fitch,American Eagle,Teen apparel,dormant,not cointegrated (p=0.98); slow/no mean reversion; unstable hedge ratio (drift 1.44),0.441,0.982,0.55,655.9,1.44,1.34,1.34,2026-12-30
+AON/MRSH,AON,MRSH,Aon plc,Marsh McLennan,Insurance brokers,dormant,not cointegrated (p=0.52); unstable hedge ratio (drift 0.52),0.264,0.518,0.81,23.2,0.52,0.16,0.16,2026-12-30
+APA/DVN,APA,DVN,APA Corporation,Devon Energy,E&P,dormant,not cointegrated (p=0.88); slow/no mean reversion,1.725,0.885,0.86,62.0,0.33,-0.27,-0.45,2026-12-30
+APH/TEL,APH,TEL,Amphenol,TE Connectivity,Connectors,dormant,not cointegrated (p=0.19),0.276,0.19,0.68,12.8,0.17,-0.23,-0.37,2026-12-30
+APO/ARES,APO,ARES,Apollo Global Management,Ares Management,Alt managers,dormant,not cointegrated (p=0.60),0.571,0.603,0.8,17.4,0.1,-0.77,-0.77,2026-12-30
+APTV/LEA,APTV,LEA,Aptiv,Lear,Auto parts,dormant,not cointegrated (p=0.57); unstable hedge ratio (drift 1.17),1.453,0.568,0.55,41.6,1.17,0.97,0.97,2026-12-30
+ARES/OWL,ARES,OWL,Ares Management,Blue Owl,Alt managers,dormant,not cointegrated (p=0.63),0.676,0.633,0.79,17.2,0.24,0.27,0.27,2026-12-30
+ARW/AVT,ARW,AVT,Arrow Electronics,Avnet,Electronics distribution,dormant,not cointegrated (p=0.29),1.015,0.294,0.88,10.9,0.18,-0.75,-0.75,2026-12-30
+ASB/ONB,ASB,ONB,Associated Banc-Corp,Old National,Regional banks Midwest,dormant,not cointegrated (p=0.83),1.029,0.832,0.91,29.3,0.27,0.22,0.38,2026-12-30
+ASML/AMAT,ASML,AMAT,ASML,Applied Materials,Semi equipment,dormant,not cointegrated (p=0.20),0.544,0.204,0.85,7.3,0.05,1.28,1.41,2026-12-30
+ATO/OGS,ATO,OGS,Atmos Energy,ONE Gas,Gas utilities,dormant,not cointegrated (p=0.95); slow/no mean reversion; unstable hedge ratio (drift 0.64),0.657,0.947,0.81,72.8,0.64,-1.54,-1.54,2026-12-30
+AWK/CWT,AWK,CWT,American Water Works,California Water,Water utilities,dormant,not cointegrated (p=0.93); slow/no mean reversion; unstable hedge ratio (drift 0.53),0.821,0.932,0.72,64.8,0.53,1.52,1.52,2026-12-30
+AXP/COF,AXP,COF,American Express,Capital One,Card issuers,dormant,not cointegrated (p=0.35),0.607,0.352,0.76,12.5,0.41,1.29,1.15,2026-12-30
+AYI/HUBB,AYI,HUBB,Acuity,Hubbell Incorporated,Electrical equipment,dormant,negative hedge ratio; unstable hedge ratio (drift 2.73),-0.198,0.093,0.51,10.5,2.73,-0.6,-0.6,2026-12-30
+BAC/C,BAC,C,Bank of America,Citigroup,Money-center banks,dormant,not cointegrated (p=0.52); unstable hedge ratio (drift 0.99),0.904,0.521,0.73,25.2,0.99,0.68,0.56,2026-12-30
+BAC/WFC,BAC,WFC,Bank of America,Wells Fargo,Money-center banks,dormant,not cointegrated (p=0.83); unstable hedge ratio (drift 1.60),1.018,0.833,0.78,58.1,1.6,-0.34,-0.43,2026-12-30
+BDX/BAX,BDX,BAX,Becton Dickinson,Baxter International,Hospital supplies,dormant,not cointegrated (p=0.77); low return correlation (0.49); unstable hedge ratio (drift 1.24),0.671,0.774,0.49,34.2,1.24,0.9,0.9,2026-12-30
+BEN/IVZ,BEN,IVZ,Franklin Resources,Invesco,Traditional asset managers,dormant,not cointegrated (p=0.10); unstable hedge ratio (drift 0.64),1.137,0.104,0.73,22.0,0.64,-0.51,-0.51,2026-12-30
+BHP/VALE,BHP,VALE,BHP,Vale,Diversified miners,dormant,not cointegrated (p=0.22); unstable hedge ratio (drift 4.74),0.103,0.223,0.75,21.4,4.74,-0.51,0.25,2026-12-30
+BJ/COST,BJ,COST,BJ's Wholesale,Costco,Warehouse clubs,dormant,not cointegrated (p=0.60),0.601,0.602,0.53,12.8,0.26,-1.86,-1.86,2026-12-30
+BKNG/EXPE,BKNG,EXPE,Booking Holdings,Expedia Group,Online travel,dormant,not cointegrated (p=0.57),0.54,0.573,0.76,30.2,0.32,0.43,0.43,2026-12-30
+BMY/MRK,BMY,MRK,Bristol Myers Squibb,Merck & Co.,Big pharma,dormant,not cointegrated (p=0.14); low return correlation (0.49),0.423,0.142,0.49,9.9,0.35,-1.32,-1.71,2026-12-30
+BP/TTE,BP,TTE,BP,TotalEnergies,Integrated oil,dormant,not cointegrated (p=0.16),0.941,0.157,0.8,11.1,0.31,-0.03,0.45,2026-12-30
+BRX/REG,BRX,REG,Brixmor,Regency Centers,Shopping center REITs,dormant,not cointegrated (p=0.70),1.308,0.704,0.81,14.6,0.11,0.75,0.75,2026-12-30
+BWA/LEA,BWA,LEA,BorgWarner,Lear,Auto parts,dormant,not cointegrated (p=0.15); unstable hedge ratio (drift 0.80),0.99,0.152,0.53,16.6,0.8,0.38,0.38,2026-12-30
+BX/APO,BX,APO,Blackstone Inc.,Apollo Global Management,Alt managers,dormant,not cointegrated (p=0.31),0.968,0.306,0.78,15.3,0.37,-0.12,-0.12,2026-12-30
+BX/KKR,BX,KKR,Blackstone Inc.,KKR & Co.,Alt managers,dormant,not cointegrated (p=0.20),0.936,0.202,0.85,7.0,0.27,-0.4,-0.48,2026-12-30
+BXP/VNO,BXP,VNO,"BXP, Inc.",Vornado,Office REITs,dormant,not cointegrated (p=0.12),0.628,0.119,0.84,11.6,0.1,-1.47,-1.47,2026-12-30
+C/WFC,C,WFC,Citigroup,Wells Fargo,Money-center banks,dormant,not cointegrated (p=0.68); unstable hedge ratio (drift 3.29),0.457,0.684,0.7,35.0,3.29,-1.14,-1.23,2026-12-30
+CACI/SAIC,CACI,SAIC,CACI,SAIC,Gov IT services,dormant,not cointegrated (p=0.74); unstable hedge ratio (drift 2.84),0.389,0.741,0.56,33.0,2.84,1.57,1.57,2026-12-30
+CAG/CPB,CAG,CPB,Conagra,Campbell's,Packaged food,dormant,not cointegrated (p=0.47),0.84,0.471,0.74,19.9,0.36,-0.76,-0.79,2026-12-30
+CAH/MCK,CAH,MCK,Cardinal Health,McKesson,Drug distributors,dormant,not cointegrated (p=0.73),0.774,0.728,0.72,34.9,0.46,1.08,1.08,2026-12-30
+CARR/LII,CARR,LII,Carrier Global,Lennox International,HVAC,dormant,not cointegrated (p=0.27); unstable hedge ratio (drift 0.78),0.419,0.275,0.68,15.7,0.78,-1.65,-1.65,2026-12-30
+CASY/MUSA,CASY,MUSA,Casey's,Murphy USA,Convenience stores,dormant,not cointegrated (p=0.46); low return correlation (0.43),0.709,0.455,0.43,19.8,0.41,1.56,1.56,2026-12-30
+CAT/DE,CAT,DE,Caterpillar Inc.,Deere & Company,Heavy machinery,dormant,not cointegrated (p=0.91); low return correlation (0.45); unstable hedge ratio (drift 69.97),0.029,0.907,0.45,55.2,69.97,-0.55,-0.55,2026-12-30
+CB/TRV,CB,TRV,Chubb Limited,Travelers Companies (The),P&C insurers,dormant,not cointegrated (p=0.17),0.415,0.172,0.76,10.4,0.41,0.54,0.54,2026-12-30
+CBRE/JLL,CBRE,JLL,CBRE Group,Jones Lang LaSalle,Real estate services,dormant,not cointegrated (p=0.47); unstable hedge ratio (drift 1.78),0.453,0.47,0.86,25.3,1.78,0.57,0.57,2026-12-30
+CCI/SBAC,CCI,SBAC,Crown Castle,SBA Communications,Tower REITs,dormant,not cointegrated (p=0.74); unstable hedge ratio (drift 1.32),0.715,0.739,0.76,29.3,1.32,0.98,0.98,2026-12-30
+CCL/NCLH,CCL,NCLH,Carnival Corporation,Norwegian Cruise Line Holdings,Cruise lines,dormant,not cointegrated (p=0.68),0.489,0.684,0.81,18.5,0.03,1.66,1.18,2026-12-30
+CDNS/SNPS,CDNS,SNPS,Cadence Design Systems,Synopsys,EDA software,dormant,not cointegrated (p=0.78); unstable hedge ratio (drift 0.83),0.56,0.783,0.81,35.9,0.83,-2.46,-2.81,2026-12-30
+CEG/VST,CEG,VST,Constellation Energy,Vistra Corp.,Power generators,dormant,unstable hedge ratio (drift 0.85),0.676,0.017,0.8,12.4,0.85,0.19,0.12,2026-12-30
+CF/NTR,CF,NTR,CF Industries,Nutrien,Fertilizers,dormant,not cointegrated (p=0.25),1.26,0.245,0.68,19.5,0.48,-0.43,-0.43,2026-12-30
+CFG/RF,CFG,RF,Citizens Financial Group,Regions Financial Corporation,Regional banks,dormant,not cointegrated (p=0.16),1.107,0.162,0.9,12.8,0.12,0.57,0.57,2026-12-30
+CFR/BOKF,CFR,BOKF,Cullen/Frost,BOK Financial,Regional banks Texas/OK,dormant,not cointegrated (p=0.80),1.014,0.804,0.79,52.9,0.08,-2.08,-2.08,2026-12-30
+CG/KKR,CG,KKR,Carlyle,KKR & Co.,Alt managers,dormant,not cointegrated (p=0.89),1.118,0.888,0.77,44.6,0.36,-1.65,-1.65,2026-12-30
+CHD/CLX,CHD,CLX,Church & Dwight,Clorox,Household products,dormant,not cointegrated (p=0.32); unstable hedge ratio (drift 0.87),0.238,0.318,0.59,27.1,0.87,-0.77,-0.77,2026-12-30
+CHRW/EXPD,CHRW,EXPD,C.H. Robinson,Expeditors International,Freight brokerage,dormant,negative hedge ratio; unstable hedge ratio (drift 2.74),-0.68,0.034,0.61,7.7,2.74,1.14,1.14,2026-12-30
+CL/CLX,CL,CLX,Colgate-Palmolive,Clorox,Household products,dormant,not cointegrated (p=0.22),0.219,0.216,0.54,18.9,0.36,-0.97,-0.97,2026-12-30
+CME/CBOE,CME,CBOE,CME Group,Cboe Global Markets,Exchanges,dormant,not cointegrated (p=0.66); unstable hedge ratio (drift 0.55),0.513,0.664,0.6,29.9,0.55,0.82,0.82,2026-12-30
+CMS/DTE,CMS,DTE,CMS Energy,DTE Energy,Utilities Michigan,dormant,not cointegrated (p=0.24),0.874,0.236,0.87,15.6,0.13,-0.05,-0.05,2026-12-30
+CMS/WEC,CMS,WEC,CMS Energy,WEC Energy Group,Utilities Midwest,dormant,not cointegrated (p=0.96); slow/no mean reversion; unstable hedge ratio (drift 0.58),0.768,0.959,0.85,79.7,0.58,-0.74,-0.74,2026-12-30
+CNC/MOH,CNC,MOH,Centene Corporation,Molina,Medicaid managed care,dormant,unstable hedge ratio (drift 0.66),1.331,0.078,0.58,11.9,0.66,-2.11,-2.11,2026-12-30
+CNQ/CVE,CNQ,CVE,Canadian Natural,Cenovus,Canadian oil,dormant,not cointegrated (p=0.68),0.632,0.683,0.88,36.0,0.1,0.46,0.96,2026-12-30
+CNX/RRC,CNX,RRC,CNX Resources,Range Resources,Natural gas E&P,dormant,not cointegrated (p=0.60); unstable hedge ratio (drift 1.44),0.117,0.603,0.71,24.7,1.44,-0.84,-0.84,2026-12-30
+COF/SYF,COF,SYF,Capital One,Synchrony Financial,Card issuers,dormant,not cointegrated (p=0.38),1.099,0.375,0.83,14.2,0.03,0.3,0.3,2026-12-30
+COP/EOG,COP,EOG,ConocoPhillips,EOG Resources,E&P,dormant,not cointegrated (p=0.72); unstable hedge ratio (drift 0.69),0.978,0.716,0.88,31.1,0.69,1.14,-0.71,2026-12-30
+COP/FANG,COP,FANG,ConocoPhillips,Diamondback Energy,E&P,dormant,not cointegrated (p=0.98); slow/no mean reversion; unstable hedge ratio (drift 0.61),0.873,0.976,0.81,274.1,0.61,1.77,2.34,2026-12-30
+COR/CAH,COR,CAH,Cencora,Cardinal Health,Drug distributors,dormant,not cointegrated (p=0.70),0.481,0.699,0.61,26.8,0.48,1.16,1.16,2026-12-30
+CP/CNI,CP,CNI,Canadian Pacific Kansas City,Canadian National,Canadian railroads,dormant,not cointegrated (p=0.23),0.788,0.229,0.84,13.3,0.16,0.87,0.87,2026-12-30
+CPAY/WEX,CPAY,WEX,Corpay,WEX,Fleet payments,dormant,not cointegrated (p=0.79); unstable hedge ratio (drift 0.78),0.871,0.788,0.54,34.4,0.78,1.24,1.24,2026-12-30
+CPB/SJM,CPB,SJM,Campbell's,J.M. Smucker Company (The),Packaged food,dormant,not cointegrated (p=0.40); unstable hedge ratio (drift 13.19),0.018,0.404,0.57,22.0,13.19,-0.5,-0.5,2026-12-30
+CPRT/RBA,CPRT,RBA,Copart,RB Global,Vehicle auctions,dormant,not cointegrated (p=0.56); low return correlation (0.38); unstable hedge ratio (drift 1.45),0.449,0.556,0.38,28.6,1.45,1.52,1.52,2026-12-30
+CPT/MAA,CPT,MAA,Camden Property Trust,Mid-America Apartment Communities,Apartment REITs Sunbelt,dormant,not cointegrated (p=0.44),0.895,0.438,0.93,20.0,0.18,-0.79,-0.79,2026-12-30
+CRWD/ZS,CRWD,ZS,CrowdStrike,Zscaler,Cybersecurity,dormant,not cointegrated (p=0.65); slow/no mean reversion; unstable hedge ratio (drift 0.88),0.805,0.652,0.67,61.3,0.88,-0.84,-0.84,2026-12-30
+CTSH/INFY,CTSH,INFY,Cognizant,Infosys,IT services,dormant,not cointegrated (p=0.85),0.96,0.855,0.76,52.3,0.19,0.11,0.11,2026-12-30
+CUZ/HIW,CUZ,HIW,Cousins Properties,Highwoods,Office REITs Sunbelt,dormant,not cointegrated (p=0.31),0.751,0.309,0.88,13.2,0.1,1.39,1.39,2026-12-30
+CVS/CI,CVS,CI,CVS Health,Cigna,PBM / insurers,dormant,not cointegrated (p=0.44); low return correlation (0.47); unstable hedge ratio (drift 0.76),1.588,0.442,0.47,19.3,0.76,0.48,0.48,2026-12-30
+CWT/AWR,CWT,AWR,California Water,American States Water,Water utilities,dormant,not cointegrated (p=0.40),0.665,0.398,0.88,11.7,0.44,-1.5,-1.5,2026-12-30
+CZR/BYD,CZR,BYD,Caesars,Boyd Gaming,Regional casinos,dormant,negative hedge ratio; not cointegrated (p=0.66); low return correlation (0.32); unstable hedge ratio (drift 1.30),-0.424,0.658,0.32,21.0,1.3,1.16,1.16,2026-12-30
+CZR/MGM,CZR,MGM,Caesars,MGM Resorts,Casinos,dormant,not cointegrated (p=0.72); low return correlation (0.45); unstable hedge ratio (drift 3.77),0.187,0.716,0.45,31.1,3.77,1.14,1.14,2026-12-30
+D/DUK,D,DUK,Dominion Energy,Duke Energy,Utilities Southeast,dormant,not cointegrated (p=0.67),0.745,0.674,0.72,34.3,0.24,-0.05,-0.05,2026-12-30
+D/SO,D,SO,Dominion Energy,Southern Company,Utilities Southeast,dormant,not cointegrated (p=0.65),0.801,0.652,0.7,32.1,0.13,0.09,0.09,2026-12-30
+DAL/AAL,DAL,AAL,Delta Air Lines,American Airlines,Airlines,dormant,not cointegrated (p=0.76),0.522,0.761,0.87,51.6,0.32,1.17,0.85,2026-12-30
+DAL/UAL,DAL,UAL,Delta Air Lines,United Airlines Holdings,Airlines,dormant,not cointegrated (p=0.78),0.862,0.775,0.91,45.5,0.14,-0.21,-0.24,2026-12-30
+DDOG/DT,DDOG,DT,Datadog,Dynatrace,Observability,dormant,not cointegrated (p=0.75); unstable hedge ratio (drift 1.38),1.39,0.749,0.56,33.0,1.38,-1.69,-1.42,2026-12-30
+DE/AGCO,DE,AGCO,Deere & Company,AGCO,Ag equipment,dormant,not cointegrated (p=0.13); unstable hedge ratio (drift 7.68),0.061,0.13,0.75,16.9,7.68,-0.85,-0.85,2026-12-30
+DE/CNH,DE,CNH,Deere & Company,CNH Industrial,Ag equipment,dormant,not cointegrated (p=0.24),0.779,0.24,0.77,15.9,0.2,-1.02,-1.02,2026-12-30
+DG/DLTR,DG,DLTR,Dollar General,Dollar Tree,Dollar stores,dormant,not cointegrated (p=0.62); unstable hedge ratio (drift 0.62),0.558,0.619,0.68,27.0,0.62,0.25,0.25,2026-12-30
+DHI/LEN,DHI,LEN,D. R. Horton,Lennar,Homebuilders,dormant,unstable hedge ratio (drift 0.65),0.291,0.07,0.89,8.3,0.65,-1.18,-1.35,2026-12-30
+DINO/PBF,DINO,PBF,HF Sinclair,PBF Energy,Refiners,dormant,not cointegrated (p=0.35),0.869,0.354,0.79,17.2,0.27,-1.06,-0.95,2026-12-30
+DIS/CMCSA,DIS,CMCSA,Walt Disney Company (The),Comcast,Media conglomerates,dormant,not cointegrated (p=0.98); low return correlation (0.36); slow/no mean reversion; unstable hedge ratio (drift 6.61),0.095,0.975,0.36,193.3,6.61,1.46,1.43,2026-12-30
+DKNG/FLUT,DKNG,FLUT,DraftKings,Flutter,Online betting,dormant,not cointegrated (p=0.30); unstable hedge ratio (drift 0.79),0.584,0.303,0.66,10.9,0.79,-0.61,-0.64,2026-12-30
+DKS/ASO,DKS,ASO,Dick's Sporting Goods,Academy Sports,Sporting goods,dormant,negative hedge ratio; not cointegrated (p=0.85); low return correlation (0.47),-0.394,0.85,0.47,43.0,0.25,-1.62,-1.62,2026-12-30
+DOW/LYB,DOW,LYB,Dow Inc.,LyondellBasell,Commodity chemicals,dormant,not cointegrated (p=0.83),0.835,0.828,0.91,30.0,0.35,1.21,0.79,2026-12-30
+DPZ/PZZA,DPZ,PZZA,Domino's,Papa John's,Pizza chains,dormant,not cointegrated (p=0.72); low return correlation (0.32); unstable hedge ratio (drift 4.53),0.087,0.716,0.32,35.1,4.53,1.55,1.55,2026-12-30
+DRI/EAT,DRI,EAT,Darden Restaurants,Brinker,Casual dining,dormant,not cointegrated (p=0.49),0.273,0.495,0.52,18.3,0.37,1.23,1.23,2026-12-30
+DRI/TXRH,DRI,TXRH,Darden Restaurants,Texas Roadhouse,Casual dining,dormant,not cointegrated (p=0.82),0.452,0.824,0.6,36.5,0.36,1.67,1.67,2026-12-30
+DTE/AEE,DTE,AEE,DTE Energy,Ameren,Utilities Midwest,dormant,not cointegrated (p=0.86),1.013,0.861,0.85,37.3,0.11,1.35,1.35,2026-12-30
+DTE/WEC,DTE,WEC,DTE Energy,WEC Energy Group,Utilities Midwest,dormant,not cointegrated (p=0.93); slow/no mean reversion; unstable hedge ratio (drift 0.90),0.815,0.929,0.83,64.1,0.9,-0.57,-0.57,2026-12-30
+DUK/SO,DUK,SO,Duke Energy,Southern Company,Utilities Southeast,dormant,not cointegrated (p=0.51),0.957,0.512,0.87,9.3,0.03,0.36,0.36,2026-12-30
+DVN/FANG,DVN,FANG,Devon Energy,Diamondback Energy,E&P,dormant,not cointegrated (p=0.36),0.84,0.362,0.84,16.2,0.01,0.71,1.17,2026-12-30
+EBAY/ETSY,EBAY,ETSY,eBay Inc.,Etsy,Online marketplaces,dormant,not cointegrated (p=0.28),0.48,0.277,0.54,14.1,0.1,-1.76,-1.76,2026-12-30
+ED/ES,ED,ES,Consolidated Edison,Eversource Energy,Utilities Northeast,dormant,not cointegrated (p=0.71),0.766,0.705,0.7,34.5,0.16,0.19,0.19,2026-12-30
+ED/PEG,ED,PEG,Consolidated Edison,Public Service Enterprise Group,Utilities Northeast,dormant,not cointegrated (p=0.50); unstable hedge ratio (drift 16.24),0.025,0.504,0.6,25.2,16.24,0.22,0.22,2026-12-30
+EFX/TRU,EFX,TRU,Equifax,TransUnion,Credit bureaus,dormant,not cointegrated (p=0.69),0.93,0.686,0.87,28.4,0.2,1.12,1.12,2026-12-30
+EGP/FR,EGP,FR,EastGroup,First Industrial,Industrial REITs,dormant,not cointegrated (p=0.62); unstable hedge ratio (drift 1.78),0.517,0.625,0.8,32.8,1.78,0.35,0.35,2026-12-30
+EIX/PCG,EIX,PCG,Edison International,PG&E Corporation,Utilities California,dormant,not cointegrated (p=0.16),0.764,0.164,0.88,17.5,0.06,0.43,0.56,2026-12-30
+ELV/CI,ELV,CI,Elevance Health,Cigna,Managed care,dormant,not cointegrated (p=0.62); unstable hedge ratio (drift 0.85),1.597,0.62,0.53,23.8,0.85,1.48,1.48,2026-12-30
+ELV/HUM,ELV,HUM,Elevance Health,Humana,Managed care,dormant,not cointegrated (p=0.13),0.318,0.126,0.6,10.1,0.26,-0.75,-0.95,2026-12-30
+EME/FIX,EME,FIX,Emcor,Comfort Systems USA,Specialty contractors,dormant,not cointegrated (p=0.31),0.443,0.307,0.87,11.8,0.03,1.67,1.67,2026-12-30
+EMN/CE,EMN,CE,Eastman Chemical,Celanese,Specialty chemicals,dormant,not cointegrated (p=0.84),0.327,0.844,0.57,27.9,0.45,-1.38,-1.38,2026-12-30
+ENB/TRP,ENB,TRP,Enbridge,TC Energy,Canadian pipelines,dormant,not cointegrated (p=0.96); slow/no mean reversion,0.718,0.963,0.85,145.5,0.1,-0.65,-0.65,2026-12-30
+ENPH/SEDG,ENPH,SEDG,Enphase,SolarEdge,Residential solar,dormant,not cointegrated (p=0.38),0.751,0.382,0.7,16.9,0.22,0.16,0.23,2026-12-30
+EOG/DVN,EOG,DVN,EOG Resources,Devon Energy,E&P,dormant,not cointegrated (p=0.88); slow/no mean reversion; unstable hedge ratio (drift 0.56),0.953,0.882,0.87,80.0,0.56,0.23,0.71,2026-12-30
+EPAM/GLOB,EPAM,GLOB,EPAM,Globant,IT services,dormant,not cointegrated (p=0.71),1.172,0.709,0.73,22.4,0.12,1.73,1.73,2026-12-30
+EPD/ET,EPD,ET,Enterprise Products,Energy Transfer,Midstream MLPs,dormant,not cointegrated (p=0.58); unstable hedge ratio (drift 0.95),0.731,0.58,0.66,12.9,0.95,1.27,1.27,2026-12-30
+EPD/MPLX,EPD,MPLX,Enterprise Products,MPLX,Midstream MLPs,dormant,not cointegrated (p=0.29); unstable hedge ratio (drift 0.71),0.981,0.29,0.53,14.6,0.71,0.26,0.6,2026-12-30
+EQIX/DLR,EQIX,DLR,Equinix,Digital Realty,Data center REITs,dormant,not cointegrated (p=0.82); unstable hedge ratio (drift 0.91),1.237,0.82,0.82,24.7,0.91,1.71,1.71,2026-12-30
+EQT/AR,EQT,AR,EQT Corporation,Antero Resources,Natural gas E&P,dormant,not cointegrated (p=0.83),0.751,0.835,0.79,32.0,0.16,-0.37,-0.41,2026-12-30
+EQT/EXE,EQT,EXE,EQT Corporation,Expand Energy,Natural gas E&P,dormant,not cointegrated (p=0.19),0.75,0.19,0.79,16.2,0.26,-1.71,-1.71,2026-12-30
+EQT/RRC,EQT,RRC,EQT Corporation,Range Resources,Natural gas E&P,dormant,not cointegrated (p=0.79); unstable hedge ratio (drift 12.25),0.054,0.791,0.74,32.5,12.25,-1.54,-1.54,2026-12-30
+ESS/UDR,ESS,UDR,Essex Property Trust,"UDR, Inc.",Apartment REITs coastal,dormant,not cointegrated (p=0.85); slow/no mean reversion; unstable hedge ratio (drift 0.62),0.809,0.849,0.84,61.5,0.62,-1.07,-1.07,2026-12-30
+ETN/HUBB,ETN,HUBB,Eaton Corporation,Hubbell Incorporated,Electrical equipment,dormant,not cointegrated (p=0.44); unstable hedge ratio (drift 0.95),0.759,0.443,0.68,20.4,0.95,-0.98,-0.98,2026-12-30
+ETR/AEP,ETR,AEP,Entergy,American Electric Power,Utilities,dormant,not cointegrated (p=0.25),1.212,0.251,0.79,10.8,0.2,0.38,0.38,2026-12-30
+ETR/SO,ETR,SO,Entergy,Southern Company,Utilities South,dormant,not cointegrated (p=0.34); unstable hedge ratio (drift 0.80),1.082,0.343,0.64,18.2,0.8,-0.72,-0.72,2026-12-30
+EVR/LAZ,EVR,LAZ,Evercore,Lazard,Advisory boutiques,dormant,not cointegrated (p=0.57),0.74,0.573,0.76,23.3,0.21,1.11,1.11,2026-12-30
+EVR/PJT,EVR,PJT,Evercore,PJT Partners,Advisory boutiques,dormant,not cointegrated (p=0.71); unstable hedge ratio (drift 0.55),0.701,0.708,0.72,33.2,0.55,1.25,1.25,2026-12-30
+EVRG/AEE,EVRG,AEE,Evergy,Ameren,Utilities Midwest,dormant,not cointegrated (p=0.68),1.058,0.679,0.84,18.6,0.26,-0.49,-0.49,2026-12-30
+EVRG/LNT,EVRG,LNT,Evergy,Alliant Energy,Utilities Midwest,dormant,not cointegrated (p=0.59),0.84,0.585,0.85,28.6,0.44,-0.79,-0.79,2026-12-30
+EWBC/CATY,EWBC,CATY,East West Bancorp,Cathay General,Regional banks,dormant,not cointegrated (p=0.11),0.692,0.114,0.79,10.5,0.13,-0.04,-0.04,2026-12-30
+EXC/PPL,EXC,PPL,Exelon,PPL Corporation,Utilities Mid-Atlantic,dormant,not cointegrated (p=0.57),0.874,0.571,0.8,16.5,0.2,0.94,0.94,2026-12-30
+EXE/AR,EXE,AR,Expand Energy,Antero Resources,Natural gas E&P,dormant,not cointegrated (p=0.57); unstable hedge ratio (drift 0.70),0.397,0.567,0.76,30.7,0.7,-0.28,-0.28,2026-12-30
+EXP/MLM,EXP,MLM,Eagle Materials,Martin Marietta Materials,Cement & aggregates,dormant,not cointegrated (p=0.89),0.777,0.888,0.73,42.2,0.29,-2.34,-2.34,2026-12-30
+EXR/CUBE,EXR,CUBE,Extra Space Storage,CubeSmart,Self-storage REITs,dormant,not cointegrated (p=0.24),0.857,0.241,0.91,12.7,0.2,1.48,1.48,2026-12-30
+F/STLA,F,STLA,Ford Motor Company,Stellantis,Automakers,dormant,not cointegrated (p=0.38); low return correlation (0.48); unstable hedge ratio (drift 3.02),0.074,0.375,0.48,18.0,3.02,1.66,1.59,2026-12-30
+FANG/EOG,FANG,EOG,Diamondback Energy,EOG Resources,E&P,dormant,not cointegrated (p=0.82); unstable hedge ratio (drift 0.74),0.663,0.822,0.84,35.1,0.74,-1.1,-1.63,2026-12-30
+FAST/GWW,FAST,GWW,Fastenal,W. W. Grainger,Industrial distribution,dormant,not cointegrated (p=0.49),0.587,0.488,0.59,18.7,0.31,-1.32,-1.32,2026-12-30
+FAST/MSM,FAST,MSM,Fastenal,MSC Industrial,Industrial distribution,dormant,not cointegrated (p=0.59); low return correlation (0.46); unstable hedge ratio (drift 1.40),0.388,0.587,0.46,20.4,1.4,-0.35,-0.35,2026-12-30
+FCX/SCCO,FCX,SCCO,Freeport-McMoRan,Southern Copper,Copper,dormant,not cointegrated (p=0.12),0.958,0.117,0.9,8.8,0.3,0.4,3.32,2026-12-30
+FCX/TECK,FCX,TECK,Freeport-McMoRan,Teck Resources,Copper,dormant,not cointegrated (p=0.33); unstable hedge ratio (drift 0.78),0.891,0.334,0.81,15.3,0.78,0.15,0.92,2026-12-30
+FHN/RF,FHN,RF,First Horizon,Regions Financial Corporation,Regional banks South,dormant,not cointegrated (p=0.69),0.78,0.687,0.83,18.7,0.16,-0.57,-0.57,2026-12-30
+FITB/HBAN,FITB,HBAN,Fifth Third Bancorp,Huntington Bancshares,Regional banks,dormant,not cointegrated (p=0.41),0.578,0.415,0.87,32.7,0.23,-1.4,-0.39,2026-12-30
+FIVE/OLLI,FIVE,OLLI,Five Below,Ollie's,Discount retail,dormant,negative hedge ratio; not cointegrated (p=0.69); low return correlation (0.44),-0.082,0.694,0.44,23.1,0.41,-2.25,-2.25,2026-12-30
+FLEX/JBL,FLEX,JBL,Flex Ltd.,Jabil,EMS,dormant,not cointegrated (p=0.22),1.858,0.217,0.81,17.3,0.16,-1.35,-1.28,2026-12-30
+FRT/KIM,FRT,KIM,Federal Realty Investment Trust,Kimco Realty,Shopping center REITs,dormant,not cointegrated (p=0.92); slow/no mean reversion; unstable hedge ratio (drift 0.57),0.755,0.917,0.76,65.8,0.57,-1.12,-1.12,2026-12-30
+FTNT/CHKP,FTNT,CHKP,Fortinet,Check Point,Firewalls,dormant,negative hedge ratio; not cointegrated (p=0.99); low return correlation (0.44); slow/no mean reversion; unstable hedge ratio (drift 1.54),-0.797,0.985,0.44,19959.6,1.54,2.13,2.17,2026-12-30
+GD/HII,GD,HII,General Dynamics,Huntington Ingalls Industries,Shipbuilders,dormant,negative hedge ratio; not cointegrated (p=0.21); unstable hedge ratio (drift 11.62),-0.046,0.212,0.6,14.8,11.62,1.44,1.44,2026-12-30
+GIS/CAG,GIS,CAG,General Mills,Conagra,Packaged food,dormant,not cointegrated (p=0.20),0.995,0.201,0.83,13.8,0.12,-1.83,-1.71,2026-12-30
+GIS/CPB,GIS,CPB,General Mills,Campbell's,Packaged food,dormant,not cointegrated (p=0.68),0.948,0.676,0.75,23.5,0.31,-1.05,-1.04,2026-12-30
+GIS/POST,GIS,POST,General Mills,Post Holdings,Packaged food,dormant,not cointegrated (p=0.67); low return correlation (0.43); unstable hedge ratio (drift 1.11),0.464,0.672,0.43,28.9,1.11,-1.45,-1.45,2026-12-30
+GM/F,GM,F,General Motors,Ford Motor Company,Detroit automakers,dormant,not cointegrated (p=0.67); unstable hedge ratio (drift 0.75),0.255,0.67,0.63,12.2,0.75,1.52,1.44,2026-12-30
+GOOGL/META,GOOGL,META,Alphabet Inc. (Class A),Meta Platforms,Digital advertising,dormant,negative hedge ratio; not cointegrated (p=0.62); low return correlation (0.33); unstable hedge ratio (drift 0.93),-0.109,0.623,0.33,28.8,0.93,-0.5,-0.61,2026-12-30
+GPC/LKQ,GPC,LKQ,Genuine Parts Company,LKQ,Auto parts distribution,dormant,negative hedge ratio; not cointegrated (p=0.70); unstable hedge ratio (drift 9.59),-0.084,0.701,0.54,32.5,9.59,-0.99,-0.99,2026-12-30
+GS/MS,GS,MS,Goldman Sachs,Morgan Stanley,Investment banks,dormant,not cointegrated (p=0.14),0.839,0.143,0.88,10.5,0.23,0.18,-0.05,2026-12-30
+GSK/SNY,GSK,SNY,GSK,Sanofi,European pharma,dormant,not cointegrated (p=0.12); unstable hedge ratio (drift 6.48),0.063,0.124,0.52,15.2,6.48,-0.71,-0.6,2026-12-30
+GWW/MSM,GWW,MSM,W. W. Grainger,MSC Industrial,Industrial distribution,dormant,not cointegrated (p=0.28); low return correlation (0.39); unstable hedge ratio (drift 1.76),0.648,0.284,0.39,14.1,1.76,0.12,0.12,2026-12-30
+HAL/BKR,HAL,BKR,Halliburton,Baker Hughes,Oilfield services,dormant,not cointegrated (p=0.22); unstable hedge ratio (drift 0.69),0.684,0.223,0.63,13.2,0.69,0.07,0.07,2026-12-30
+HAS/MAT,HAS,MAT,Hasbro,Mattel,Toys,dormant,negative hedge ratio; not cointegrated (p=0.72); low return correlation (0.27); unstable hedge ratio (drift 12.29),-0.057,0.716,0.27,36.8,12.29,-0.88,-0.88,2026-12-30
+HBAN/KEY,HBAN,KEY,Huntington Bancshares,KeyCorp,Regional banks,dormant,not cointegrated (p=0.18),1.065,0.177,0.85,18.6,0.4,0.49,0.15,2026-12-30
+HBAN/RF,HBAN,RF,Huntington Bancshares,Regions Financial Corporation,Regional banks,dormant,not cointegrated (p=0.57),0.929,0.571,0.83,25.6,0.2,-0.12,-0.23,2026-12-30
+HCA/THC,HCA,THC,HCA Healthcare,Tenet,Hospitals,dormant,not cointegrated (p=0.86); unstable hedge ratio (drift 1.91),0.204,0.857,0.67,43.2,1.91,1.42,1.42,2026-12-30
+HCA/UHS,HCA,UHS,HCA Healthcare,Universal Health Services,Hospitals,dormant,not cointegrated (p=0.10); unstable hedge ratio (drift 0.52),0.809,0.101,0.7,12.1,0.52,1.03,1.03,2026-12-30
+HD/LOW,HD,LOW,Home Depot (The),Lowe's,Home improvement,dormant,not cointegrated (p=0.63),0.566,0.627,0.92,27.4,0.2,-0.91,-1.1,2026-12-30
+HIG/CINF,HIG,CINF,Hartford (The),Cincinnati Financial,P&C insurers,dormant,not cointegrated (p=0.25); unstable hedge ratio (drift 1.28),0.178,0.255,0.7,12.8,1.28,-1.07,-1.07,2026-12-30
+HLT/H,HLT,H,Hilton Worldwide,Hyatt,Hotels,dormant,not cointegrated (p=0.53),0.603,0.531,0.75,25.4,0.4,0.19,0.19,2026-12-30
+HP/PTEN,HP,PTEN,Helmerich & Payne,Patterson-UTI,Land drillers,dormant,not cointegrated (p=0.16); unstable hedge ratio (drift 1.11),0.487,0.162,0.77,10.8,1.11,-1.12,-1.01,2026-12-30
+HPQ/DELL,HPQ,DELL,HP Inc.,Dell Technologies,PCs,dormant,not cointegrated (p=0.67); low return correlation (0.40),0.354,0.67,0.4,20.4,0.12,1.22,1.31,2026-12-30
+HRL/TSN,HRL,TSN,Hormel Foods,Tyson Foods,Protein,dormant,negative hedge ratio; not cointegrated (p=0.78); low return correlation (0.26); unstable hedge ratio (drift 14.50),-0.055,0.783,0.26,32.1,14.5,-1.23,-1.23,2026-12-30
+HST/PK,HST,PK,Host Hotels & Resorts,Park Hotels,Hotel REITs,dormant,not cointegrated (p=0.58),0.623,0.581,0.8,34.7,0.33,-1.32,-1.32,2026-12-30
+HSY/MDLZ,HSY,MDLZ,Hershey Company (The),Mondelez International,Confectionery,dormant,negative hedge ratio; not cointegrated (p=0.24); unstable hedge ratio (drift 1.04),-0.6,0.238,0.57,14.3,1.04,0.19,0.19,2026-12-30
+HUM/UNH,HUM,UNH,Humana,UnitedHealth Group,Medicare Advantage,dormant,not cointegrated (p=0.95); slow/no mean reversion; unstable hedge ratio (drift 0.93),2.002,0.954,0.7,64.3,0.93,1.26,1.27,2026-12-30
+IBM/ACN,IBM,ACN,IBM,Accenture,IT services,dormant,not cointegrated (p=0.18); low return correlation (0.49),0.196,0.183,0.49,13.5,0.48,1.74,1.69,2026-12-30
+IEX/NDSN,IEX,NDSN,IDEX Corporation,Nordson Corporation,Precision/flow,dormant,not cointegrated (p=0.12); unstable hedge ratio (drift 0.93),0.9,0.124,0.68,10.3,0.93,-0.64,-0.64,2026-12-30
+INFY/WIT,INFY,WIT,Infosys,Wipro,Indian IT services,dormant,not cointegrated (p=0.12); low return correlation (0.49); unstable hedge ratio (drift 0.51),0.915,0.118,0.49,9.9,0.51,-0.71,-0.71,2026-12-30
+INVH/AMH,INVH,AMH,Invitation Homes,American Homes 4 Rent,Single-family rental REITs,dormant,not cointegrated (p=0.96),0.915,0.959,0.88,38.2,0.15,-0.82,-0.82,2026-12-30
+IP/PKG,IP,PKG,International Paper,Packaging Corporation of America,Containerboard,dormant,not cointegrated (p=0.77); unstable hedge ratio (drift 1.12),0.304,0.769,0.75,34.8,1.12,-1.08,-1.08,2026-12-30
+IP/SW,IP,SW,International Paper,Smurfit Westrock,Containerboard,dormant,not cointegrated (p=0.53),1.002,0.534,0.78,22.7,0.12,-0.32,-0.32,2026-12-30
+IQV/ICLR,IQV,ICLR,IQVIA,ICON,CROs,dormant,not cointegrated (p=0.37),0.702,0.371,0.55,14.4,0.16,-0.32,-0.23,2026-12-30
+IR/DOV,IR,DOV,Ingersoll Rand,Dover Corporation,Diversified industrials,dormant,not cointegrated (p=0.66),0.576,0.662,0.68,27.7,0.4,0.94,0.94,2026-12-30
+ITW/DOV,ITW,DOV,Illinois Tool Works,Dover Corporation,Diversified industrials,dormant,not cointegrated (p=0.36); unstable hedge ratio (drift 3.65),0.086,0.36,0.63,18.9,3.65,-0.11,-0.11,2026-12-30
+J/ACM,J,ACM,Jacobs Solutions,AECOM,Engineering services,dormant,negative hedge ratio; not cointegrated (p=0.55); unstable hedge ratio (drift 7.75),-0.036,0.546,0.53,22.1,7.75,-0.59,-0.59,2026-12-30
+JBHT/HUBG,JBHT,HUBG,J.B. Hunt,Hub Group,Intermodal,dormant,not cointegrated (p=0.38); low return correlation (0.45),0.148,0.376,0.45,25.0,0.08,1.09,1.09,2026-12-30
+JNJ/MRK,JNJ,MRK,Johnson & Johnson,Merck & Co.,Big pharma,dormant,unstable hedge ratio (drift 0.95),0.66,0.027,0.53,7.8,0.95,-0.15,-0.37,2026-12-30
+JNJ/PFE,JNJ,PFE,Johnson & Johnson,Pfizer,Big pharma,dormant,not cointegrated (p=0.42); low return correlation (0.39),0.851,0.423,0.39,21.3,0.5,0.81,0.74,2026-12-30
+JPM/BAC,JPM,BAC,JPMorgan Chase,Bank of America,Money-center banks,dormant,not cointegrated (p=0.80); unstable hedge ratio (drift 0.59),0.584,0.802,0.79,32.0,0.59,-0.87,-0.86,2026-12-30
+JPM/C,JPM,C,JPMorgan Chase,Citigroup,Money-center banks,dormant,not cointegrated (p=0.80),0.603,0.797,0.71,30.6,0.37,-0.62,-0.64,2026-12-30
+JPM/WFC,JPM,WFC,JPMorgan Chase,Wells Fargo,Money-center banks,dormant,not cointegrated (p=0.73); unstable hedge ratio (drift 1.00),0.71,0.729,0.76,37.8,1.0,-1.15,-1.2,2026-12-30
+KBH/MTH,KBH,MTH,KB Home,Meritage Homes,Homebuilders,dormant,not cointegrated (p=0.42),1.143,0.421,0.91,22.9,0.36,-0.09,-0.09,2026-12-30
+KEY/CFG,KEY,CFG,KeyCorp,Citizens Financial Group,Regional banks,dormant,not cointegrated (p=0.72),0.734,0.719,0.92,31.2,0.06,-1.28,-1.28,2026-12-30
+KEY/FITB,KEY,FITB,KeyCorp,Fifth Third Bancorp,Regional banks,dormant,not cointegrated (p=0.98); slow/no mean reversion; unstable hedge ratio (drift 0.52),0.702,0.981,0.88,64.0,0.52,-1.65,-2.27,2026-12-30
+KIM/BRX,KIM,BRX,Kimco Realty,Brixmor,Shopping center REITs,dormant,not cointegrated (p=0.94),1.128,0.944,0.88,48.5,0.03,1.35,1.35,2026-12-30
+KIM/REG,KIM,REG,Kimco Realty,Regency Centers,Shopping center REITs,dormant,not cointegrated (p=0.98); slow/no mean reversion,1.314,0.98,0.82,136.4,0.27,1.03,1.03,2026-12-30
+KKR/APO,KKR,APO,KKR & Co.,Apollo Global Management,Alt managers,dormant,not cointegrated (p=0.19),0.972,0.186,0.82,18.0,0.13,0.13,0.13,2026-12-30
+KMI/OKE,KMI,OKE,Kinder Morgan,Oneok,Midstream,dormant,not cointegrated (p=0.28),0.583,0.28,0.76,15.1,0.5,1.17,1.35,2026-12-30
+KMI/WMB,KMI,WMB,Kinder Morgan,Williams Companies,Midstream,dormant,not cointegrated (p=0.38); unstable hedge ratio (drift 0.50),0.806,0.377,0.83,15.4,0.5,0.35,0.52,2026-12-30
+KNSL/RLI,KNSL,RLI,Kinsale,RLI,E&S insurers,dormant,not cointegrated (p=0.68),0.709,0.676,0.7,21.4,0.35,1.7,1.7,2026-12-30
+KNX/WERN,KNX,WERN,Knight-Swift,Werner,Truckload,dormant,not cointegrated (p=0.38); unstable hedge ratio (drift 0.92),0.525,0.379,0.76,19.1,0.92,-0.17,-0.17,2026-12-30
+KO/PEP,KO,PEP,Coca-Cola Company (The),PepsiCo,Soft drinks,dormant,negative hedge ratio; not cointegrated (p=0.43); unstable hedge ratio (drift 0.56),-0.688,0.429,0.62,23.3,0.56,0.25,0.23,2026-12-30
+KR/ACI,KR,ACI,Kroger,Albertsons,Grocers,dormant,not cointegrated (p=0.79); unstable hedge ratio (drift 3.28),0.216,0.79,0.61,34.9,3.28,1.05,1.05,2026-12-30
+LAD/GPI,LAD,GPI,Lithia Motors,Group 1 Automotive,Auto dealers,dormant,negative hedge ratio; not cointegrated (p=0.59); unstable hedge ratio (drift 3.16),-0.031,0.587,0.66,25.1,3.16,-1.5,-1.5,2026-12-30
+LAMR/OUT,LAMR,OUT,Lamar,Outfront Media,Billboard REITs,dormant,not cointegrated (p=0.57),0.74,0.565,0.69,25.4,0.24,-1.8,-1.8,2026-12-30
+LDOS/BAH,LDOS,BAH,Leidos,Booz Allen,Gov IT services,dormant,not cointegrated (p=0.91); slow/no mean reversion; unstable hedge ratio (drift 1.59),0.711,0.906,0.66,89.9,1.59,-1.4,-1.4,2026-12-30
+LDOS/CACI,LDOS,CACI,Leidos,CACI,Gov IT services,dormant,not cointegrated (p=0.62); unstable hedge ratio (drift 1.80),0.597,0.619,0.64,50.8,1.8,0.36,0.36,2026-12-30
+LEN/PHM,LEN,PHM,Lennar,PulteGroup,Homebuilders,dormant,not cointegrated (p=0.93); slow/no mean reversion,1.344,0.931,0.86,81.5,0.12,-1.84,-1.84,2026-12-30
+LH/DGX,LH,DGX,Labcorp,Quest Diagnostics,Lab testing,dormant,not cointegrated (p=0.22); unstable hedge ratio (drift 0.76),1.01,0.22,0.73,11.1,0.76,-0.29,-0.29,2026-12-30
+LHX/LMT,LHX,LMT,L3Harris,Lockheed Martin,Defense primes,dormant,not cointegrated (p=0.96); slow/no mean reversion; unstable hedge ratio (drift 0.58),0.572,0.963,0.68,127.5,0.58,0.79,0.79,2026-12-30
+LHX/NOC,LHX,NOC,L3Harris,Northrop Grumman,Defense primes,dormant,not cointegrated (p=0.81),0.942,0.807,0.7,34.9,0.23,-0.44,-0.44,2026-12-30
+LIN/APD,LIN,APD,Linde plc,Air Products,Industrial gases,dormant,not cointegrated (p=0.41),0.644,0.414,0.61,18.6,0.15,1.55,1.55,2026-12-30
+LMT/GD,LMT,GD,Lockheed Martin,General Dynamics,Defense primes,dormant,not cointegrated (p=0.53),0.632,0.533,0.64,31.9,0.36,0.84,0.84,2026-12-30
+LMT/NOC,LMT,NOC,Lockheed Martin,Northrop Grumman,Defense primes,dormant,not cointegrated (p=0.40); unstable hedge ratio (drift 0.83),0.532,0.4,0.73,20.2,0.83,0.87,0.87,2026-12-30
+LNT/XEL,LNT,XEL,Alliant Energy,Xcel Energy,Utilities Midwest,dormant,not cointegrated (p=0.16),1.115,0.157,0.83,11.2,0.02,-1.32,-1.32,2026-12-30
+LPLA/RJF,LPLA,RJF,LPL Financial,Raymond James Financial,Wealth/brokerage,dormant,not cointegrated (p=0.91),1.166,0.912,0.7,35.5,0.28,-0.96,-0.96,2026-12-30
+LRCX/KLAC,LRCX,KLAC,Lam Research,KLA Corporation,Semi equipment,dormant,not cointegrated (p=0.28),1.128,0.281,0.9,15.2,0.27,-1.44,-1.46,2026-12-30
+LUV/ALK,LUV,ALK,Southwest Airlines,Alaska Air,Airlines,dormant,not cointegrated (p=0.30); unstable hedge ratio (drift 0.91),0.426,0.305,0.76,16.3,0.91,0.29,0.04,2026-12-30
+LYB/WLK,LYB,WLK,LyondellBasell,Westlake,Commodity chemicals,dormant,not cointegrated (p=0.22); unstable hedge ratio (drift 0.99),0.344,0.221,0.56,21.7,0.99,-1.53,-1.32,2026-12-30
+M/KSS,M,KSS,Macy's,Kohl's,Department stores,dormant,not cointegrated (p=0.97); unstable hedge ratio (drift 1.62),0.319,0.972,0.64,47.8,1.62,-1.82,-1.83,2026-12-30
+MAA/UDR,MAA,UDR,Mid-America Apartment Communities,"UDR, Inc.",Apartment REITs,dormant,not cointegrated (p=0.76),0.72,0.761,0.86,43.4,0.09,-0.65,-0.65,2026-12-30
+MAR/H,MAR,H,Marriott International,Hyatt,Hotels,dormant,not cointegrated (p=0.63),0.793,0.633,0.74,26.0,0.25,1.01,1.01,2026-12-30
+MAS/FBIN,MAS,FBIN,Masco,Fortune Brands,Building products,dormant,not cointegrated (p=0.53); unstable hedge ratio (drift 1.55),0.286,0.527,0.72,27.7,1.55,-0.76,-0.76,2026-12-30
+MCD/QSR,MCD,QSR,McDonald's,Restaurant Brands,Quick service,dormant,negative hedge ratio; not cointegrated (p=0.74); low return correlation (0.41); unstable hedge ratio (drift 3.27),-0.488,0.74,0.41,33.3,3.27,1.24,1.24,2026-12-30
+MCD/YUM,MCD,YUM,McDonald's,Yum! Brands,Quick service,dormant,not cointegrated (p=0.62); unstable hedge ratio (drift 0.57),1.04,0.621,0.61,32.4,0.57,1.81,1.81,2026-12-30
+MCHP/NXPI,MCHP,NXPI,Microchip Technology,NXP Semiconductors,MCU semis,dormant,not cointegrated (p=0.84); unstable hedge ratio (drift 1.33),0.667,0.838,0.79,42.7,1.33,-0.33,-0.38,2026-12-30
+MCK/COR,MCK,COR,McKesson,Cencora,Drug distributors,dormant,not cointegrated (p=0.69); unstable hedge ratio (drift 1.10),0.947,0.691,0.7,25.6,1.1,0.29,0.29,2026-12-30
+MCO/SPGI,MCO,SPGI,Moody's Corporation,S&P Global,Ratings agencies,dormant,not cointegrated (p=0.27),0.647,0.27,0.88,13.0,0.43,-1.36,-1.36,2026-12-30
+MDT/BSX,MDT,BSX,Medtronic,Boston Scientific,Med devices,dormant,not cointegrated (p=0.82); low return correlation (0.47); unstable hedge ratio (drift 6.15),0.073,0.821,0.47,45.9,6.15,-0.47,-0.47,2026-12-30
+MET/PRU,MET,PRU,MetLife,Prudential Financial,Life insurers,dormant,not cointegrated (p=0.31),1.243,0.314,0.75,17.8,0.0,-0.4,-0.4,2026-12-30
+MGM/LVS,MGM,LVS,MGM Resorts,Las Vegas Sands,Casinos,dormant,not cointegrated (p=0.79); low return correlation (0.40); unstable hedge ratio (drift 8.48),0.309,0.792,0.4,46.4,8.48,0.39,0.32,2026-12-30
+MKSI/ENTG,MKSI,ENTG,MKS,Entegris,Semi materials/subsystems,dormant,not cointegrated (p=0.98); slow/no mean reversion; unstable hedge ratio (drift 1.72),0.768,0.979,0.84,384.4,1.72,-1.28,-1.28,2026-12-30
+MLM/CRH,MLM,CRH,Martin Marietta Materials,CRH plc,Aggregates,dormant,not cointegrated (p=0.64),0.719,0.639,0.78,12.1,0.19,1.96,1.96,2026-12-30
+MLM/VMC,MLM,VMC,Martin Marietta Materials,Vulcan Materials Company,Aggregates,dormant,not cointegrated (p=0.59),1.187,0.588,0.89,28.2,0.1,0.73,0.73,2026-12-30
+MO/BTI,MO,BTI,Altria,British American Tobacco,Tobacco,dormant,not cointegrated (p=0.54),1.141,0.542,0.6,24.2,0.26,1.42,1.48,2026-12-30
+MOS/NTR,MOS,NTR,Mosaic Company (The),Nutrien,Fertilizers,dormant,not cointegrated (p=0.54); unstable hedge ratio (drift 0.87),0.572,0.54,0.53,23.5,0.87,0.95,0.95,2026-12-30
+MPC/PSX,MPC,PSX,Marathon Petroleum,Phillips 66,Refiners,dormant,not cointegrated (p=0.59),1.274,0.589,0.9,15.5,0.24,-1.98,-1.98,2026-12-30
+MRK/PFE,MRK,PFE,Merck & Co.,Pfizer,Big pharma,dormant,not cointegrated (p=0.54); low return correlation (0.49),1.335,0.537,0.49,21.9,0.27,1.37,1.58,2026-12-30
+MRSH/AJG,MRSH,AJG,Marsh McLennan,Arthur J. Gallagher & Co.,Insurance brokers,dormant,unstable hedge ratio (drift 0.80),0.683,0.098,0.82,18.0,0.8,1.1,1.1,2026-12-30
+MRVL/AVGO,MRVL,AVGO,Marvell Technology,Broadcom,Custom silicon/networking,dormant,not cointegrated (p=0.65); unstable hedge ratio (drift 0.96),2.362,0.649,0.6,39.4,0.96,-1.7,-1.66,2026-12-30
+MS/SCHW,MS,SCHW,Morgan Stanley,Charles Schwab Corporation,Wealth/brokerage,dormant,not cointegrated (p=0.81); low return correlation (0.44); unstable hedge ratio (drift 2.88),0.622,0.81,0.44,43.7,2.88,-1.42,-1.51,2026-12-30
+MTDR/PR,MTDR,PR,Matador,Permian Resources,E&P Permian,dormant,not cointegrated (p=0.83),0.563,0.834,0.87,38.9,0.11,-1.05,-1.22,2026-12-30
+NDAQ/ICE,NDAQ,ICE,"Nasdaq, Inc.",Intercontinental Exchange,Exchanges,dormant,not cointegrated (p=0.79); unstable hedge ratio (drift 0.58),0.846,0.793,0.64,36.1,0.58,1.17,1.17,2026-12-30
+NEE/DUK,NEE,DUK,NextEra Energy,Duke Energy,Utilities large-cap,dormant,not cointegrated (p=0.67),0.834,0.674,0.65,26.6,0.33,-0.42,-0.42,2026-12-30
+NEM/AEM,NEM,AEM,Newmont,Agnico Eagle,Gold miners,dormant,not cointegrated (p=0.22),0.634,0.222,0.9,13.1,0.45,-0.42,-0.21,2026-12-30
+NEM/B,NEM,B,Newmont,Barrick Mining,Gold miners,dormant,not cointegrated (p=0.32),0.656,0.322,0.9,19.0,0.33,-0.2,0.18,2026-12-30
+NKE/LULU,NKE,LULU,"Nike, Inc.",Lululemon Athletica,Athletic apparel,dormant,not cointegrated (p=0.12); low return correlation (0.45),0.772,0.119,0.45,10.2,0.05,-1.86,-1.9,2026-12-30
+NNN/ADC,NNN,ADC,NNN REIT,Agree Realty,Net lease REITs,dormant,not cointegrated (p=0.43),0.733,0.428,0.8,30.2,0.1,-1.17,-1.17,2026-12-30
+NNN/EPRT,NNN,EPRT,NNN REIT,Essential Properties,Net lease REITs,dormant,not cointegrated (p=0.31); unstable hedge ratio (drift 0.63),0.474,0.312,0.77,27.9,0.63,-0.98,-0.98,2026-12-30
+NOC/GD,NOC,GD,Northrop Grumman,General Dynamics,Defense primes,dormant,negative hedge ratio; not cointegrated (p=0.82); unstable hedge ratio (drift 2.93),-0.125,0.825,0.64,50.3,2.93,1.37,1.37,2026-12-30
+NOV/FTI,NOV,FTI,NOV,TechnipFMC,Oilfield equipment,dormant,not cointegrated (p=0.12); unstable hedge ratio (drift 0.80),0.479,0.121,0.67,7.4,0.8,0.19,0.19,2026-12-30
+NTAP/P,NTAP,P,NetApp,Everpure,Enterprise storage,dormant,not cointegrated (p=0.64); unstable hedge ratio (drift 0.74),0.957,0.641,0.67,32.6,0.74,-1.31,-1.31,2026-12-30
+NTRS/BNY,NTRS,BNY,Northern Trust,BNY Mellon,Custody banks,dormant,not cointegrated (p=0.12),0.86,0.125,0.78,9.1,0.08,-1.71,-1.71,2026-12-30
+NUE/CMC,NUE,CMC,Nucor,Commercial Metals,Steel,dormant,negative hedge ratio; not cointegrated (p=0.55); unstable hedge ratio (drift 1.08),-0.398,0.553,0.75,36.4,1.08,1.03,1.03,2026-12-30
+NUE/STLD,NUE,STLD,Nucor,Steel Dynamics,Steel,dormant,not cointegrated (p=0.98); slow/no mean reversion; unstable hedge ratio (drift 0.51),1.151,0.98,0.89,294.6,0.51,1.61,1.61,2026-12-30
+NVR/PHM,NVR,PHM,"NVR, Inc.",PulteGroup,Homebuilders,dormant,not cointegrated (p=0.86),1.012,0.855,0.78,58.4,0.31,-1.18,-1.18,2026-12-30
+NVT/HUBB,NVT,HUBB,nVent,Hubbell Incorporated,Electrical equipment,dormant,not cointegrated (p=0.71); unstable hedge ratio (drift 2.27),0.812,0.712,0.67,42.4,2.27,-0.32,-0.32,2026-12-30
+NXPI/ON,NXPI,ON,NXP Semiconductors,ON Semiconductor,Auto semis,dormant,not cointegrated (p=0.68); unstable hedge ratio (drift 0.80),0.476,0.681,0.76,24.7,0.8,1.05,1.06,2026-12-30
+NXPI/STM,NXPI,STM,NXP Semiconductors,STMicroelectronics,Auto/industrial semis,dormant,not cointegrated (p=0.47); unstable hedge ratio (drift 0.87),0.328,0.471,0.71,19.1,0.87,0.89,0.8,2026-12-30
+O/NNN,O,NNN,Realty Income,NNN REIT,Net lease REITs,dormant,not cointegrated (p=0.66),0.638,0.655,0.82,29.2,0.22,0.74,0.45,2026-12-30
+ODFL/SAIA,ODFL,SAIA,Old Dominion,Saia,LTL trucking,dormant,not cointegrated (p=0.11),0.723,0.106,0.82,19.9,0.44,0.05,0.05,2026-12-30
+ODFL/XPO,ODFL,XPO,Old Dominion,XPO,LTL trucking,dormant,not cointegrated (p=0.68); unstable hedge ratio (drift 1.06),0.781,0.676,0.77,31.8,1.06,-0.93,-0.93,2026-12-30
+OGE/EVRG,OGE,EVRG,OGE Energy,Evergy,Utilities Plains,dormant,not cointegrated (p=0.50),1.023,0.498,0.83,13.1,0.25,0.89,0.89,2026-12-30
+OGS/SR,OGS,SR,ONE Gas,Spire,Gas utilities,dormant,not cointegrated (p=0.96); slow/no mean reversion,0.863,0.962,0.82,96.7,0.27,1.61,1.61,2026-12-30
+OHI/SBRA,OHI,SBRA,Omega Healthcare,Sabra,Skilled nursing REITs,dormant,not cointegrated (p=0.31),0.67,0.309,0.81,14.3,0.39,-1.45,-1.45,2026-12-30
+OLN/WLK,OLN,WLK,Olin,Westlake,Chlor-alkali,dormant,not cointegrated (p=0.27),0.909,0.274,0.66,14.1,0.42,-0.75,-0.25,2026-12-30
+ON/STM,ON,STM,ON Semiconductor,STMicroelectronics,Power semis,dormant,not cointegrated (p=0.38),0.657,0.378,0.75,18.9,0.01,-1.09,-1.5,2026-12-30
+ONTO/NVMI,ONTO,NVMI,Onto Innovation,Nova,Semi metrology,dormant,not cointegrated (p=0.59),0.623,0.594,0.84,30.0,0.36,-0.79,-0.79,2026-12-30
+OSK/TEX,OSK,TEX,Oshkosh,Terex,Specialty vehicles,dormant,not cointegrated (p=0.55),0.646,0.546,0.7,14.6,0.24,-0.18,-0.18,2026-12-30
+OVV/DVN,OVV,DVN,Ovintiv,Devon Energy,E&P,dormant,not cointegrated (p=0.59),1.381,0.592,0.86,31.5,0.38,-0.92,-1.48,2026-12-30
+OXY/APA,OXY,APA,Occidental Petroleum,APA Corporation,E&P,dormant,not cointegrated (p=0.64); unstable hedge ratio (drift 0.71),0.479,0.642,0.84,26.0,0.71,-0.75,-0.54,2026-12-30
+OXY/COP,OXY,COP,Occidental Petroleum,ConocoPhillips,E&P,dormant,not cointegrated (p=0.90); unstable hedge ratio (drift 1.16),0.764,0.905,0.84,48.3,1.16,-1.27,-1.21,2026-12-30
+PAG/GPI,PAG,GPI,Penske Automotive,Group 1 Automotive,Auto dealers,dormant,negative hedge ratio; not cointegrated (p=0.32),-0.764,0.325,0.53,11.6,0.02,0.2,0.2,2026-12-30
+PANW/CRWD,PANW,CRWD,Palo Alto Networks,CrowdStrike,Cybersecurity,dormant,not cointegrated (p=0.66),1.029,0.663,0.86,22.7,0.31,1.45,1.43,2026-12-30
+PANW/FTNT,PANW,FTNT,Palo Alto Networks,Fortinet,Cybersecurity,dormant,not cointegrated (p=0.29),1.098,0.286,0.73,20.6,0.2,-0.31,-0.3,2026-12-30
+PAYC/PCTY,PAYC,PCTY,Paycom,Paylocity,HR software,dormant,not cointegrated (p=0.41); unstable hedge ratio (drift 0.57),1.368,0.407,0.73,19.1,0.57,-0.71,-0.71,2026-12-30
+PB/CFR,PB,CFR,Prosperity Bancshares,Cullen/Frost,Regional banks Texas,dormant,not cointegrated (p=0.24),0.399,0.245,0.69,12.8,0.17,-1.23,-1.23,2026-12-30
+PCAR/CMI,PCAR,CMI,Paccar,Cummins,Heavy trucks,dormant,not cointegrated (p=0.46); unstable hedge ratio (drift 1.68),0.307,0.457,0.51,19.6,1.68,0.64,0.59,2026-12-30
+PEG/EXC,PEG,EXC,Public Service Enterprise Group,Exelon,Utilities Mid-Atlantic,dormant,not cointegrated (p=0.31); unstable hedge ratio (drift 0.51),0.847,0.315,0.64,15.1,0.51,1.39,1.39,2026-12-30
+PEP/MDLZ,PEP,MDLZ,PepsiCo,Mondelez International,Snacks,dormant,negative hedge ratio; not cointegrated (p=0.35); unstable hedge ratio (drift 1.39),-0.285,0.354,0.59,16.9,1.39,0.23,0.15,2026-12-30
+PFE/BMY,PFE,BMY,Pfizer,Bristol Myers Squibb,Big pharma,dormant,not cointegrated (p=0.60),0.694,0.602,0.57,24.3,0.3,-0.63,-0.28,2026-12-30
+PG/CHD,PG,CHD,Procter & Gamble,Church & Dwight,Household products,dormant,not cointegrated (p=0.69),0.905,0.689,0.7,12.9,0.48,2.38,2.38,2026-12-30
+PG/CL,PG,CL,Procter & Gamble,Colgate-Palmolive,Household products,dormant,not cointegrated (p=0.80); unstable hedge ratio (drift 0.77),0.966,0.796,0.78,33.7,0.77,1.92,1.92,2026-12-30
+PG/KMB,PG,KMB,Procter & Gamble,Kimberly-Clark,Household products,dormant,not cointegrated (p=0.98); slow/no mean reversion; unstable hedge ratio (drift 0.52),0.698,0.977,0.65,240.5,0.52,1.73,1.7,2026-12-30
+PH/ITW,PH,ITW,Parker Hannifin,Illinois Tool Works,Diversified industrials,dormant,unstable hedge ratio (drift 0.67),0.69,0.025,0.54,7.0,0.67,0.61,0.61,2026-12-30
+PHM/DHI,PHM,DHI,PulteGroup,D. R. Horton,Homebuilders,dormant,not cointegrated (p=0.41),0.905,0.415,0.93,16.7,0.11,0.38,0.38,2026-12-30
+PII/HOG,PII,HOG,Polaris,Harley-Davidson,Powersports,dormant,not cointegrated (p=0.38); low return correlation (0.46); unstable hedge ratio (drift 2.51),0.124,0.377,0.46,16.5,2.51,-0.21,-0.21,2026-12-30
+PINS/SNAP,PINS,SNAP,Pinterest,Snap,Social media,dormant,not cointegrated (p=0.34); unstable hedge ratio (drift 1.64),0.425,0.343,0.52,15.7,1.64,-0.97,-1.06,2026-12-30
+PKG/SW,PKG,SW,Packaging Corporation of America,Smurfit Westrock,Containerboard,dormant,not cointegrated (p=0.67),0.578,0.668,0.78,27.8,0.49,-0.36,-0.36,2026-12-30
+PLD/EGP,PLD,EGP,Prologis,EastGroup,Industrial REITs,dormant,not cointegrated (p=0.66); unstable hedge ratio (drift 0.62),0.602,0.659,0.78,26.7,0.62,0.8,0.8,2026-12-30
+PLD/FR,PLD,FR,Prologis,First Industrial,Industrial REITs,dormant,unstable hedge ratio (drift 0.63),0.786,0.094,0.77,9.6,0.63,0.71,0.71,2026-12-30
+PNC/TFC,PNC,TFC,PNC Financial Services,Truist Financial,Super-regional banks,dormant,not cointegrated (p=0.42),1.06,0.421,0.87,23.2,0.27,1.57,1.38,2026-12-30
+PNW/IDA,PNW,IDA,Pinnacle West Capital,IDACORP,Utilities West,dormant,not cointegrated (p=0.34),1.078,0.338,0.78,9.7,0.14,-0.04,-0.04,2026-12-30
+PNW/POR,PNW,POR,Pinnacle West Capital,Portland General,Utilities West,dormant,not cointegrated (p=0.23); unstable hedge ratio (drift 6.48),0.112,0.232,0.64,20.8,6.48,-0.94,-0.94,2026-12-30
+POR/IDA,POR,IDA,Portland General,IDACORP,Utilities West,dormant,not cointegrated (p=0.92),0.454,0.918,0.68,50.8,0.38,-0.93,-0.93,2026-12-30
+PPG/AXTA,PPG,AXTA,PPG Industries,Axalta,Paints & coatings,dormant,not cointegrated (p=0.15),0.46,0.148,0.75,13.0,0.13,-0.54,-0.54,2026-12-30
+PPL/AEP,PPL,AEP,PPL Corporation,American Electric Power,Utilities,dormant,not cointegrated (p=0.76),0.569,0.764,0.69,25.1,0.48,-1.9,-1.9,2026-12-30
+PPL/FE,PPL,FE,PPL Corporation,FirstEnergy,Utilities Mid-Atlantic,dormant,not cointegrated (p=0.68),0.845,0.68,0.85,26.5,0.19,-1.92,-1.92,2026-12-30
+PR/FANG,PR,FANG,Permian Resources,Diamondback Energy,E&P Permian,dormant,not cointegrated (p=0.76),1.362,0.76,0.85,35.1,0.28,-0.14,0.65,2026-12-30
+PSA/CUBE,PSA,CUBE,Public Storage,CubeSmart,Self-storage REITs,dormant,not cointegrated (p=0.11); unstable hedge ratio (drift 0.52),0.987,0.113,0.87,13.1,0.52,-0.79,-0.79,2026-12-30
+PSA/EXR,PSA,EXR,Public Storage,Extra Space Storage,Self-storage REITs,dormant,not cointegrated (p=0.44),1.068,0.439,0.88,20.5,0.49,-1.68,-1.68,2026-12-30
+PSX/DINO,PSX,DINO,Phillips 66,HF Sinclair,Refiners,dormant,not cointegrated (p=0.91),0.783,0.91,0.81,52.2,0.17,1.65,1.62,2026-12-30
+PVH/RL,PVH,RL,PVH,Ralph Lauren Corporation,Apparel brands,dormant,not cointegrated (p=0.28),1.324,0.282,0.51,19.3,0.43,0.27,0.27,2026-12-30
+PWR/MTZ,PWR,MTZ,Quanta Services,MasTec,Infrastructure contractors,dormant,not cointegrated (p=0.37); unstable hedge ratio (drift 4.22),0.171,0.366,0.76,20.6,4.22,1.11,1.11,2026-12-30
+PYPL/XYZ,PYPL,XYZ,PayPal,"Block, Inc.",Digital payments,dormant,not cointegrated (p=0.22); low return correlation (0.46),0.673,0.222,0.46,17.1,0.44,1.29,1.22,2026-12-30
+RCL/NCLH,RCL,NCLH,Royal Caribbean Group,Norwegian Cruise Line Holdings,Cruise lines,dormant,not cointegrated (p=0.28),0.31,0.278,0.76,14.6,0.44,-0.31,-0.54,2026-12-30
+REG/FRT,REG,FRT,Regency Centers,Federal Realty Investment Trust,Shopping center REITs,dormant,not cointegrated (p=0.35),0.501,0.35,0.83,18.3,0.34,-0.77,-0.77,2026-12-30
+REXR/TRNO,REXR,TRNO,Rexford Industrial,Terreno,Industrial REITs,dormant,not cointegrated (p=0.44); unstable hedge ratio (drift 2.92),0.157,0.438,0.66,14.8,2.92,-0.2,-0.2,2026-12-30
+RF/FITB,RF,FITB,Regions Financial Corporation,Fifth Third Bancorp,Regional banks,dormant,not cointegrated (p=0.65),0.834,0.646,0.89,22.2,0.46,-1.78,-3.07,2026-12-30
+RHI/MAN,RHI,MAN,Robert Half,ManpowerGroup,Staffing,dormant,not cointegrated (p=0.14); unstable hedge ratio (drift 1.02),0.709,0.144,0.7,10.4,1.02,-0.48,-0.48,2026-12-30
+RIG/NE,RIG,NE,Transocean,Noble Corp,Offshore drillers,dormant,not cointegrated (p=0.53),0.903,0.526,0.8,17.1,0.38,-1.65,-1.65,2026-12-30
+RIO/BHP,RIO,BHP,Rio Tinto,BHP,Diversified miners,dormant,not cointegrated (p=0.99); slow/no mean reversion; unstable hedge ratio (drift 0.90),0.619,0.989,0.91,1031.9,0.9,-1.22,-1.36,2026-12-30
+RJF/SF,RJF,SF,Raymond James Financial,Stifel,Wealth/brokerage,dormant,not cointegrated (p=0.61),0.461,0.61,0.79,27.2,0.19,-1.05,-1.05,2026-12-30
+RL/TPR,RL,TPR,Ralph Lauren Corporation,"Tapestry, Inc.",Luxury/accessible luxury,dormant,not cointegrated (p=0.11); low return correlation (0.50); unstable hedge ratio (drift 1.39),0.095,0.106,0.5,9.9,1.39,-1.45,-1.45,2026-12-30
+RNR/EG,RNR,EG,RenaissanceRe,Everest Group,Reinsurers,dormant,not cointegrated (p=0.17),0.703,0.173,0.74,13.1,0.41,-0.76,-0.76,2026-12-30
+ROK/EMR,ROK,EMR,Rockwell Automation,Emerson Electric,Automation,dormant,not cointegrated (p=0.49); unstable hedge ratio (drift 7.01),0.175,0.488,0.73,20.2,7.01,-0.43,-0.43,2026-12-30
+ROST/BURL,ROST,BURL,Ross Stores,Burlington,Off-price retail,dormant,not cointegrated (p=0.35); unstable hedge ratio (drift 6.13),0.138,0.346,0.61,23.6,6.13,-1.27,-1.36,2026-12-30
+RRC/AR,RRC,AR,Range Resources,Antero Resources,Natural gas E&P,dormant,not cointegrated (p=0.98); slow/no mean reversion,0.942,0.976,0.83,265.0,0.12,0.78,0.78,2026-12-30
+RSG/WCN,RSG,WCN,Republic Services,Waste Connections,Waste,dormant,not cointegrated (p=0.34),0.893,0.339,0.75,16.5,0.26,1.66,1.66,2026-12-30
+RTX/GE,RTX,GE,RTX Corporation,GE Aerospace,Aero engines,dormant,not cointegrated (p=0.43); unstable hedge ratio (drift 0.89),0.468,0.426,0.55,18.8,0.89,0.83,1.18,2026-12-30
+SAIA/XPO,SAIA,XPO,Saia,XPO,LTL trucking,dormant,not cointegrated (p=0.78); unstable hedge ratio (drift 0.78),0.725,0.776,0.76,37.4,0.78,-1.21,-1.21,2026-12-30
+SCHW/IBKR,SCHW,IBKR,Charles Schwab Corporation,Interactive Brokers,Brokers,dormant,not cointegrated (p=0.57); low return correlation (0.37); unstable hedge ratio (drift 4.56),0.208,0.566,0.37,21.1,4.56,0.48,0.47,2026-12-30
+SHEL/BP,SHEL,BP,Shell,BP,Integrated oil,dormant,not cointegrated (p=0.79),1.0,0.79,0.83,22.3,0.31,1.26,1.14,2026-12-30
+SHEL/TTE,SHEL,TTE,Shell,TotalEnergies,Integrated oil,dormant,not cointegrated (p=0.92); slow/no mean reversion; unstable hedge ratio (drift 0.61),0.899,0.921,0.78,72.4,0.61,1.04,1.6,2026-12-30
+SHW/PPG,SHW,PPG,Sherwin-Williams,PPG Industries,Paints & coatings,dormant,not cointegrated (p=0.29),0.552,0.289,0.78,14.7,0.06,-0.49,-0.49,2026-12-30
+SHW/RPM,SHW,RPM,Sherwin-Williams,RPM International,Paints & coatings,dormant,not cointegrated (p=0.29),0.785,0.294,0.82,16.8,0.17,0.47,0.47,2026-12-30
+SIGI/THG,SIGI,THG,Selective Insurance,Hanover Insurance,Regional P&C insurers,dormant,not cointegrated (p=0.47),0.61,0.47,0.56,26.4,0.01,1.07,1.07,2026-12-30
+SJM/CAG,SJM,CAG,J.M. Smucker Company (The),Conagra,Packaged food,dormant,negative hedge ratio; not cointegrated (p=0.83); unstable hedge ratio (drift 3.26),-0.065,0.826,0.56,53.3,3.26,-0.11,-0.11,2026-12-30
+SLB/BKR,SLB,BKR,Schlumberger,Baker Hughes,Oilfield services,dormant,unstable hedge ratio (drift 0.77),0.519,0.03,0.68,9.6,0.77,-0.32,-0.32,2026-12-30
+SLG/VNO,SLG,VNO,SL Green,Vornado,Office REITs NYC,dormant,not cointegrated (p=0.37),0.973,0.374,0.85,17.5,0.25,-0.76,-0.76,2026-12-30
+SM/MTDR,SM,MTDR,SM Energy,Matador,E&P Permian,dormant,not cointegrated (p=0.91); slow/no mean reversion,1.338,0.906,0.84,79.9,0.21,0.78,1.24,2026-12-30
+SNA/SWK,SNA,SWK,Snap-on,Stanley Black & Decker,Tools,dormant,not cointegrated (p=0.53); unstable hedge ratio (drift 8.28),0.052,0.53,0.62,20.6,8.28,-0.95,-0.95,2026-12-30
+SNOW/MDB,SNOW,MDB,Snowflake,MongoDB,Data platforms,dormant,not cointegrated (p=0.90); slow/no mean reversion,0.99,0.897,0.63,71.8,0.41,1.31,1.36,2026-12-30
+SPG/MAC,SPG,MAC,Simon Property Group,Macerich,Mall REITs,dormant,not cointegrated (p=0.55),0.656,0.551,0.71,18.2,0.4,1.02,1.02,2026-12-30
+SRE/EIX,SRE,EIX,Sempra,Edison International,Utilities California,dormant,not cointegrated (p=0.48),0.423,0.476,0.56,26.5,0.19,-1.08,-1.08,2026-12-30
+STLD/CMC,STLD,CMC,Steel Dynamics,Commercial Metals,Steel,dormant,not cointegrated (p=0.49); unstable hedge ratio (drift 1.43),0.095,0.494,0.72,34.1,1.43,-0.38,-0.38,2026-12-30
+STT/NTRS,STT,NTRS,State Street Corporation,Northern Trust,Custody banks,dormant,not cointegrated (p=0.16),1.449,0.156,0.79,8.4,0.17,1.11,1.11,2026-12-30
+STX/WDC,STX,WDC,Seagate Technology,Western Digital,Hard drives,dormant,not cointegrated (p=0.56),1.106,0.56,0.92,23.3,0.11,-0.74,-0.79,2026-12-30
+STZ/TAP,STZ,TAP,Constellation Brands,Molson Coors,Brewers,dormant,not cointegrated (p=0.31),0.764,0.31,0.6,16.8,0.47,0.06,0.05,2026-12-30
+SU/IMO,SU,IMO,Suncor,Imperial Oil,Canadian oil,dormant,not cointegrated (p=0.85),1.124,0.848,0.85,54.8,0.16,0.67,-0.01,2026-12-30
+SUI/ELS,SUI,ELS,Sun Communities,Equity LifeStyle,Manufactured housing REITs,dormant,not cointegrated (p=0.29),0.818,0.288,0.78,15.7,0.09,1.14,1.14,2026-12-30
+SYF/BFH,SYF,BFH,Synchrony Financial,Bread Financial,Private-label cards,dormant,not cointegrated (p=0.14); unstable hedge ratio (drift 3.65),0.184,0.137,0.74,17.5,3.65,-1.57,-1.57,2026-12-30
+SYK/ZBH,SYK,ZBH,Stryker Corporation,Zimmer Biomet,Orthopedics,dormant,not cointegrated (p=0.61); unstable hedge ratio (drift 11.92),0.065,0.607,0.66,25.4,11.92,-0.88,-0.88,2026-12-30
+SYY/PFGC,SYY,PFGC,Sysco,Performance Food Group,Foodservice distribution,dormant,not cointegrated (p=0.16); low return correlation (0.44); unstable hedge ratio (drift 0.66),0.23,0.161,0.44,11.8,0.66,-0.67,-0.67,2026-12-30
+SYY/USFD,SYY,USFD,Sysco,US Foods,Foodservice distribution,dormant,not cointegrated (p=0.18); low return correlation (0.49); unstable hedge ratio (drift 1.71),0.279,0.178,0.49,11.5,1.71,-0.6,-0.6,2026-12-30
+T/TMUS,T,TMUS,AT&T,T-Mobile US,Telecom,dormant,not cointegrated (p=0.45); unstable hedge ratio (drift 1.40),0.6,0.447,0.7,27.1,1.4,1.29,1.25,2026-12-30
+T/VZ,T,VZ,AT&T,Verizon,Telecom,dormant,not cointegrated (p=0.76),0.534,0.757,0.78,41.1,0.38,0.47,0.49,2026-12-30
+TAP/BUD,TAP,BUD,Molson Coors,AB InBev,Brewers,dormant,negative hedge ratio; not cointegrated (p=0.49); unstable hedge ratio (drift 2.96),-0.427,0.492,0.52,16.8,2.96,-2.05,-2.06,2026-12-30
+TDG/HEI,TDG,HEI,TransDigm Group,HEICO,Aero parts,dormant,not cointegrated (p=0.43),0.408,0.431,0.57,19.6,0.27,1.97,1.97,2026-12-30
+TFC/RF,TFC,RF,Truist Financial,Regions Financial Corporation,Regional banks,dormant,not cointegrated (p=0.13),0.783,0.133,0.89,10.9,0.1,-0.93,-0.78,2026-12-30
+TJX/BURL,TJX,BURL,TJX Companies,Burlington,Off-price retail,dormant,not cointegrated (p=0.34),0.39,0.337,0.58,15.0,0.46,1.45,1.33,2026-12-30
+TJX/ROST,TJX,ROST,TJX Companies,Ross Stores,Off-price retail,dormant,negative hedge ratio; not cointegrated (p=0.64); unstable hedge ratio (drift 1.86),-0.047,0.639,0.63,26.5,1.86,-0.02,-0.15,2026-12-30
+TM/HMC,TM,HMC,Toyota,Honda,Japanese automakers,dormant,not cointegrated (p=0.82); unstable hedge ratio (drift 0.59),0.196,0.825,0.75,50.4,0.59,1.36,1.36,2026-12-30
+TMO/A,TMO,A,Thermo Fisher Scientific,Agilent Technologies,Life science tools,dormant,not cointegrated (p=0.39),0.865,0.394,0.74,18.1,0.02,0.91,0.91,2026-12-30
+TMO/DHR,TMO,DHR,Thermo Fisher Scientific,Danaher Corporation,Life science tools,dormant,not cointegrated (p=0.28),1.329,0.284,0.75,16.8,0.33,0.01,0.01,2026-12-30
+TRN/GBX,TRN,GBX,Trinity Industries,Greenbrier,Railcars,dormant,not cointegrated (p=0.23),0.413,0.235,0.66,20.8,0.34,0.6,0.6,2026-12-30
+TROW/BEN,TROW,BEN,T. Rowe Price,Franklin Resources,Traditional asset managers,dormant,not cointegrated (p=0.46); unstable hedge ratio (drift 0.74),0.487,0.465,0.59,21.1,0.74,-1.86,-1.86,2026-12-30
+TROW/IVZ,TROW,IVZ,T. Rowe Price,Invesco,Traditional asset managers,dormant,not cointegrated (p=0.52); unstable hedge ratio (drift 0.81),0.705,0.517,0.61,21.3,0.81,-1.69,-1.69,2026-12-30
+TRV/ALL,TRV,ALL,Travelers Companies (The),Allstate,P&C insurers,dormant,not cointegrated (p=0.30),1.133,0.305,0.71,14.9,0.18,-1.33,-1.33,2026-12-30
+TRV/HIG,TRV,HIG,Travelers Companies (The),Hartford (The),P&C insurers,dormant,not cointegrated (p=0.96); slow/no mean reversion,0.594,0.957,0.76,346.4,0.38,0.24,0.24,2026-12-30
+TSN/PPC,TSN,PPC,Tyson Foods,Pilgrim's Pride,Chicken,dormant,not cointegrated (p=0.65); low return correlation (0.45); unstable hedge ratio (drift 1.43),0.153,0.645,0.45,26.5,1.43,0.84,0.84,2026-12-30
+TT/CARR,TT,CARR,Trane Technologies,Carrier Global,HVAC,dormant,not cointegrated (p=0.25),0.569,0.246,0.67,12.4,0.24,-0.69,-0.69,2026-12-30
+TT/LII,TT,LII,Trane Technologies,Lennox International,HVAC,dormant,not cointegrated (p=0.29); unstable hedge ratio (drift 1.36),0.145,0.291,0.53,16.8,1.36,-1.14,-1.14,2026-12-30
+TXN/ADI,TXN,ADI,Texas Instruments,Analog Devices,Analog semis,dormant,not cointegrated (p=0.64); unstable hedge ratio (drift 0.65),1.402,0.639,0.87,23.0,0.65,0.9,0.89,2026-12-30
+TXN/MCHP,TXN,MCHP,Texas Instruments,Microchip Technology,Analog/MCU semis,dormant,not cointegrated (p=0.72); unstable hedge ratio (drift 2.25),0.524,0.723,0.83,58.5,2.25,0.02,-0.11,2026-12-30
+TXRH/EAT,TXRH,EAT,Texas Roadhouse,Brinker,Casual dining,dormant,not cointegrated (p=0.39); low return correlation (0.45),0.242,0.389,0.45,17.3,0.28,0.27,0.27,2026-12-30
+UAL/AAL,UAL,AAL,United Airlines Holdings,American Airlines,Airlines,dormant,not cointegrated (p=0.47),0.732,0.472,0.86,9.5,0.03,1.62,1.36,2026-12-30
+UDR/CPT,UDR,CPT,"UDR, Inc.",Camden Property Trust,Apartment REITs,dormant,not cointegrated (p=0.78),0.776,0.779,0.86,33.6,0.27,1.09,1.09,2026-12-30
+UMBF/CBSH,UMBF,CBSH,UMB Financial,Commerce Bancshares,Regional banks Midwest,dormant,not cointegrated (p=0.26),1.028,0.262,0.75,15.0,0.4,1.45,1.45,2026-12-30
+UNH/ELV,UNH,ELV,UnitedHealth Group,Elevance Health,Managed care,dormant,not cointegrated (p=0.18); unstable hedge ratio (drift 0.50),1.09,0.184,0.69,18.5,0.5,-1.14,-0.77,2026-12-30
+UNM/GL,UNM,GL,Unum,Globe Life,Supplemental insurers,dormant,low return correlation (0.33),0.884,0.035,0.33,7.5,0.19,0.31,0.31,2026-12-30
+UPS/FDX,UPS,FDX,United Parcel Service,FedEx,Parcel delivery,dormant,not cointegrated (p=0.70); unstable hedge ratio (drift 1.99),0.35,0.705,0.71,27.0,1.99,1.01,1.01,2026-12-30
+URI/HRI,URI,HRI,United Rentals,Herc Holdings,Equipment rental,dormant,not cointegrated (p=0.44),0.61,0.44,0.72,26.0,0.13,0.54,0.54,2026-12-30
+USB/PNC,USB,PNC,U.S. Bancorp,PNC Financial Services,Super-regional banks,dormant,not cointegrated (p=0.82),0.942,0.824,0.91,22.6,0.12,-1.28,-2.43,2026-12-30
+USB/TFC,USB,TFC,U.S. Bancorp,Truist Financial,Super-regional banks,dormant,not cointegrated (p=0.76),0.921,0.764,0.89,51.8,0.1,0.46,-0.9,2026-12-30
+USFD/PFGC,USFD,PFGC,US Foods,Performance Food Group,Foodservice distribution,dormant,not cointegrated (p=0.36),0.749,0.357,0.68,26.4,0.33,-0.92,-0.92,2026-12-30
+V/MA,V,MA,Visa Inc.,Mastercard,Card networks,dormant,not cointegrated (p=0.52),1.076,0.523,0.88,24.7,0.4,0.56,0.56,2026-12-30
+VAC/HGV,VAC,HGV,Marriott Vacations,Hilton Grand Vacations,Timeshare,dormant,negative hedge ratio; not cointegrated (p=0.83); unstable hedge ratio (drift 2.08),-0.685,0.832,0.55,39.5,2.08,0.86,0.86,2026-12-30
+VFC/PVH,VFC,PVH,VF Corp,PVH,Apparel brands,dormant,not cointegrated (p=0.67); low return correlation (0.43); unstable hedge ratio (drift 7.86),0.178,0.671,0.43,30.7,7.86,-0.54,-0.54,2026-12-30
+VICI/GLPI,VICI,GLPI,Vici Properties,Gaming and Leisure Properties,Gaming REITs,dormant,not cointegrated (p=0.48),0.801,0.476,0.8,13.8,0.2,0.68,0.58,2026-12-30
+VLO/PSX,VLO,PSX,Valero Energy,Phillips 66,Refiners,dormant,not cointegrated (p=0.33),1.138,0.333,0.88,16.1,0.26,-0.01,-0.0,2026-12-30
+VMC/CRH,VMC,CRH,Vulcan Materials Company,CRH plc,Aggregates,dormant,not cointegrated (p=0.56),0.425,0.559,0.81,14.5,0.06,1.29,1.29,2026-12-30
+VMRK/ESS,VMRK,ESS,Vivmark Residential,Essex Property Trust,Apartment REITs coastal,dormant,not cointegrated (p=0.30),0.713,0.302,0.82,13.6,0.29,1.21,1.21,2026-12-30
+VTR/DOC,VTR,DOC,Ventas,Healthpeak Properties,Health care REITs,dormant,low return correlation (0.41); unstable hedge ratio (drift 1.35),0.43,0.054,0.41,12.4,1.35,1.09,1.09,2026-12-30
+VTRS/TEVA,VTRS,TEVA,Viatris,Teva,Generics,dormant,not cointegrated (p=0.16); low return correlation (0.37),1.111,0.165,0.37,12.7,0.43,0.42,0.42,2026-12-30
+VZ/TMUS,VZ,TMUS,Verizon,T-Mobile US,Telecom,dormant,not cointegrated (p=0.39); unstable hedge ratio (drift 32.17),0.016,0.39,0.66,21.2,32.17,1.92,1.88,2026-12-30
+WEC/LNT,WEC,LNT,WEC Energy Group,Alliant Energy,Utilities Midwest,dormant,not cointegrated (p=0.94),0.788,0.943,0.89,47.0,0.4,1.35,1.35,2026-12-30
+WELL/VTR,WELL,VTR,Welltower,Ventas,Senior housing REITs,dormant,not cointegrated (p=0.89),1.363,0.892,0.84,37.8,0.47,1.01,1.01,2026-12-30
+WH/CHH,WH,CHH,Wyndham Hotels,Choice Hotels,Economy hotels,dormant,not cointegrated (p=0.35),0.47,0.346,0.7,15.7,0.1,-0.53,-0.53,2026-12-30
+WM/RSG,WM,RSG,Waste Management,Republic Services,Waste,dormant,not cointegrated (p=0.42),0.558,0.42,0.83,18.2,0.35,0.22,0.22,2026-12-30
+WMT/COST,WMT,COST,Walmart,Costco,Mass retail,dormant,not cointegrated (p=0.27),0.867,0.27,0.68,17.1,0.1,-0.95,-0.88,2026-12-30
+WPC/O,WPC,O,W. P. Carey,Realty Income,Net lease REITs,dormant,not cointegrated (p=0.64),0.85,0.641,0.76,24.0,0.04,-1.22,-1.22,2026-12-30
+WPM/FNV,WPM,FNV,Wheaton Precious Metals,Franco-Nevada,Precious metals streamers,dormant,not cointegrated (p=0.15),1.176,0.153,0.9,11.4,0.08,-0.11,-0.09,2026-12-30
+WRB/MKL,WRB,MKL,W. R. Berkley Corporation,Markel,Specialty insurers,dormant,not cointegrated (p=0.86); unstable hedge ratio (drift 3.01),0.136,0.862,0.52,30.9,3.01,0.37,0.37,2026-12-30
+WSM/RH,WSM,RH,"Williams-Sonoma, Inc.",RH,Home furnishings,dormant,not cointegrated (p=0.57),0.125,0.571,0.56,30.7,0.16,-1.39,-1.39,2026-12-30
+WTW/AON,WTW,AON,Willis Towers Watson,Aon plc,Insurance brokers,dormant,not cointegrated (p=0.94); slow/no mean reversion; unstable hedge ratio (drift 3.50),0.469,0.937,0.7,89.4,3.5,1.48,1.48,2026-12-30
+WYNN/MGM,WYNN,MGM,Wynn Resorts,MGM Resorts,Casinos,dormant,not cointegrated (p=0.58); unstable hedge ratio (drift 1.64),0.453,0.576,0.55,37.4,1.64,-0.27,-0.37,2026-12-30
+XOM/COP,XOM,COP,ExxonMobil,ConocoPhillips,Integrated oil,dormant,not cointegrated (p=0.14),0.721,0.138,0.85,11.6,0.15,-0.95,-0.9,2026-12-30
+XOM/CVX,XOM,CVX,ExxonMobil,Chevron Corporation,Integrated oil,dormant,not cointegrated (p=0.12),0.892,0.116,0.88,9.6,0.26,-1.02,-0.86,2026-12-30
+XYL/PNR,XYL,PNR,Xylem Inc.,Pentair,Water equipment,dormant,not cointegrated (p=0.34); low return correlation (0.25); unstable hedge ratio (drift 1.41),0.414,0.342,0.25,21.6,1.41,-0.27,-0.27,2026-12-30
+YUM/QSR,YUM,QSR,Yum! Brands,Restaurant Brands,Quick service,dormant,not cointegrated (p=0.43); low return correlation (0.41); unstable hedge ratio (drift 4.47),0.233,0.432,0.41,17.3,4.47,0.54,0.54,2026-12-30
+ZBH/SNN,ZBH,SNN,Zimmer Biomet,Smith & Nephew,Orthopedics,dormant,not cointegrated (p=0.64),0.153,0.642,0.65,24.6,0.1,0.44,0.44,2026-12-30
+ZION/KEY,ZION,KEY,Zions,KeyCorp,Regional banks,dormant,not cointegrated (p=0.94),1.057,0.935,0.91,56.6,0.22,-0.13,-0.13,2026-12-30
+ZION/WAL,ZION,WAL,Zions,Western Alliance,Regional banks West,dormant,not cointegrated (p=0.67); unstable hedge ratio (drift 1.42),0.342,0.667,0.82,45.3,1.42,-1.55,-1.55,2026-12-30
+ZTS/ELAN,ZTS,ELAN,Zoetis,Elanco,Animal health,dormant,not cointegrated (p=0.74); low return correlation (0.45); slow/no mean reversion; unstable hedge ratio (drift 8.19),0.102,0.739,0.45,65.9,8.19,0.74,0.74,2026-12-30
+AZN/GSK,AZN,GSK,AstraZeneca,GSK,European pharma,no_data,no price data for AZN,,,,,,,,
+AZN/NVS,AZN,NVS,AstraZeneca,Novartis,European pharma,no_data,no price data for AZN,,,,,,,,
 TMHC/MTH,TMHC,MTH,Taylor Morrison,Meritage Homes,Homebuilders,no_data,no price data for TMHC,,,,,,,,
 WBS/VLY,WBS,VLY,Webster Financial,Valley National,Regional banks Northeast,no_data,only 1 overlapping sessions,,,,,,,,

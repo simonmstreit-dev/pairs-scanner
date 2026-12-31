@@ -1,9 +1,9 @@
 {
- "trading_date": "2026-12-30",
- "generated_at_et": "2026-12-30 08:42",
- "generated_at_utc": "2026-12-30T13:42:48+00:00",
+ "trading_date": "2026-12-31",
+ "generated_at_et": "2026-12-31 08:42",
+ "generated_at_utc": "2026-12-31T13:42:37+00:00",
  "status": "ok",
- "premarket_coverage": "283/596 tickers",
+ "premarket_coverage": "280/596 tickers",
  "thresholds": {
   "z_flag": 2.0,
   "z_extreme": 4.0,
@@ -11,14 +11,67 @@
  },
  "counts": {
   "pairs": 468,
-  "tier_A": 20,
-  "tier_B": 16,
-  "dormant": 430,
-  "no_data": 2,
-  "flagged": 0
+  "tier_A": 21,
+  "tier_B": 18,
+  "dormant": 425,
+  "no_data": 4,
+  "flagged": 1
  },
  "tickers_without_data": [
+  "AZN",
   "TMHC"
  ],
- "flags": []
+ "flags": [
+  {
+   "pair": "PNC/FITB",
+   "a": "PNC",
+   "b": "FITB",
+   "name_a": "PNC Financial Services",
+   "name_b": "Fifth Third Bancorp",
+   "group": "Super-regional banks",
+   "tier": "B",
+   "z_pre": -2.62,
+   "z_close": 0.56,
+   "z_change_overnight": -3.18,
+   "kind": "new gap",
+   "days_extended": 0,
+   "extreme": false,
+   "trade": "short FITB / long PNC",
+   "hedge": "$9,232 of FITB per $10,000 of PNC",
+   "beta": 0.923,
+   "half_life_days": 8.7,
+   "coint_p": 0.075,
+   "corr": 0.88,
+   "premarket_move_pct": {
+    "PNC": -0.46,
+    "FITB": 1.83
+   },
+   "last_session_move_pct": {
+    "PNC": -1.42,
+    "FITB": -1.4
+   },
+   "premarket_volume": {
+    "PNC": 0,
+    "FITB": 0
+   },
+   "thin_premarket": true,
+   "used_premarket": true,
+   "prices": {
+    "PNC": 199.5,
+    "FITB": 47.25
+   },
+   "enrichment": {
+    "PNC": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 9.4
+    },
+    "FITB": {
+     "earnings_recent": null,
+     "earnings_next": null,
+     "forward_pe": 9.3
+    }
+   }
+  }
+ ]
 }
